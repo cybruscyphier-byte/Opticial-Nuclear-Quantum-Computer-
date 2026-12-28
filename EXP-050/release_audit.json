@@ -1,0 +1,2120 @@
+{
+  "schema_version": 1,
+  "species": "229Th3+",
+  "encoding": "nuclear ground/isomer",
+  "audit_outcome": "simulation_evidence_consistent",
+  "hardware_readiness": "not_established",
+  "test_execution": "not_run_by_audit",
+  "counts": {
+    "source_test_pairs": 49,
+    "parsed_summaries": 42,
+    "invalid_summaries": 0,
+    "core_summaries_available": 8,
+    "integrity_met": 25,
+    "integrity_not_met": 0,
+    "integrity_unavailable": 0,
+    "target_met": 1,
+    "target_not_met": 6,
+    "target_unavailable": 0
+  },
+  "inventory": [
+    {
+      "experiment": "EXP-001",
+      "module": "exp001_constants",
+      "source": "src/th229_qccd/exp001_constants.py",
+      "source_present": true,
+      "source_sha256": "c0571589c1777401b7b09bf0ed122fc3432503b1fcc2d4313d89bbf91ffdcd67",
+      "test": "tests/test_exp001_constants.py",
+      "test_present": true,
+      "test_sha256": "360c14ab0843beb07dc47bc9ce32bbdc8cb2cadfadccc300a8aa8e7b5de0c53d",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-002",
+      "module": "exp002_hyperfine",
+      "source": "src/th229_qccd/exp002_hyperfine.py",
+      "source_present": true,
+      "source_sha256": "a8738f9fe9771d35bfea503bd03e90c040b3122a53e1bcedae412ec6d4181660",
+      "test": "tests/test_exp002_hyperfine.py",
+      "test_present": true,
+      "test_sha256": "305f51d79221c77769a799fdef23422b23064aca4fe221690220ca4cf9a519fe",
+      "summary": "results/EXP-002/hyperfine_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "3746013efca96d6c437ea9497e3846cdd51c4b29f14991436883154c5d520c0f",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-003",
+      "module": "exp003_coherence",
+      "source": "src/th229_qccd/exp003_coherence.py",
+      "source_present": true,
+      "source_sha256": "53df1b370acb543cba52bdba58921df9f8e91c39ddc83201c12bb2916b99d0ff",
+      "test": "tests/test_exp003_coherence.py",
+      "test_present": true,
+      "test_sha256": "9e5cd9f536310b1812eff4bb5c8aa0f33626152be447b129312f29ebf22ef04e",
+      "summary": "results/EXP-003/coherence_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "fe2b68678c50f4ef6237f3346b1d613a775a8e7784fc71cb5f004d7f9d8c418f",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-004",
+      "module": "exp004_clock_pair",
+      "source": "src/th229_qccd/exp004_clock_pair.py",
+      "source_present": true,
+      "source_sha256": "debf49bda8745cd3444c61aa316c51d77a855a54b6574df8a6ea34114669c09c",
+      "test": "tests/test_exp004_clock_pair.py",
+      "test_present": true,
+      "test_sha256": "62d61d059bf0c265034e7b2ee5d679706d661a92b115199d0f9bbd6f687dc807",
+      "summary": "results/EXP-004/candidate_pair_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "dfdbb209cb42d3b27e60602860397b85dbd7195a9f9c18b8ed1ed78f454d15cf",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-005",
+      "module": "exp005_rabi",
+      "source": "src/th229_qccd/exp005_rabi.py",
+      "source_present": true,
+      "source_sha256": "9e02a9c4b436d741ea61c4f3844cdc12b96bd662076bb545831bce74fbc35383",
+      "test": "tests/test_exp005_rabi.py",
+      "test_present": true,
+      "test_sha256": "bcd54ef14c69acc9f3780c5eda648aa7e5c0d0b13bc773a05aa101c877c6e495",
+      "summary": "results/EXP-005/rabi_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "920fd9543e2ea4f6736f301e5788631d86a8073cb3f77328961f2b4dafcbfef9",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-006",
+      "module": "exp006_motional",
+      "source": "src/th229_qccd/exp006_motional.py",
+      "source_present": true,
+      "source_sha256": "d19539538760e733cbe975a39a2dfcb7dd6bd50105d3b64d897308aa5c5bd2dc",
+      "test": "tests/test_exp006_motional.py",
+      "test_present": true,
+      "test_sha256": "2fa35c5322b9bc3f77ee75a647546c9b268e431c25c611577557b665e6f91e31",
+      "summary": "results/EXP-006/motional_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "2c15dd2b2922eec05ac92393780637fca3edb3263e896ccd0d075936bd1d28a0",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-007",
+      "module": "exp007_cooling",
+      "source": "src/th229_qccd/exp007_cooling.py",
+      "source_present": true,
+      "source_sha256": "3edd1b18a6060a49cd44d14f895f187cf4ff5979ccd6c9394cf8bb403fee43ee",
+      "test": "tests/test_exp007_cooling.py",
+      "test_present": true,
+      "test_sha256": "29f60cc56ef241fbabe876caf3ed5ab66d0e2d31a49cb37b8de0e830e4fc7af0",
+      "summary": "results/EXP-007/cooling_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "d183e414b15ba435e849f505bc070e33f2de20cfa4547230795a20176baf919e",
+      "declared_model_status": "not declared",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-008",
+      "module": "exp008_two_colour",
+      "source": "src/th229_qccd/exp008_two_colour.py",
+      "source_present": true,
+      "source_sha256": "1918796b711e1b51d92cbbe655d6c6018ef5d8f25cf42a80bdcf22eaef43286a",
+      "test": "tests/test_exp008_two_colour.py",
+      "test_present": true,
+      "test_sha256": "d108b4bdd5f81b978a241d47dd85b1c5fdb34d3a068ed8c65e8d8ed67d0fd57d",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-009",
+      "module": "exp009_electron_bridge",
+      "source": "src/th229_qccd/exp009_electron_bridge.py",
+      "source_present": true,
+      "source_sha256": "ed35e3227875894c53a59208a0c36bc98fcb0942de8283c3bc72c58af35529a9",
+      "test": "tests/test_exp009_electron_bridge.py",
+      "test_present": true,
+      "test_sha256": "0f3ffd74044a2e48338dca9f54178c5fb90b9be381d3c8ae7f5fa498d0e54279",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-010",
+      "module": "exp010_resonance",
+      "source": "src/th229_qccd/exp010_resonance.py",
+      "source_present": true,
+      "source_sha256": "cba1e10da1ad1c74ca2479be8553239e816533e77fb509a1bf3c7d9ae11233d1",
+      "test": "tests/test_exp010_resonance.py",
+      "test_present": true,
+      "test_sha256": "7cf86ad81748f6b987783b290369d4e47a90f7f445cc5268f9e909ba11e94c9f",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-011",
+      "module": "exp011_rabi_balance",
+      "source": "src/th229_qccd/exp011_rabi_balance.py",
+      "source_present": true,
+      "source_sha256": "fefa1a6eb7d49ce77c9a1a9b58b10a4ac2682562381f72a167954bbb4c6584bf",
+      "test": "tests/test_exp011_rabi_balance.py",
+      "test_present": true,
+      "test_sha256": "c8b643abf2c4c55ebb3da7709a8515c99c3e1053a1189baa1a73ffb901196449",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-012",
+      "module": "exp012_polarization",
+      "source": "src/th229_qccd/exp012_polarization.py",
+      "source_present": true,
+      "source_sha256": "3d364b25ff5a4e02258c53d7597d99d45c05dd0f13364050b8562974e82e02ac",
+      "test": "tests/test_exp012_polarization.py",
+      "test_present": true,
+      "test_sha256": "8707842f15f6322e0476be07e6636944972705b7cc007c4adb40549770958fe7",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-013",
+      "module": "exp013_three_level",
+      "source": "src/th229_qccd/exp013_three_level.py",
+      "source_present": true,
+      "source_sha256": "f1c42f96484a463d0ceb77685d74357c9ec1e1f5d2d02d7a43e1aba3c5d60608",
+      "test": "tests/test_exp013_three_level.py",
+      "test_present": true,
+      "test_sha256": "716d383af70e2399424e271058562ea5fd4dd8e7022e7ad1ac481e1eb0a62c4c",
+      "summary": "",
+      "summary_status": "missing_summary",
+      "summary_sha256": "",
+      "declared_model_status": "",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-014",
+      "module": "exp014_branching",
+      "source": "src/th229_qccd/exp014_branching.py",
+      "source_present": true,
+      "source_sha256": "b27666e638b15ec1b16012594a0ff8859df54b6ac34395ba168990307e517a91",
+      "test": "tests/test_exp014_branching.py",
+      "test_present": true,
+      "test_sha256": "ad057e38185b4ca0dfe018290ede4b1749e4b17480980c58e58f9c2ae0f1ed3f",
+      "summary": "results/EXP-014/branching_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "ebe2265ae8eaecb028b75be4940a866c48af8c225961de62d16c3e98dd0e9af0",
+      "declared_model_status": "theoretical sensitivity model, not measured device data",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-015",
+      "module": "exp015_laser_noise",
+      "source": "src/th229_qccd/exp015_laser_noise.py",
+      "source_present": true,
+      "source_sha256": "19a2fa9b3bbc7017fda344f4214dcfa24c2422dc9c5307f1eec1351acacdc424",
+      "test": "tests/test_exp015_laser_noise.py",
+      "test_present": true,
+      "test_sha256": "811af6e513c9201e6033ce572e97d25f6275ed73ea08c5b55e31dfd77fc252d6",
+      "summary": "results/EXP-015/laser_noise_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "bdbdf1616af470ab626cefd642733c88bfb17845eba217a8c75f5740da4e835d",
+      "declared_model_status": "hypothetical noise sensitivity, not measured device data",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-016",
+      "module": "exp016_spam",
+      "source": "src/th229_qccd/exp016_spam.py",
+      "source_present": true,
+      "source_sha256": "f0eeaf5c351d436abbf17cffb3622a0c9b264085834cce7d28860d8c82a9b38f",
+      "test": "tests/test_exp016_spam.py",
+      "test_present": true,
+      "test_sha256": "41355a28e67cde657922ad7fedece85d6cc38e158fbd4326d1a6c3361c0d9073",
+      "summary": "results/EXP-016/spam_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "de599fe3fd403f62ba99b9c05ff9d9316395d05d3acb31a8429ba3cafd4ec1c9",
+      "declared_model_status": "hypothetical reset and detection model, not device measurements",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-017",
+      "module": "exp017_single_qubit",
+      "source": "src/th229_qccd/exp017_single_qubit.py",
+      "source_present": true,
+      "source_sha256": "42a9f05fc13a76bd34191b7557f309b69025695f8e4425d60f4a92b5c1ef0a96",
+      "test": "tests/test_exp017_single_qubit.py",
+      "test_present": true,
+      "test_sha256": "1612b6636cd0fb6909b07ad24af9ffd4a408a5061baed53a69819144ed0d5672",
+      "summary": "results/EXP-017/single_qubit_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "0563f052da51cb0e68a6e6ef532114c5f843699e2dbb83a0b0acb4c4c9256698",
+      "declared_model_status": "theoretical sensitivity model, not measured hardware",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-018",
+      "module": "exp018_coherence",
+      "source": "src/th229_qccd/exp018_coherence.py",
+      "source_present": true,
+      "source_sha256": "dbfdac2f8ba849048d3c90e7a971bb4eac2d8fb5bc9f32b254c4244018130194",
+      "test": "tests/test_exp018_coherence.py",
+      "test_present": true,
+      "test_sha256": "3d0ff1c695a0587a9a240ae7c92788475e6cd66f53c8e2c3168bfdba09427b56",
+      "summary": "results/EXP-018/coherence_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "bfc90be888dcac0bc4488a797e9777900791117d0099012cb7bfaf861ee1a0f4",
+      "declared_model_status": "theoretical sensitivity model; no measured environmental parameters",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-019",
+      "module": "exp019_storage",
+      "source": "src/th229_qccd/exp019_storage.py",
+      "source_present": true,
+      "source_sha256": "5f164c60faca839f8767e0ee05dbdf5dcb154d7d733ad7f6f6720d708ce92a75",
+      "test": "tests/test_exp019_storage.py",
+      "test_present": true,
+      "test_sha256": "aa3eb2d8dc232142fcd9ff16e26dace37438039d352779dc40b079d7f1a2f1a6",
+      "summary": "results/EXP-019/storage_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "580b76eb512ffde277503d7486ea3f243e165d96b80e0d1063a2e95473db2e8f",
+      "declared_model_status": "hypothetical effective transfer and storage model, not experimental calibration",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-020",
+      "module": "exp020_benchmarking",
+      "source": "src/th229_qccd/exp020_benchmarking.py",
+      "source_present": true,
+      "source_sha256": "45a688a04acf4b2ca783bc0733355b103460a079fd95adc4f19e02f61a127db1",
+      "test": "tests/test_exp020_benchmarking.py",
+      "test_present": true,
+      "test_sha256": "ede08ade8e05a731e41b9898d530d05a4e5a6f62d50592e98c380f0fb0b9bcdc",
+      "summary": "results/EXP-020/rb_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "b9c689399d0d51d04bbb688c34b217dad5df1faff31add242a5447ebb32a81e8",
+      "declared_model_status": "simulated benchmarking, not measured device RB; no fault-tolerance claim",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-021",
+      "module": "exp021_sidebands",
+      "source": "src/th229_qccd/exp021_sidebands.py",
+      "source_present": true,
+      "source_sha256": "3ac4b1399c81329061fccfdc6d32e199d7edef7f179c61e71046484b7f7071e4",
+      "test": "tests/test_exp021_sidebands.py",
+      "test_present": true,
+      "test_sha256": "860a5b912c8f4019280d82e158dbae7d678a693c8196c05e348f5cb6a97a23e1",
+      "summary": "results/EXP-021/sideband_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "8107ac9ec97db5e8c65913fd4d1ad24f87fceadca8b9b26d6f9978db0460be73",
+      "declared_model_status": "effective theoretical model; not a demonstrated nuclear sideband",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-022",
+      "module": "exp022_entanglement",
+      "source": "src/th229_qccd/exp022_entanglement.py",
+      "source_present": true,
+      "source_sha256": "cc8b184376b178bc6ac2c534c6c7c26bb742ccdaeea19a03158d5bd492f84df9",
+      "test": "tests/test_exp022_entanglement.py",
+      "test_present": true,
+      "test_sha256": "f5cfb80cab058bbf63a342126bf1789dd0a763286eef930e2ec94c293bded7b1",
+      "summary": "results/EXP-022/entanglement_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "55804639188d0abbd0573d097550c9e5ae34e0f80cdce05717a6dcf3c6b0b248",
+      "declared_model_status": "effective MS sensitivity model; no demonstrated nuclear two-ion gate",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-023",
+      "module": "exp023_photonic",
+      "source": "src/th229_qccd/exp023_photonic.py",
+      "source_present": true,
+      "source_sha256": "2287144951baa6580f23cff50924660b7e412d17ca3c03ad2d6453e46c3dd52e",
+      "test": "tests/test_exp023_photonic.py",
+      "test_present": true,
+      "test_sha256": "220d8799ea7e7003fad76d0a4e7fbd0467d80d461f140ffe721677ec68774def",
+      "summary": "results/EXP-023/photonic_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "d4ab626878f55be97dea6f4ee31805044264aba9c17c6ff392712e3b05653300",
+      "declared_model_status": "hypothetical effective dual-rail emitter; common final ion and couplings unverified",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-024",
+      "module": "exp024_receiver",
+      "source": "src/th229_qccd/exp024_receiver.py",
+      "source_present": true,
+      "source_sha256": "c4a408cfbe042f9e0aff98a4f5213670bce575c954e836162bc7942e5400675d",
+      "test": "tests/test_exp024_receiver.py",
+      "test_present": true,
+      "test_sha256": "4001199a4e4c297466bb52c2f0ebe684afa8a9701260ce44eeb769bc9ef191e1",
+      "summary": "results/EXP-024/receiver_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "e9c4b5a3373d194e4b1ea0dba469ec6a4e65d02fb495520ad5438d56b3147ea1",
+      "declared_model_status": "hypothetical effective dual-rail cascaded model; not a demonstrated thorium receiver",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-025",
+      "module": "exp025_teleportation",
+      "source": "src/th229_qccd/exp025_teleportation.py",
+      "source_present": true,
+      "source_sha256": "4feff64449d6e5ccf9d99b8459fac40060db73b90060ac4ef0485eac6812cd0f",
+      "test": "tests/test_exp025_teleportation.py",
+      "test_present": true,
+      "test_sha256": "da75fe36eacd068b6fa4177178d5a07292c864c1201ecfdd054e3a64026923fe",
+      "summary": "results/EXP-025/teleportation_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "67ef4af00fd84548ecf6103406f2f3093c193363730b603964a86292812094c4",
+      "declared_model_status": "theoretical precommit herald instrument, independent attempts; not a demonstrated Th3+ herald",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-026",
+      "module": "exp026_resource_bank",
+      "source": "src/th229_qccd/exp026_resource_bank.py",
+      "source_present": true,
+      "source_sha256": "754e1529ca093d389d45305cd38f80f1007ba09343a618a6054b9f521123c8f4",
+      "test": "tests/test_exp026_resource_bank.py",
+      "test_present": true,
+      "test_sha256": "b885a0b6c313a0b502c3e780966b6f8dede0d3a18e9d606f1d2437be5d55dcef",
+      "summary": "results/EXP-026/bank_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "29a9e24fffb2ac5a357a2b5ea464186ed3be771366a8df8ee1e21725d7cdbe43",
+      "declared_model_status": "theoretical independent slotted resource bank; not physical parallel hardware validation",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-027",
+      "module": "exp027_register_handoff",
+      "source": "src/th229_qccd/exp027_register_handoff.py",
+      "source_present": true,
+      "source_sha256": "830ebc88a8bdc5984dc7d28ff0f5fca1e40af99a9582fea2dd4fd24e3f5f5baf",
+      "test": "tests/test_exp027_register_handoff.py",
+      "test_present": true,
+      "test_sha256": "405087cb3284d2910675d959ff1ce54222516698e1411f645da8a15401e3db5f",
+      "summary": "results/EXP-027/register_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "cc9ff18dd30a5a80edf401cf11aefb6c7c64aa4f4dae21d57fd925d2ee2d5f81",
+      "declared_model_status": "theoretical independent links and parallel commits; not hardware validation",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-028",
+      "module": "exp028_adaptive_handoff",
+      "source": "src/th229_qccd/exp028_adaptive_handoff.py",
+      "source_present": true,
+      "source_sha256": "15d1a08966c864e4ea94e31600ac688377b1406d5c1c1205c9a87685d8a31657",
+      "test": "tests/test_exp028_adaptive_handoff.py",
+      "test_present": true,
+      "test_sha256": "13af8f90dbf2a2c69cafb7cbe2c9ec6ea95a1545a6060a2400c6763f32e3641e",
+      "summary": "results/EXP-028/adaptive_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "623d8bbf2788d6651e18775cf3b560be5706bfe1e059192d792ec277db559826",
+      "declared_model_status": "theoretical one-slot predictive scheduler; independent optical resources assumed",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-029",
+      "module": "exp029_phase_mitigation",
+      "source": "src/th229_qccd/exp029_phase_mitigation.py",
+      "source_present": true,
+      "source_sha256": "e6aa9e0df79048a483748492dce2588c86e52634314bf7af90062776e489fc28",
+      "test": "tests/test_exp029_phase_mitigation.py",
+      "test_present": true,
+      "test_sha256": "b8b9adc05e21c8f1778a80470fd1d7257d418e152ffae757b1765b381312ebf0",
+      "summary": "results/EXP-029/phase_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "cbdc1cf09214e8d994bbcbcfa862e4a0a7879a71f19363d3f4cf56aad43d1e47",
+      "declared_model_status": "theoretical Gaussian phase mitigation; no physical pilot or pulse fidelity calibration",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-030",
+      "module": "exp030_purification",
+      "source": "src/th229_qccd/exp030_purification.py",
+      "source_present": true,
+      "source_sha256": "491548cc9dcde6c9f71e7687d5adb01403e52aa2e922dbc8938bf66118fa315c",
+      "test": "tests/test_exp030_purification.py",
+      "test_present": true,
+      "test_sha256": "463d1c3c658c4bf2b9e24ffcf133583d3234493a4b42230d67b236855e989dd3",
+      "summary": "results/EXP-030/purification_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "e10fab39f502ef88c8d68cce73bbb3009dff74d681a22a8dd613438306a9545b",
+      "declared_model_status": "theoretical Bell-diagonal recurrence; assumes local gates, Bell twirl and presence screen",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-031",
+      "module": "exp031_encoded_handoff",
+      "source": "src/th229_qccd/exp031_encoded_handoff.py",
+      "source_present": true,
+      "source_sha256": "f454ffde222cfcccd3cb395f7958cf9f1ed47c25217143479208bd20eb55f738",
+      "test": "tests/test_exp031_encoded_handoff.py",
+      "test_present": true,
+      "test_sha256": "9bb5836ce088b193650400f70d264dad468614e9b3f3d09c45aabfe07b249553",
+      "summary": "results/EXP-031/encoded_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "f84453fe315f77c7389135032acd7c6f07d438f8907ba6ad2c5bcc21c867f378",
+      "declared_model_status": "theoretical one-cycle stabilizer logical channel, not a fault-tolerant QCCD circuit",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-032",
+      "module": "exp032_temporal_qec",
+      "source": "src/th229_qccd/exp032_temporal_qec.py",
+      "source_present": true,
+      "source_sha256": "671a5f8092024ae09fb72af507ce7e3834da0bfe909452d99201397e02e06ad6",
+      "test": "tests/test_exp032_temporal_qec.py",
+      "test_present": true,
+      "test_sha256": "e25ed01da9a591fec134e245b3aa5834679691d345800620330c268c1c20357d",
+      "summary": "results/EXP-032/temporal_qec_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "a924f1318d17212141ba46833f12ce6509bfe42dea1fc28cb9c0344aeab305ac",
+      "declared_model_status": "theoretical Pauli-twirled independent-noise sensitivity; ideal syndrome extraction with readout errors; no circuit-level fault-tolerance claim",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-033",
+      "module": "exp033_syndrome_circuit",
+      "source": "src/th229_qccd/exp033_syndrome_circuit.py",
+      "source_present": true,
+      "source_sha256": "7535d8d432e4492f78dc198c9f7562d34cf14c157eabf5f89bfe4b8e79236c34",
+      "test": "tests/test_exp033_syndrome_circuit.py",
+      "test_present": true,
+      "test_sha256": "655ce871a2559673f98f6aafa9e9d7d477e4bef606d41ceacce34c9228993b40",
+      "summary": "results/EXP-033/syndrome_circuit_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "14fe7de3b8f2db9d4c88f9f86920fd9e7573e0ad8ab3d7e5920d31d408e22527",
+      "declared_model_status": "ideal Clifford primitives with stochastic Pauli faults and assumed flagged aborts; no demonstrated nuclear syndrome extraction or circuit fault tolerance",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-034",
+      "module": "exp034_flag_ancilla",
+      "source": "src/th229_qccd/exp034_flag_ancilla.py",
+      "source_present": true,
+      "source_sha256": "155715e4a89405a0d23f5ac671c5f61494e1a6f780f1a54a4bf703b4df069b17",
+      "test": "tests/test_exp034_flag_ancilla.py",
+      "test_present": true,
+      "test_sha256": "e4dc04b855cdb1a335df96c7954dff0f9101df1a0ceafe4febed9126a6bd4c88",
+      "summary": "results/EXP-034/flag_ancilla_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "8d9904aad1fcb002a77562f8bb7fdadebca0ba4e351fb4e75f69bc29b826d98d",
+      "declared_model_status": "explicit ideal Clifford flag circuits with independent Pauli faults; assumed perfect electronic-loss abort; no fault-tolerant device claim",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-035",
+      "module": "exp035_circuit_temporal",
+      "source": "src/th229_qccd/exp035_circuit_temporal.py",
+      "source_present": true,
+      "source_sha256": "11a096f552a4c274ce51747816967e55eec1302b413fba457aebb14cf6b9c902",
+      "test": "tests/test_exp035_circuit_temporal.py",
+      "test_present": true,
+      "test_sha256": "d42111220dc16d38ab19c7332d7c0366ceab46be17dd6e5d225901e0f3a63941",
+      "summary": "results/EXP-035/circuit_temporal_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "42be69ddc1767cd0e096236af60a167f2984153e9a92c20e71dcb40dc6062e2c",
+      "declared_model_status": "circuit-derived correlated Pauli records, independent rounds, ideal final recovery and assumed electronic-loss abort; no measured fault tolerance",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-036",
+      "module": "exp036_lifetime_scheduler",
+      "source": "src/th229_qccd/exp036_lifetime_scheduler.py",
+      "source_present": true,
+      "source_sha256": "beb526f81daf0724de2375718f97be03003b3a79691dafc2be4fb9117a403a5f",
+      "test": "tests/test_exp036_lifetime_scheduler.py",
+      "test_present": true,
+      "test_sha256": "baed7d6e31e90b5c1583f06e99335b1fb42483c74e3f25a7dc768d40a474e225",
+      "summary": "results/EXP-036/lifetime_scheduler_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "74eda0427f584ce782d7b44dc7ba6ccd26f58265505aac58900fc02e2233da43",
+      "declared_model_status": "finite-horizon one-step model-based adaptive stopping; assumed independent electronic loss, ideal virtual recovery; not global optimum or hardware demonstration",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-037",
+      "module": "exp037_transport",
+      "source": "src/th229_qccd/exp037_transport.py",
+      "source_present": true,
+      "source_sha256": "de2082bc6f1d26cd98e9b648ff2952763de7b31d5158a88ee002499827f8e97c",
+      "test": "tests/test_exp037_transport.py",
+      "test_present": true,
+      "test_sha256": "66af2b9e074ab2caff56cd9bc3193f1de5b565466bf31d8127384c2dc5afc609",
+      "summary": "results/EXP-037/transport_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "e15bd175e92589adab2b34dacc53b83b93aa7c2fb48000772b6bf4a5b942296a",
+      "declared_model_status": "prescribed one-mode harmonic trajectory and phenomenological memory/recooling; no hardware or electrode validation",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-038",
+      "module": "exp038_chain_junction",
+      "source": "src/th229_qccd/exp038_chain_junction.py",
+      "source_present": true,
+      "source_sha256": "e08363fb4861f840edfae675cec3975529d9e87dba1f36c2b6281c490864926a",
+      "test": "tests/test_exp038_chain_junction.py",
+      "test_present": true,
+      "test_sha256": "c3380b59af38e8f68262c1ca8c731579d2a69de29848c95042a6edfff4c0726e",
+      "summary": "results/EXP-038/chain_junction_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "0702c93356786d62f094c1c07d2da30e900d9308ffe9e078271422877ee96382",
+      "declared_model_status": "prescribed planar equilibrium and linearized four-mode Gaussian model; hypothetical simultaneous storage and recooling; no validated junction hardware",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-039",
+      "module": "exp039_advanced_rb",
+      "source": "src/th229_qccd/exp039_advanced_rb.py",
+      "source_present": true,
+      "source_sha256": "5a2c5af3d77aa14cb824f58cdaf0ca0c74f3a870ea6c53e94ceb43bc38f5dcb8",
+      "test": "tests/test_exp039_advanced_rb.py",
+      "test_present": true,
+      "test_sha256": "3763acdca788398ea87a5ac8c52a7682b2274fcbff90b6c4511be2d3d60832f5",
+      "summary": "results/EXP-039/advanced_rb_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "a815cf81451693ae14ade4d65af8fbd64b2df49c75585b66d4c0e279ae758a7f",
+      "declared_model_status": "simulated, assumption-based RB; no hardware benchmarking",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-040",
+      "module": "exp040_epc_workload",
+      "source": "src/th229_qccd/exp040_epc_workload.py",
+      "source_present": true,
+      "source_sha256": "2aef9b6ab81ca85bebfd4bd5dd95500c409805948b8caf687cac6716827341a0",
+      "test": "tests/test_exp040_epc_workload.py",
+      "test_present": true,
+      "test_sha256": "69184a0534c78aaa58cb3d002d8cbca98490618a541b03777f700e556687c143",
+      "summary": "results/EXP-040/epc_workload_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "e4bcb04192efb1d435bcc8f785b93eb476077b6de1fd2a0ff8938cba7e8366fa",
+      "declared_model_status": "two-logical-qubit EPC role-ring workload; model assumptions not device calibration",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-041",
+      "module": "exp041_analog",
+      "source": "src/th229_qccd/exp041_analog.py",
+      "source_present": true,
+      "source_sha256": "c45d9847c4cadfeda47c27a9953b2c473f2f07d8d9af843f2cb4461859636f2d",
+      "test": "tests/test_exp041_analog.py",
+      "test_present": true,
+      "test_sha256": "b8e2d4047705701205f714c2a8524aad2a03c0dd112ab60f149e9a0b2e6a1276",
+      "summary": "results/EXP-041/analog_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "93dd7a58085c5c4dbe211b7b87eb0802b475b2164e521574e9025f408dafd0bc",
+      "declared_model_status": "effective spin-model sensitivity; no calibrated analog hardware",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-042",
+      "module": "exp042_annealing",
+      "source": "src/th229_qccd/exp042_annealing.py",
+      "source_present": true,
+      "source_sha256": "3efdc0216e6a1f455dffd748999303d28b61658a9ad2b41a7bb1703255cfe778",
+      "test": "tests/test_exp042_annealing.py",
+      "test_present": true,
+      "test_sha256": "da7fa018e7d4dd766a6780794e3c64354d83ae3cd24c9c3633e8a37754101269",
+      "summary": "results/EXP-042/annealing_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "0427eccbe7cdb725afbab7772085e973d0dedea914d84c4eaf860495303ca8f8",
+      "declared_model_status": "small effective-Hamiltonian annealing sensitivity; no hardware or speedup claim",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-043",
+      "module": "exp043_network_migration",
+      "source": "src/th229_qccd/exp043_network_migration.py",
+      "source_present": true,
+      "source_sha256": "84d5a5b198da2af09626cb562e634be1f06ec1d91f1d906814125922ce0ad4c0",
+      "test": "tests/test_exp043_network_migration.py",
+      "test_present": true,
+      "test_sha256": "21b7ba1d5cf98da8589151e3eec065746eed0340dcaedbe147eb1927e0671fd6",
+      "summary": "results/EXP-043/network_migration_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "34d11471393eb11b39addb271a3e6c97bf782403ce539a5264816b2e6a880728",
+      "declared_model_status": "conditional on one initially established remote Bell resource; not hardware networking",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-044",
+      "module": "exp044_network_operations",
+      "source": "src/th229_qccd/exp044_network_operations.py",
+      "source_present": true,
+      "source_sha256": "b68e4c294605894f5efc86fa11a72094d878420b9942fabc33e4200574c33e1d",
+      "test": "tests/test_exp044_network_operations.py",
+      "test_present": true,
+      "test_sha256": "483326dea6e7d0fac81fdba987e9dcd28b515991901b2b3c8aa4aa1228b729c9",
+      "summary": "results/EXP-044/network_operations_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "ceb5016f8dac24e7a1899ef857bc0b942f8f943fda6920b5128a978df55af726",
+      "declared_model_status": "EPC network inventory sensitivity; no physical link or security deployment",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-045",
+      "module": "exp045_reference_comparison",
+      "source": "src/th229_qccd/exp045_reference_comparison.py",
+      "source_present": true,
+      "source_sha256": "27db856c8e3710c38ef76a22d73cec8fd39ed4cb1bdbe97fff02f701d7982e2b",
+      "test": "tests/test_exp045_reference_comparison.py",
+      "test_present": true,
+      "test_sha256": "e081eebb6596a73891619998b23fcfe4f35d586597858a49eabf046cbf0a1f15",
+      "summary": "results/EXP-045/reference_comparison_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "68d40e909d594143b7d43a71e40ae053a6cbd2b2ad83ff053b1744d1f727c1cd",
+      "declared_model_status": "matched-protocol theoretical sensitivity; no hardware superiority claim",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-046",
+      "module": "exp046_environmental_noise",
+      "source": "src/th229_qccd/exp046_environmental_noise.py",
+      "source_present": true,
+      "source_sha256": "f3e0b6429f4d90b8ab9686fbf74118076d6e92e9d6d56cc10e2811ff0688a458",
+      "test": "tests/test_exp046_environmental_noise.py",
+      "test_present": true,
+      "test_sha256": "a3327dcc515cdf5be65a3608448915206c28b48b386360e25b5a2a35c699e115",
+      "summary": "results/EXP-046/environment_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "82ac39d61eef553c919f7cc051d2277b92f98da3aae10daefa83df62f2081118",
+      "declared_model_status": "theoretical sensitivity only; no calibrated environmental coefficients",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-047",
+      "module": "exp047_logical_qec",
+      "source": "src/th229_qccd/exp047_logical_qec.py",
+      "source_present": true,
+      "source_sha256": "1f23910ef9e9283f734d20cdda04d6d96f4895c30dc1c53c66dc324d818cee8e",
+      "test": "tests/test_exp047_logical_qec.py",
+      "test_present": true,
+      "test_sha256": "5dade8b96ddcbefc5852ba00f56f34e90b44d7b9d6ed759eb137061283c38ae4",
+      "summary": "results/EXP-047/logical_qec_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "835ef43284ee475c4fe9d8cf6c117a185d20d3351e19af814afdfd758c909d82",
+      "declared_model_status": "Pauli/erasure circuit sensitivity, not fault-tolerance or threshold proof",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-048",
+      "module": "exp048_qccd_scalability",
+      "source": "src/th229_qccd/exp048_qccd_scalability.py",
+      "source_present": true,
+      "source_sha256": "bdc03396a4b6d2798fef643cda30c0dc2aeeb06083edbbaf2be22f29a8a3418a",
+      "test": "tests/test_exp048_qccd_scalability.py",
+      "test_present": true,
+      "test_sha256": "336c0a831b418750dd85b1d75b681d1f18116e0f829723561f57d0e7ba6780d9",
+      "summary": "results/EXP-048/scalability_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "3c557de7f071a57907fd07b92ed4520c8c15d1250963f9b78e5e548f317f379f",
+      "declared_model_status": "conservative scheduling plus thermal/Pauli proxy; not hardware or fault-tolerance proof",
+      "note": ""
+    },
+    {
+      "experiment": "EXP-049",
+      "module": "exp049_integrated_workflows",
+      "source": "src/th229_qccd/exp049_integrated_workflows.py",
+      "source_present": true,
+      "source_sha256": "9900c37c3fb2d8464401b5e21e8b2085df13e2411c0fbd4fe148892ec799ef7f",
+      "test": "tests/test_exp049_integrated_workflows.py",
+      "test_present": true,
+      "test_sha256": "e2c76b9286ef04a8cc196922321e9743643a9a980b5333c63a2fcf8fb6666dfe",
+      "summary": "results/EXP-049/integrated_workflow_summary.json",
+      "summary_status": "parsed",
+      "summary_sha256": "e019eb2dcd6d9848997d364d8e95ea7c5c19259345abb24ed975095b0ffc292c",
+      "declared_model_status": "integrated theoretical workflow, interface and reset assumptions are not experimentally validated",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "id": "1a",
+      "requirement": "Qubit basis, encoding, energy, frequency",
+      "design_scope": "modeled",
+      "experiments": "EXP-001;EXP-002;EXP-004;EXP-009;EXP-010;EXP-012",
+      "source_and_test_present": "EXP-001;EXP-002;EXP-004;EXP-009;EXP-010;EXP-012",
+      "parsed_summary": "EXP-002;EXP-004",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Nuclear ground/isomer and hyperfine candidates; verify chosen levels and spectroscopy."
+    },
+    {
+      "id": "1b",
+      "requirement": "Magnetic, electric and temperature sensitivity",
+      "design_scope": "partial",
+      "experiments": "EXP-004;EXP-006;EXP-018;EXP-021;EXP-046",
+      "source_and_test_present": "EXP-004;EXP-006;EXP-018;EXP-021;EXP-046",
+      "parsed_summary": "EXP-004;EXP-006;EXP-018;EXP-021;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Calibrate species field susceptibilities, trap and temperature response."
+    },
+    {
+      "id": "1c",
+      "requirement": "Initialization, control, readout and interactions",
+      "design_scope": "partial",
+      "experiments": "EXP-013;EXP-014;EXP-016;EXP-017;EXP-022",
+      "source_and_test_present": "EXP-013;EXP-014;EXP-016;EXP-017;EXP-022",
+      "parsed_summary": "EXP-014;EXP-016;EXP-017;EXP-022",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Microscopic optical pumping, repump, readout and nuclear entangling control."
+    },
+    {
+      "id": "2a",
+      "requirement": "T1 population decay, environmental cases and reference",
+      "design_scope": "partial",
+      "experiments": "EXP-003;EXP-014;EXP-018;EXP-019;EXP-045;EXP-046",
+      "source_and_test_present": "EXP-003;EXP-014;EXP-018;EXP-019;EXP-045;EXP-046",
+      "parsed_summary": "EXP-003;EXP-014;EXP-018;EXP-019;EXP-045;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Measure active and storage lifetime, field-dependent relaxation; independently verify references."
+    },
+    {
+      "id": "2b",
+      "requirement": "Ramsey, echo, T2*, field and laser fluctuations",
+      "design_scope": "modeled",
+      "experiments": "EXP-015;EXP-018;EXP-029;EXP-045;EXP-046",
+      "source_and_test_present": "EXP-015;EXP-018;EXP-029;EXP-045;EXP-046",
+      "parsed_summary": "EXP-015;EXP-018;EXP-029;EXP-045;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Acquire matched noise spectra and experimental coherence distributions."
+    },
+    {
+      "id": "2c",
+      "requirement": "Bloch vector, idle stability, purity and rotation errors",
+      "design_scope": "modeled",
+      "experiments": "EXP-015;EXP-017;EXP-018;EXP-019",
+      "source_and_test_present": "EXP-015;EXP-017;EXP-018;EXP-019",
+      "parsed_summary": "EXP-015;EXP-017;EXP-018;EXP-019",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Tomography, amplitude/phase calibration and repeatability."
+    },
+    {
+      "id": "3",
+      "requirement": "X/Y/Z/H, arbitrary/repeated gates and fidelity",
+      "design_scope": "modeled",
+      "experiments": "EXP-015;EXP-017;EXP-020;EXP-039;EXP-045",
+      "source_and_test_present": "EXP-015;EXP-017;EXP-020;EXP-039;EXP-045",
+      "parsed_summary": "EXP-015;EXP-017;EXP-020;EXP-039;EXP-045",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Leakage-aware process tomography and matched RB on physical qubits."
+    },
+    {
+      "id": "4a",
+      "requirement": "Two-qubit evolution, MS, Bell preparation and rate",
+      "design_scope": "partial",
+      "experiments": "EXP-021;EXP-022;EXP-039;EXP-045;EXP-046",
+      "source_and_test_present": "EXP-021;EXP-022;EXP-039;EXP-045;EXP-046",
+      "parsed_summary": "EXP-021;EXP-022;EXP-039;EXP-045;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Demonstrate two nuclear ions entangle; measure duty-cycle generation rate."
+    },
+    {
+      "id": "4b",
+      "requirement": "Motional, coupling, laser phase and neighbor crosstalk",
+      "design_scope": "partial",
+      "experiments": "EXP-022;EXP-039;EXP-046;EXP-048",
+      "source_and_test_present": "EXP-022;EXP-039;EXP-046;EXP-048",
+      "parsed_summary": "EXP-022;EXP-039;EXP-046;EXP-048",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Map observed correlated noise and spectator effects."
+    },
+    {
+      "id": "5a",
+      "requirement": "Harmonic motion, heating and electric field noise",
+      "design_scope": "modeled",
+      "experiments": "EXP-006;EXP-007;EXP-021;EXP-037;EXP-038;EXP-046",
+      "source_and_test_present": "EXP-006;EXP-007;EXP-021;EXP-037;EXP-038;EXP-046",
+      "parsed_summary": "EXP-006;EXP-007;EXP-021;EXP-037;EXP-038;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Measure electric noise spectrum and modes for each zone."
+    },
+    {
+      "id": "5b",
+      "requirement": "Carrier, red/blue sidebands, Lamb-Dicke and temperature",
+      "design_scope": "modeled",
+      "experiments": "EXP-006;EXP-008;EXP-021;EXP-022;EXP-038",
+      "source_and_test_present": "EXP-006;EXP-008;EXP-021;EXP-022;EXP-038",
+      "parsed_summary": "EXP-006;EXP-021;EXP-022;EXP-038",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Validate sideband coupling, cutoff convergence and nonthermal regimes physically."
+    },
+    {
+      "id": "6a",
+      "requirement": "Transport, repeated shuttling and internal preservation",
+      "design_scope": "partial",
+      "experiments": "EXP-037;EXP-039;EXP-048",
+      "source_and_test_present": "EXP-037;EXP-039;EXP-048",
+      "parsed_summary": "EXP-037;EXP-039;EXP-048",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Physical waveforms and internal state before/after each path."
+    },
+    {
+      "id": "6b",
+      "requirement": "Chain split/merge/reorder, junction, changing modes",
+      "design_scope": "partial",
+      "experiments": "EXP-038;EXP-048",
+      "source_and_test_present": "EXP-038;EXP-048",
+      "parsed_summary": "EXP-038;EXP-048",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Calibrate electrode waveforms, multimode spin-motion dynamics."
+    },
+    {
+      "id": "6c",
+      "requirement": "Storage, compute, measurement and recooling zones",
+      "design_scope": "partial",
+      "experiments": "EXP-016;EXP-019;EXP-037;EXP-038;EXP-048;EXP-049",
+      "source_and_test_present": "EXP-016;EXP-019;EXP-037;EXP-038;EXP-048;EXP-049",
+      "parsed_summary": "EXP-016;EXP-019;EXP-037;EXP-038;EXP-048;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Demonstrate zone-wise live-state recooling without state disturbance."
+    },
+    {
+      "id": "7",
+      "requirement": "SPAM 0/1, basis rotation, readout confusion and disturbance",
+      "design_scope": "partial",
+      "experiments": "EXP-016;EXP-017;EXP-039;EXP-045;EXP-046",
+      "source_and_test_present": "EXP-016;EXP-017;EXP-039;EXP-045;EXP-046",
+      "parsed_summary": "EXP-016;EXP-017;EXP-039;EXP-045;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Real measurement instrument, leakage classification and neighbor backaction."
+    },
+    {
+      "id": "8",
+      "requirement": "Single/two-qubit, interleaved, simultaneous, transport/storage RB",
+      "design_scope": "modeled",
+      "experiments": "EXP-020;EXP-039;EXP-045",
+      "source_and_test_present": "EXP-020;EXP-039;EXP-045",
+      "parsed_summary": "EXP-020;EXP-039;EXP-045",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Measured RB under matched protocol; leakage and SPAM fit uncertainty."
+    },
+    {
+      "id": "9a",
+      "requirement": "Lindblad/noise, intensity/phase/detuning and emission",
+      "design_scope": "modeled",
+      "experiments": "EXP-013;EXP-014;EXP-015;EXP-017;EXP-018;EXP-021;EXP-022;EXP-046",
+      "source_and_test_present": "EXP-013;EXP-014;EXP-015;EXP-017;EXP-018;EXP-021;EXP-022;EXP-046",
+      "parsed_summary": "EXP-014;EXP-015;EXP-017;EXP-018;EXP-021;EXP-022;EXP-046",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Identify physical noise channels, correlations and drift."
+    },
+    {
+      "id": "9b",
+      "requirement": "Uncertainty, stress, correlated noise and long duration",
+      "design_scope": "partial",
+      "experiments": "EXP-018;EXP-019;EXP-029;EXP-036;EXP-046;EXP-049",
+      "source_and_test_present": "EXP-018;EXP-019;EXP-029;EXP-036;EXP-046;EXP-049",
+      "parsed_summary": "EXP-018;EXP-019;EXP-029;EXP-036;EXP-046;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Assumed ranges are not confidence intervals; measure distributions and tails."
+    },
+    {
+      "id": "10a",
+      "requirement": "2/4/8/16/32 qubits, timing and parallel capacity",
+      "design_scope": "partial",
+      "experiments": "EXP-027;EXP-028;EXP-040;EXP-048",
+      "source_and_test_present": "EXP-027;EXP-028;EXP-040;EXP-048",
+      "parsed_summary": "EXP-027;EXP-028;EXP-040;EXP-048",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Scalable physical routing, multi-job scheduler, control hardware capacity."
+    },
+    {
+      "id": "10b",
+      "requirement": "Transport overhead, crosstalk, accumulated error and QEC resources",
+      "design_scope": "partial",
+      "experiments": "EXP-036;EXP-038;EXP-039;EXP-047;EXP-048",
+      "source_and_test_present": "EXP-036;EXP-038;EXP-039;EXP-047;EXP-048",
+      "parsed_summary": "EXP-036;EXP-038;EXP-039;EXP-047;EXP-048",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "No full 32-ion density matrix or error-corrected computer demonstrated."
+    },
+    {
+      "id": "11",
+      "requirement": "Bit/phase errors, syndromes, leakage, logical vs physical error",
+      "design_scope": "partial",
+      "experiments": "EXP-031;EXP-032;EXP-033;EXP-034;EXP-035;EXP-036;EXP-047",
+      "source_and_test_present": "EXP-031;EXP-032;EXP-033;EXP-034;EXP-035;EXP-036;EXP-047",
+      "parsed_summary": "EXP-031;EXP-032;EXP-033;EXP-034;EXP-035;EXP-036;EXP-047",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Nominal logical suppression not established; larger codes and fault tolerance unproven."
+    },
+    {
+      "id": "12",
+      "requirement": "Matched reference comparison and uncertainty",
+      "design_scope": "partial",
+      "experiments": "EXP-045;EXP-046;EXP-047;EXP-048;EXP-049",
+      "source_and_test_present": "EXP-045;EXP-046;EXP-047;EXP-048;EXP-049",
+      "parsed_summary": "EXP-045;EXP-046;EXP-047;EXP-048;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "No matched experimental data; no comparable Ca logical-error estimate."
+    },
+    {
+      "id": "EPC",
+      "requirement": "EPC finite resource, state transfer, rolling handoff/reuse",
+      "design_scope": "partial",
+      "experiments": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-027;EXP-028;EXP-029;EXP-030;EXP-040;EXP-043;EXP-044;EXP-049",
+      "source_and_test_present": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-027;EXP-028;EXP-029;EXP-030;EXP-040;EXP-043;EXP-044;EXP-049",
+      "parsed_summary": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-027;EXP-028;EXP-029;EXP-030;EXP-040;EXP-043;EXP-044;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "No cloning; measured transfer/reset fidelity and latency required."
+    },
+    {
+      "id": "ANA",
+      "requirement": "Analogue quantum simulation",
+      "design_scope": "partial",
+      "experiments": "EXP-041;EXP-049",
+      "source_and_test_present": "EXP-041;EXP-049",
+      "parsed_summary": "EXP-041;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Effective interactions and motion screens; verify sideband Hamiltonian physically."
+    },
+    {
+      "id": "ANN",
+      "requirement": "Annealing: schedule, Ising gaps and ground-state success",
+      "design_scope": "partial",
+      "experiments": "EXP-042;EXP-049",
+      "source_and_test_present": "EXP-042;EXP-049",
+      "parsed_summary": "EXP-042;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Small instances; no quantum advantage or optimization speedup claim."
+    },
+    {
+      "id": "NET",
+      "requirement": "Distributed networking, migration, EQCP/EQP/EQCMP, inventory",
+      "design_scope": "partial",
+      "experiments": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-030;EXP-043;EXP-044;EXP-049",
+      "source_and_test_present": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-030;EXP-043;EXP-044;EXP-049",
+      "parsed_summary": "EXP-023;EXP-024;EXP-025;EXP-026;EXP-030;EXP-043;EXP-044;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Network reference memory distinct from Th; conversion interface and secure implementation unvalidated."
+    },
+    {
+      "id": "RESET",
+      "requirement": "Motional cooling vs nuclear reset, repump and live-state refresh",
+      "design_scope": "partial",
+      "experiments": "EXP-006;EXP-007;EXP-016;EXP-019;EXP-037;EXP-038;EXP-040;EXP-049",
+      "source_and_test_present": "EXP-006;EXP-007;EXP-016;EXP-019;EXP-037;EXP-038;EXP-040;EXP-049",
+      "parsed_summary": "EXP-006;EXP-007;EXP-016;EXP-019;EXP-037;EXP-038;EXP-040;EXP-049",
+      "evidence_status": "complete_source_inventory",
+      "hardware_status": "not_established",
+      "remaining_validation": "Live-state handoff before reset; calibrate cooler, nuclear reset and leakage recovery."
+    }
+  ],
+  "comparison": [
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "intrinsic T1",
+      "unit": "s",
+      "th229": 2019.773057244549,
+      "ca40": 1.168,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Th",
+      "source": "EXP-045",
+      "qualification": "Different encodings; literature values carried forward from EXP-045."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "operational population 1/e",
+      "unit": "s",
+      "th229": 0.5998218150857292,
+      "ca40": 1.168,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Active control loss proxy, not intrinsic T1."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Ramsey 1/e",
+      "unit": "s",
+      "th229": 0.16715705958951455,
+      "ca40": 0.18955391856658846,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Unconditional coherence proxy."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Echo 1/e",
+      "unit": "s",
+      "th229": 0.43451096536100453,
+      "ca40": 0.6870108882124196,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Assumed noise and pulse conditions."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "X average fidelity",
+      "unit": "fraction",
+      "th229": 0.9730588795025942,
+      "ca40": 0.998420252024924,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Includes leakage/loss."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "MS average fidelity",
+      "unit": "fraction",
+      "th229": 0.45517761027707576,
+      "ca40": 0.7919527648275221,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Includes leakage/loss."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Bell target fidelity",
+      "unit": "fraction",
+      "th229": 0.441162386673138,
+      "ca40": 0.7485219711062444,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Not average gate fidelity."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Preparation error",
+      "unit": "fraction",
+      "th229": 0.005,
+      "ca40": 0.005,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Same assumed error, not measured."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Measurement error",
+      "unit": "fraction",
+      "th229": 0.01,
+      "ca40": 0.01,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Same assumed error, not measured."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "SPAM identity error",
+      "unit": "fraction",
+      "th229": 0.0149,
+      "ca40": 0.0149,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Assumed composition."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Heating",
+      "unit": "quanta/s",
+      "th229": 10.0,
+      "ca40": 6.361948535238696,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Same electric-field spectrum; distinct mass/charge."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Transport corrected Favg",
+      "unit": "fraction",
+      "th229": 0.9967555000663703,
+      "ca40": 0.9982994290454658,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Assumed common waveform/phase correction."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Carrier pi duration",
+      "unit": "s",
+      "th229": 0.004,
+      "ca40": 0.004,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Equal-duration or native-speed assumption."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "MS duration",
+      "unit": "s",
+      "th229": 0.028439018491236284,
+      "ca40": 0.058390748885511774,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "Th",
+      "source": "EXP-045",
+      "qualification": "Mode-dependent model."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Transport overhead",
+      "unit": "s",
+      "th229": 0.0011203,
+      "ca40": 0.0011203,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Single prescribed transport and recooling proxy."
+    },
+    {
+      "scenario": "equal_carrier_duration",
+      "metric": "Logical error rate",
+      "unit": "fraction",
+      "th229": null,
+      "ca40": null,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "unavailable",
+      "source": "EXP-045",
+      "qualification": "No matched Ca code result; do not substitute EXP-047 workload failure."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "intrinsic T1",
+      "unit": "s",
+      "th229": 2019.773057244549,
+      "ca40": 1.168,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Th",
+      "source": "EXP-045",
+      "qualification": "Different encodings; literature values carried forward from EXP-045."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "operational population 1/e",
+      "unit": "s",
+      "th229": 0.5998218150857292,
+      "ca40": 1.168,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Active control loss proxy, not intrinsic T1."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Ramsey 1/e",
+      "unit": "s",
+      "th229": 0.16715705958951455,
+      "ca40": 0.18955391856658846,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Unconditional coherence proxy."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Echo 1/e",
+      "unit": "s",
+      "th229": 0.43451096536100453,
+      "ca40": 0.6870108882124196,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Assumed noise and pulse conditions."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "X average fidelity",
+      "unit": "fraction",
+      "th229": 0.9730588795025942,
+      "ca40": 0.9998291444340782,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Includes leakage/loss."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "MS average fidelity",
+      "unit": "fraction",
+      "th229": 0.45517761027707576,
+      "ca40": 0.998830944351386,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Includes leakage/loss."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Bell target fidelity",
+      "unit": "fraction",
+      "th229": 0.441162386673138,
+      "ca40": 0.9985349470977921,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Not average gate fidelity."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Preparation error",
+      "unit": "fraction",
+      "th229": 0.005,
+      "ca40": 0.005,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Same assumed error, not measured."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Measurement error",
+      "unit": "fraction",
+      "th229": 0.01,
+      "ca40": 0.01,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Same assumed error, not measured."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "SPAM identity error",
+      "unit": "fraction",
+      "th229": 0.0149,
+      "ca40": 0.0149,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Assumed composition."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Heating",
+      "unit": "quanta/s",
+      "th229": 10.0,
+      "ca40": 6.361948535238696,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Same electric-field spectrum; distinct mass/charge."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Transport corrected Favg",
+      "unit": "fraction",
+      "th229": 0.9967555000663703,
+      "ca40": 0.9982994290454658,
+      "preferred_direction": "larger",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Assumed common waveform/phase correction."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Carrier pi duration",
+      "unit": "s",
+      "th229": 0.004,
+      "ca40": 2e-05,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Equal-duration or native-speed assumption."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "MS duration",
+      "unit": "s",
+      "th229": 0.028439018491236284,
+      "ca40": 0.0002919537444275589,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "Ca",
+      "source": "EXP-045",
+      "qualification": "Mode-dependent model."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Transport overhead",
+      "unit": "s",
+      "th229": 0.0011203,
+      "ca40": 0.0011203,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "equal",
+      "source": "EXP-045",
+      "qualification": "Single prescribed transport and recooling proxy."
+    },
+    {
+      "scenario": "illustrative_native_speed",
+      "metric": "Logical error rate",
+      "unit": "fraction",
+      "th229": null,
+      "ca40": null,
+      "preferred_direction": "smaller",
+      "modeled_numeric_advantage": "unavailable",
+      "source": "EXP-045",
+      "qualification": "No matched Ca code result; do not substitute EXP-047 workload failure."
+    }
+  ],
+  "checks": [
+    {
+      "id": "workflow_bounds_epc_direct",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.014816787744495241,
+        0.027358668801185506,
+        0.8333333333333334
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_epc_sympathetic",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.0181510497417194,
+        0.03399190717678748,
+        0.84375
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_stationary_direct",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.033291474212550305,
+        0.057262125575562074,
+        0.9270833333333334
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_epc_three_sites",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.01699196180859271,
+        0.03395899645888712,
+        0.8854166666666666
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_ideal_epc",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.9999999999999996,
+        0.9999999999999997,
+        1.0
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_interface_unavailable",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_local_only",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.03495065354865306,
+        0.05230827223966339,
+        1.0
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "workflow_bounds_reset_stress",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "met",
+      "criterion": "0 <= unconditional fidelity <= survival <= completion <= 1"
+    },
+    {
+      "id": "resource_trace_epc_direct",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        "structured artifact inspected"
+      ],
+      "status": "met",
+      "criterion": "Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+    },
+    {
+      "id": "resource_trace_ideal_epc",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        "structured artifact inspected"
+      ],
+      "status": "met",
+      "criterion": "Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+    },
+    {
+      "id": "resource_trace_reset_stress",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        "structured artifact inspected"
+      ],
+      "status": "met",
+      "criterion": "Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+    },
+    {
+      "id": "ideal_workflow",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        1.0,
+        0.9999999999999996,
+        0.9999999999999997
+      ],
+      "status": "met",
+      "criterion": "Ideal completion, unconditional fidelity and survival are one"
+    },
+    {
+      "id": "absent_interface",
+      "kind": "integrity",
+      "source": "EXP-049",
+      "values": [
+        0.0,
+        0.0
+      ],
+      "status": "met",
+      "criterion": "No completion or network pair consumption without interface"
+    },
+    {
+      "id": "schedule_2",
+      "kind": "integrity",
+      "source": "EXP-048",
+      "values": [
+        true,
+        0.13873767396494502
+      ],
+      "status": "met",
+      "criterion": "Recorded schedule audit passes with positive execution time"
+    },
+    {
+      "id": "schedule_4",
+      "kind": "integrity",
+      "source": "EXP-048",
+      "values": [
+        true,
+        0.19906531094741747
+      ],
+      "status": "met",
+      "criterion": "Recorded schedule audit passes with positive execution time"
+    },
+    {
+      "id": "schedule_8",
+      "kind": "integrity",
+      "source": "EXP-048",
+      "values": [
+        true,
+        0.3197605849123629
+      ],
+      "status": "met",
+      "criterion": "Recorded schedule audit passes with positive execution time"
+    },
+    {
+      "id": "schedule_16",
+      "kind": "integrity",
+      "source": "EXP-048",
+      "values": [
+        true,
+        0.7224654068071964
+      ],
+      "status": "met",
+      "criterion": "Recorded schedule audit passes with positive execution time"
+    },
+    {
+      "id": "schedule_32",
+      "kind": "integrity",
+      "source": "EXP-048",
+      "values": [
+        true,
+        1.376475176631926
+      ],
+      "status": "met",
+      "criterion": "Recorded schedule audit passes with positive execution time"
+    },
+    {
+      "id": "single_gate_range",
+      "kind": "integrity",
+      "source": "EXP-046",
+      "values": [
+        0.9731396448550479
+      ],
+      "status": "met",
+      "criterion": "Probability in [0,1]"
+    },
+    {
+      "id": "single_gate_target",
+      "kind": "illustrative_target",
+      "source": "EXP-046",
+      "values": [
+        0.9731396448550479
+      ],
+      "status": "not_met",
+      "criterion": "Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+    },
+    {
+      "id": "two_gate_range",
+      "kind": "integrity",
+      "source": "EXP-046",
+      "values": [
+        0.4548335177818359
+      ],
+      "status": "met",
+      "criterion": "Probability in [0,1]"
+    },
+    {
+      "id": "two_gate_target",
+      "kind": "illustrative_target",
+      "source": "EXP-046",
+      "values": [
+        0.4548335177818359
+      ],
+      "status": "not_met",
+      "criterion": "Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+    },
+    {
+      "id": "transport_range",
+      "kind": "integrity",
+      "source": "EXP-046",
+      "values": [
+        0.9967551734931521
+      ],
+      "status": "met",
+      "criterion": "Probability in [0,1]"
+    },
+    {
+      "id": "transport_target",
+      "kind": "illustrative_target",
+      "source": "EXP-046",
+      "values": [
+        0.9967551734931521
+      ],
+      "status": "met",
+      "criterion": "Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+    },
+    {
+      "id": "survival_bound_41",
+      "kind": "integrity",
+      "source": "EXP-041",
+      "values": [
+        0.003492696299130716,
+        0.0035245588481878734
+      ],
+      "status": "met",
+      "criterion": "Unconditional metric bounded by retained population"
+    },
+    {
+      "id": "survival_bound_42",
+      "kind": "integrity",
+      "source": "EXP-042",
+      "values": [
+        0.00031991493436743756,
+        0.0035245588481878946
+      ],
+      "status": "met",
+      "criterion": "Unconditional metric bounded by retained population"
+    },
+    {
+      "id": "passive_reset_consistency",
+      "kind": "integrity",
+      "source": "EXP-046/049",
+      "values": [
+        9301.398665684612,
+        2019.773057244549
+      ],
+      "status": "met",
+      "criterion": "Passive reset time equals T1 ln(100); not active preparation"
+    },
+    {
+      "id": "qec_bounds",
+      "kind": "integrity",
+      "source": "EXP-047",
+      "values": [
+        1.0,
+        1.0,
+        0.9386666666666666
+      ],
+      "status": "met",
+      "criterion": "All workload joint failure probabilities are in [0,1]"
+    },
+    {
+      "id": "qec_suppression",
+      "kind": "illustrative_target",
+      "source": "EXP-047",
+      "values": [
+        1.0,
+        1.0,
+        0.9386666666666666
+      ],
+      "status": "not_met",
+      "criterion": "Encoded joint failure strictly below both uncoded comparisons (point estimate only)"
+    },
+    {
+      "id": "workflow_target",
+      "kind": "illustrative_target",
+      "source": "EXP-049",
+      "values": [
+        0.014816787744495241
+      ],
+      "status": "not_met",
+      "criterion": "End-to-end mean unconditional fidelity >= 0.99 (illustrative)"
+    },
+    {
+      "id": "epc_vs_stationary",
+      "kind": "illustrative_target",
+      "source": "EXP-049",
+      "values": [
+        0.014816787744495241,
+        0.033291474212550305
+      ],
+      "status": "not_met",
+      "criterion": "EPC fidelity strictly improves on stationary comparator; point estimate only"
+    },
+    {
+      "id": "motion_screen_32",
+      "kind": "illustrative_target",
+      "source": "EXP-048",
+      "values": [
+        0.0
+      ],
+      "status": "not_met",
+      "criterion": "All nominal 32-ion MS events pass the Lamb-Dicke screen"
+    }
+  ],
+  "headline": [
+    {
+      "metric": "Th intrinsic T1",
+      "unit": "s",
+      "source": "EXP-046",
+      "value": 2019.773057244549
+    },
+    {
+      "metric": "Th active Ramsey 1/e",
+      "unit": "s",
+      "source": "EXP-046",
+      "value": 0.16622097383830417
+    },
+    {
+      "metric": "Th active echo 1/e",
+      "unit": "s",
+      "source": "EXP-046",
+      "value": 0.42715044984368195
+    },
+    {
+      "metric": "Th X unconditional Favg",
+      "unit": "fraction",
+      "source": "EXP-046",
+      "value": 0.9731396448550479
+    },
+    {
+      "metric": "Th MS unconditional Favg",
+      "unit": "fraction",
+      "source": "EXP-046",
+      "value": 0.4548335177818359
+    },
+    {
+      "metric": "Th MS surviving population",
+      "unit": "fraction",
+      "source": "EXP-046",
+      "value": 0.5120848721168259
+    },
+    {
+      "metric": "Analogue unconditional target fidelity",
+      "unit": "fraction",
+      "source": "EXP-041",
+      "value": 0.003492696299130716
+    },
+    {
+      "metric": "Annealing unconditional ground probability",
+      "unit": "fraction",
+      "source": "EXP-042",
+      "value": 0.00031991493436743756
+    },
+    {
+      "metric": "Reference-network direct mean teleport fidelity",
+      "unit": "fraction",
+      "source": "EXP-044",
+      "value": 0.9515064702077285
+    },
+    {
+      "metric": "32-ion schedule speedup",
+      "unit": "ratio",
+      "source": "EXP-048",
+      "value": 1.6651374629562299
+    },
+    {
+      "metric": "32-ion nominal motional screen pass fraction",
+      "unit": "fraction",
+      "source": "EXP-048",
+      "value": 0.0
+    },
+    {
+      "metric": "EPC completed fraction",
+      "unit": "fraction",
+      "source": "EXP-049",
+      "value": 0.8333333333333334
+    },
+    {
+      "metric": "EPC unconditional fidelity",
+      "unit": "fraction",
+      "source": "EXP-049",
+      "value": 0.014816787744495241
+    },
+    {
+      "metric": "EPC retained population",
+      "unit": "fraction",
+      "source": "EXP-049",
+      "value": 0.027358668801185506
+    },
+    {
+      "metric": "Stationary unconditional fidelity",
+      "unit": "fraction",
+      "source": "EXP-049",
+      "value": 0.033291474212550305
+    },
+    {
+      "metric": "Passive nuclear reset to 99%",
+      "unit": "s",
+      "source": "EXP-049",
+      "value": 9301.398665684612
+    }
+  ],
+  "uncertainty": [
+    {
+      "metric": "active_ramsey_s",
+      "source": "EXP-046",
+      "minimum": 0.015609922057722546,
+      "p05": 0.019408055617673337,
+      "median": 0.05885719061998159,
+      "p95": 0.18133148731963922,
+      "maximum": 0.31320126171029894,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "active_echo_s",
+      "source": "EXP-046",
+      "minimum": 0.09787254177794108,
+      "p05": 0.1367822030844767,
+      "median": 0.240233479829005,
+      "p95": 0.4522971995671894,
+      "maximum": 0.8343400029596799,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "X_Favg",
+      "source": "EXP-046",
+      "minimum": 0.9378369909290583,
+      "p05": 0.9455444415438145,
+      "median": 0.963720871108966,
+      "p95": 0.9817305201424327,
+      "maximum": 0.9864540340398126,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "MS_Favg",
+      "source": "EXP-046",
+      "minimum": 0.06363045677077427,
+      "p05": 0.10236554147176988,
+      "median": 0.24430951508491777,
+      "p95": 0.47140389831169693,
+      "maximum": 0.5391828028160083,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "MS_survival",
+      "source": "EXP-046",
+      "minimum": 0.2384502727786375,
+      "p05": 0.26264501907967464,
+      "median": 0.4409362928416284,
+      "p95": 0.6741990590571992,
+      "maximum": 0.719690104702329,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "transport_corrected_Favg",
+      "source": "EXP-046",
+      "minimum": 0.993693951935389,
+      "p05": 0.9945889768688979,
+      "median": 0.9960424865755304,
+      "p95": 0.9973437151478636,
+      "maximum": 0.9976888629624913,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "heating_quanta_s",
+      "source": "EXP-046",
+      "minimum": 0.9819856034406863,
+      "p05": 3.5599214243827086,
+      "median": 24.713275843751557,
+      "p95": 50.08598965146218,
+      "maximum": 58.04811123546295,
+      "qualification": "Sampled assumed parameter ranges; not experimentally calibrated confidence intervals"
+    },
+    {
+      "metric": "epc_direct_unconditional_fidelity",
+      "source": "EXP-049",
+      "minimum": null,
+      "p05": null,
+      "median": null,
+      "p95": null,
+      "maximum": null,
+      "trial_mean": 0.014816787744495241,
+      "monte_carlo_sem": 0.0011840147397369025,
+      "qualification": "Monte Carlo SEM measures simulation sampling variation only"
+    },
+    {
+      "metric": "epc_sympathetic_unconditional_fidelity",
+      "source": "EXP-049",
+      "minimum": null,
+      "p05": null,
+      "median": null,
+      "p95": null,
+      "maximum": null,
+      "trial_mean": 0.0181510497417194,
+      "monte_carlo_sem": 0.0015276108842702165,
+      "qualification": "Monte Carlo SEM measures simulation sampling variation only"
+    },
+    {
+      "metric": "stationary_direct_unconditional_fidelity",
+      "source": "EXP-049",
+      "minimum": null,
+      "p05": null,
+      "median": null,
+      "p95": null,
+      "maximum": null,
+      "trial_mean": 0.033291474212550305,
+      "monte_carlo_sem": 0.003099006193826532,
+      "qualification": "Monte Carlo SEM measures simulation sampling variation only"
+    },
+    {
+      "metric": "epc_three_sites_unconditional_fidelity",
+      "source": "EXP-049",
+      "minimum": null,
+      "p05": null,
+      "median": null,
+      "p95": null,
+      "maximum": null,
+      "trial_mean": 0.01699196180859271,
+      "monte_carlo_sem": 0.00138835987758617,
+      "qualification": "Monte Carlo SEM measures simulation sampling variation only"
+    }
+  ],
+  "loss_budget": [
+    {
+      "gate": "X",
+      "ions": 1,
+      "duration_s": 0.004,
+      "target_survival": 0.95,
+      "max_independent_loss_rate_per_ion_s": 12.823323596887644,
+      "model_loss_rate_per_ion_s": 6.717343496046533,
+      "model_reduction_factor_needed": 0.5238379461684102,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    },
+    {
+      "gate": "X",
+      "ions": 1,
+      "duration_s": 0.004,
+      "target_survival": 0.99,
+      "max_independent_loss_rate_per_ion_s": 2.5125839633753624,
+      "model_loss_rate_per_ion_s": 6.717343496046533,
+      "model_reduction_factor_needed": 2.673480207611677,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    },
+    {
+      "gate": "X",
+      "ions": 1,
+      "duration_s": 0.004,
+      "target_survival": 0.999,
+      "max_independent_loss_rate_per_ion_s": 0.2501250833958836,
+      "model_loss_rate_per_ion_s": 6.717343496046533,
+      "model_reduction_factor_needed": 26.855937056959252,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    },
+    {
+      "gate": "MS",
+      "ions": 2,
+      "duration_s": 0.028439018491236284,
+      "target_survival": 0.95,
+      "max_independent_loss_rate_per_ion_s": 0.9018119666006937,
+      "model_loss_rate_per_ion_s": 11.766666666666666,
+      "model_reduction_factor_needed": 13.047804977594332,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    },
+    {
+      "gate": "MS",
+      "ions": 2,
+      "duration_s": 0.028439018491236284,
+      "target_survival": 0.99,
+      "max_independent_loss_rate_per_ion_s": 0.1766997664950804,
+      "model_loss_rate_per_ion_s": 11.766666666666666,
+      "model_reduction_factor_needed": 66.59129720465289,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    },
+    {
+      "gate": "MS",
+      "ions": 2,
+      "duration_s": 0.028439018491236284,
+      "target_survival": 0.999,
+      "max_independent_loss_rate_per_ion_s": 0.01759027537978933,
+      "model_loss_rate_per_ion_s": 11.766666666666666,
+      "model_reduction_factor_needed": 668.9302135762009,
+      "qualification": "Loss-only necessary condition; excludes all other gate errors."
+    }
+  ],
+  "validation_plan": [
+    {
+      "stage": 1,
+      "workstream": "Spectroscopy and trapping",
+      "scope": "Single-ion 229Th3+ confinement, selected nuclear/hyperfine levels and line calibration",
+      "acceptance_evidence": "Measured resonance, state lifetime and uncertainties; stable confinement",
+      "checklist_ids": "1a,1b,2a",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 2,
+      "workstream": "Initialization, motion and cooling",
+      "scope": "Nuclear-state preparation and leakage repump; motional thermometry; internal-state-preserving cooling",
+      "acceptance_evidence": "Confusion matrix, nbar, reset success/time, live-state disturbance and heating spectrum",
+      "checklist_ids": "1c,5a,5b,7,RESET",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 3,
+      "workstream": "Coherent control and protected storage",
+      "scope": "Ramsey/echo, storage shelving and return, laser noise, leakage-aware single-qubit gates",
+      "acceptance_evidence": "Measured T1/T2*, echo, and unconditional/conditional gate fidelity; repetition across days",
+      "checklist_ids": "2b,2c,3,8,9a,9b",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 4,
+      "workstream": "Two-ion gates and crosstalk",
+      "scope": "Demonstrate nuclear Bell preparation, MS/sideband dynamics and simultaneous control",
+      "acceptance_evidence": "Bell fidelity, unconditional gate fidelity, survival, duration, spectator map, uncertainty",
+      "checklist_ids": "4a,4b",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 5,
+      "workstream": "QCCD transport and real reuse",
+      "scope": "Shuttle, split, merge, reorder, junction, recool, then test internal state and later gates",
+      "acceptance_evidence": "Path-specific motion and process fidelity, timing, repeated cycles, state handoff before reset",
+      "checklist_ids": "6a,6b,6c,EPC",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 6,
+      "workstream": "Networking interface",
+      "scope": "Verify photonic transduction/receiver for actual Th encoding or specified transducer",
+      "acceptance_evidence": "Herald statistics, conditional and unconditional teleportation fidelity, latency and resource accounting",
+      "checklist_ids": "NET",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 7,
+      "workstream": "Error correction and scaling",
+      "scope": "Compare encoded and uncoded workload with leakage, resets and syndrome overhead",
+      "acceptance_evidence": "Statistically supported logical suppression with matched workload and repeated rounds; resource feasibility",
+      "checklist_ids": "10a,10b,11",
+      "hardware_status": "not_established"
+    },
+    {
+      "stage": 8,
+      "workstream": "Integrated service demonstrations",
+      "scope": "Digital, analogue, annealing and optional networking under common measured resource model",
+      "acceptance_evidence": "End-to-end fidelity, survival, completion, time, opex-independent reproducibility; matched reference protocols",
+      "checklist_ids": "12,ANA,ANN,EPC,NET",
+      "hardware_status": "not_established"
+    }
+  ],
+  "baseline_changes": null,
+  "software_versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "qutip": "5.4.0",
+    "pytest": "9.2.0",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}

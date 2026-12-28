@@ -1,0 +1,2622 @@
+{
+  "status": "matched-protocol theoretical sensitivity; no hardware superiority claim",
+  "ions": [
+    {
+      "name": "229Th3+",
+      "encoding": "nuclear ground/isomer, active 7S control manifold",
+      "mass_kg": 3.803135075e-25,
+      "charge_e": 3,
+      "wavelength_nm": 148.382183,
+      "t1_s": 2019.773057244549,
+      "t1_low_s": 1586.9645449778598,
+      "t1_high_s": 2885.3900817779268,
+      "pi_s": 0.004,
+      "idle_loss_s": 1.6666666666666667,
+      "driven_loss_s": 6.717343496046533,
+      "ms_loss_s": 11.766666666666666,
+      "source": "https://www.nature.com/articles/s41586-024-07296-1"
+    },
+    {
+      "name": "40Ca+",
+      "encoding": "electronic optical S1/2-D5/2",
+      "mass_kg": 6.64215627568e-26,
+      "charge_e": 1,
+      "wavelength_nm": 729.0,
+      "t1_s": 1.168,
+      "t1_low_s": 1.161,
+      "t1_high_s": 1.175,
+      "pi_s": 2e-05,
+      "idle_loss_s": 0.0,
+      "driven_loss_s": 0.0,
+      "ms_loss_s": 0.0,
+      "source": "https://arxiv.org/abs/physics/0002026"
+    }
+  ],
+  "cases": {
+    "equal_carrier_duration": {
+      "environment": {
+        "trap_hz": 1000000.0,
+        "heating_th_quanta_s": 10.0,
+        "nbar": 0.05,
+        "slow_frequency_hz": 1.0,
+        "ou_frequency_hz": 0.6,
+        "ou_tau_s": 0.2,
+        "pure_dephasing_s": 0.1,
+        "frequency_policy": "equal_hz",
+        "angle_error_fraction": 0.01,
+        "ms_detuning_hz": 1.0,
+        "transport_distance_m": 0.0002,
+        "shuttle_s": 2.03e-05,
+        "dwell_s": 0.0001,
+        "cooling_s": 0.001,
+        "cooling_rate_s": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "transport_phase_hz": 100.0,
+        "cooling_contrast": 0.999,
+        "cooling_loss": 0.001,
+        "prep_flip": 0.005,
+        "readout_flip": 0.01
+      },
+      "profiles": {
+        "229Th3+": {
+          "ion": "229Th3+",
+          "encoding": "nuclear ground/isomer, active 7S control manifold",
+          "transition_frequency_hz": 2020407382738128.2,
+          "T1_s": 2019.773057244549,
+          "T1_reported_low_s": 1586.9645449778598,
+          "T1_reported_high_s": 2885.3900817779268,
+          "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+          "active_population_1e_s": 0.5998218150857292,
+          "ramsey_1e_s": 0.16715705958951455,
+          "ramsey_conditional_1e_s": 0.19807651706782733,
+          "echo_1e_s": 0.43451096536100453,
+          "echo_conditional_1e_s": 0.8240433240555353,
+          "pi_s": 0.004,
+          "ms_s": 0.028439018491236284,
+          "heating_quanta_s": 10.0,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.9730588795025942,
+            "survival": 0.9734883961299338,
+            "conditional_fidelity": 0.9995587860841001
+          },
+          "H": {
+            "unconditional_fidelity": 0.986513216040514,
+            "survival": 0.9866551556293283,
+            "conditional_fidelity": 0.9998561406302856
+          },
+          "MS": {
+            "unconditional_fidelity": 0.45517761027707576,
+            "survival": 0.5120848721168257,
+            "conditional_fidelity": 0.8888714255421954
+          },
+          "bell_unconditional_fidelity": 0.441162386673138,
+          "bell_conditional_fidelity": 0.8615024787775655,
+          "bell_fidelity_weighted_attempt_rate_hz": 15.512574275694002,
+          "motion": {
+            "eta_com": 0.14065183020407798,
+            "eta_rms_initial": 0.14751688402936278,
+            "eta_rms_heated": 0.18169583784462068,
+            "nominal_detuning_hz": 35.162957551019495,
+            "nbar_after_diffusion": 0.33439018491236283,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 1.0594195349329611,
+            "nbar_before_recooling": 1.1106225349329613,
+            "nbar_after_recooling": 0.1978629747561034,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9205663636673923,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9232100302159968
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9967555000663703,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9996179652580868
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        },
+        "40Ca+": {
+          "ion": "40Ca+",
+          "encoding": "electronic optical S1/2-D5/2",
+          "transition_frequency_hz": 411237939643347.06,
+          "T1_s": 1.168,
+          "T1_reported_low_s": 1.161,
+          "T1_reported_high_s": 1.175,
+          "intrinsic_relaxation_only_T2_limit_s": 2.336,
+          "active_population_1e_s": 1.168,
+          "ramsey_1e_s": 0.18955391856658846,
+          "ramsey_conditional_1e_s": 0.18955391856658846,
+          "echo_1e_s": 0.6870108882124196,
+          "echo_conditional_1e_s": 0.6870108882124196,
+          "pi_s": 0.004,
+          "ms_s": 0.058390748885511774,
+          "heating_quanta_s": 6.361948535238696,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.998420252024924,
+            "survival": 1.0,
+            "conditional_fidelity": 0.998420252024924
+          },
+          "H": {
+            "unconditional_fidelity": 0.999286201111138,
+            "survival": 1.0,
+            "conditional_fidelity": 0.999286201111138
+          },
+          "MS": {
+            "unconditional_fidelity": 0.7919527648275221,
+            "survival": 0.9999999999999993,
+            "conditional_fidelity": 0.7919527648275226
+          },
+          "bell_unconditional_fidelity": 0.7485219711062444,
+          "bell_conditional_fidelity": 0.7485219711062451,
+          "bell_fidelity_weighted_attempt_rate_hz": 12.819187720539267,
+          "motion": {
+            "eta_com": 0.06850400236932912,
+            "eta_rms_initial": 0.07184760382002141,
+            "eta_rms_heated": 0.09299800898369323,
+            "nominal_detuning_hz": 17.12600059233228,
+            "nbar_after_diffusion": 0.42147893934367214,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 0.18502708880338575,
+            "nbar_before_recooling": 0.23579243121217497,
+            "nbar_after_recooling": 0.07789474751546129,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9220044791130456,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9229274065195652
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9982994290454658,
+              "survival": 0.999,
+              "conditional_fidelity": 0.999298727773239
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        }
+      }
+    },
+    "illustrative_native_speed": {
+      "environment": {
+        "trap_hz": 1000000.0,
+        "heating_th_quanta_s": 10.0,
+        "nbar": 0.05,
+        "slow_frequency_hz": 1.0,
+        "ou_frequency_hz": 0.6,
+        "ou_tau_s": 0.2,
+        "pure_dephasing_s": 0.1,
+        "frequency_policy": "equal_hz",
+        "angle_error_fraction": 0.01,
+        "ms_detuning_hz": 1.0,
+        "transport_distance_m": 0.0002,
+        "shuttle_s": 2.03e-05,
+        "dwell_s": 0.0001,
+        "cooling_s": 0.001,
+        "cooling_rate_s": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "transport_phase_hz": 100.0,
+        "cooling_contrast": 0.999,
+        "cooling_loss": 0.001,
+        "prep_flip": 0.005,
+        "readout_flip": 0.01
+      },
+      "profiles": {
+        "229Th3+": {
+          "ion": "229Th3+",
+          "encoding": "nuclear ground/isomer, active 7S control manifold",
+          "transition_frequency_hz": 2020407382738128.2,
+          "T1_s": 2019.773057244549,
+          "T1_reported_low_s": 1586.9645449778598,
+          "T1_reported_high_s": 2885.3900817779268,
+          "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+          "active_population_1e_s": 0.5998218150857292,
+          "ramsey_1e_s": 0.16715705958951455,
+          "ramsey_conditional_1e_s": 0.19807651706782733,
+          "echo_1e_s": 0.43451096536100453,
+          "echo_conditional_1e_s": 0.8240433240555353,
+          "pi_s": 0.004,
+          "ms_s": 0.028439018491236284,
+          "heating_quanta_s": 10.0,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.9730588795025942,
+            "survival": 0.9734883961299338,
+            "conditional_fidelity": 0.9995587860841001
+          },
+          "H": {
+            "unconditional_fidelity": 0.986513216040514,
+            "survival": 0.9866551556293283,
+            "conditional_fidelity": 0.9998561406302856
+          },
+          "MS": {
+            "unconditional_fidelity": 0.45517761027707576,
+            "survival": 0.5120848721168257,
+            "conditional_fidelity": 0.8888714255421954
+          },
+          "bell_unconditional_fidelity": 0.441162386673138,
+          "bell_conditional_fidelity": 0.8615024787775655,
+          "bell_fidelity_weighted_attempt_rate_hz": 15.512574275694002,
+          "motion": {
+            "eta_com": 0.14065183020407798,
+            "eta_rms_initial": 0.14751688402936278,
+            "eta_rms_heated": 0.18169583784462068,
+            "nominal_detuning_hz": 35.162957551019495,
+            "nbar_after_diffusion": 0.33439018491236283,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 1.0594195349329611,
+            "nbar_before_recooling": 1.1106225349329613,
+            "nbar_after_recooling": 0.1978629747561034,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9205663636673923,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9232100302159968
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9967555000663703,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9996179652580868
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        },
+        "40Ca+": {
+          "ion": "40Ca+",
+          "encoding": "electronic optical S1/2-D5/2",
+          "transition_frequency_hz": 411237939643347.06,
+          "T1_s": 1.168,
+          "T1_reported_low_s": 1.161,
+          "T1_reported_high_s": 1.175,
+          "intrinsic_relaxation_only_T2_limit_s": 2.336,
+          "active_population_1e_s": 1.168,
+          "ramsey_1e_s": 0.18955391856658846,
+          "ramsey_conditional_1e_s": 0.18955391856658846,
+          "echo_1e_s": 0.6870108882124196,
+          "echo_conditional_1e_s": 0.6870108882124196,
+          "pi_s": 2e-05,
+          "ms_s": 0.0002919537444275589,
+          "heating_quanta_s": 6.361948535238696,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.9998291444340782,
+            "survival": 0.9999999999999999,
+            "conditional_fidelity": 0.9998291444340783
+          },
+          "H": {
+            "unconditional_fidelity": 0.9999556896798683,
+            "survival": 1.0,
+            "conditional_fidelity": 0.9999556896798683
+          },
+          "MS": {
+            "unconditional_fidelity": 0.998830944351386,
+            "survival": 0.9999999999999992,
+            "conditional_fidelity": 0.9988309443513868
+          },
+          "bell_unconditional_fidelity": 0.9985349470977921,
+          "bell_conditional_fidelity": 0.998534947097793,
+          "bell_fidelity_weighted_attempt_rate_hz": 3420.1820190922535,
+          "motion": {
+            "eta_com": 0.06850400236932912,
+            "eta_rms_initial": 0.07184760382002141,
+            "eta_rms_heated": 0.0719688191662196,
+            "nominal_detuning_hz": 3425.200118466456,
+            "nbar_after_diffusion": 0.051857394696718365,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 0.18502708880338575,
+            "nbar_before_recooling": 0.23579243121217497,
+            "nbar_after_recooling": 0.07789474751546129,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9220044791130456,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9229274065195652
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9982994290454658,
+              "survival": 0.999,
+              "conditional_fidelity": 0.999298727773239
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        }
+      }
+    },
+    "equal_fractional_frequency_noise": {
+      "environment": {
+        "trap_hz": 1000000.0,
+        "heating_th_quanta_s": 10.0,
+        "nbar": 0.05,
+        "slow_frequency_hz": 1.0,
+        "ou_frequency_hz": 0.6,
+        "ou_tau_s": 0.2,
+        "pure_dephasing_s": 0.1,
+        "frequency_policy": "equal_fractional",
+        "angle_error_fraction": 0.01,
+        "ms_detuning_hz": 1.0,
+        "transport_distance_m": 0.0002,
+        "shuttle_s": 2.03e-05,
+        "dwell_s": 0.0001,
+        "cooling_s": 0.001,
+        "cooling_rate_s": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "transport_phase_hz": 100.0,
+        "cooling_contrast": 0.999,
+        "cooling_loss": 0.001,
+        "prep_flip": 0.005,
+        "readout_flip": 0.01
+      },
+      "profiles": {
+        "229Th3+": {
+          "ion": "229Th3+",
+          "encoding": "nuclear ground/isomer, active 7S control manifold",
+          "transition_frequency_hz": 2020407382738128.2,
+          "T1_s": 2019.773057244549,
+          "T1_reported_low_s": 1586.9645449778598,
+          "T1_reported_high_s": 2885.3900817779268,
+          "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+          "active_population_1e_s": 0.5998218150857292,
+          "ramsey_1e_s": 0.16715705958951455,
+          "ramsey_conditional_1e_s": 0.19807651706782733,
+          "echo_1e_s": 0.43451096536100453,
+          "echo_conditional_1e_s": 0.8240433240555353,
+          "pi_s": 0.004,
+          "ms_s": 0.028439018491236284,
+          "heating_quanta_s": 10.0,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.9730588795025942,
+            "survival": 0.9734883961299338,
+            "conditional_fidelity": 0.9995587860841001
+          },
+          "H": {
+            "unconditional_fidelity": 0.986513216040514,
+            "survival": 0.9866551556293283,
+            "conditional_fidelity": 0.9998561406302856
+          },
+          "MS": {
+            "unconditional_fidelity": 0.45517761027707576,
+            "survival": 0.5120848721168257,
+            "conditional_fidelity": 0.8888714255421954
+          },
+          "bell_unconditional_fidelity": 0.441162386673138,
+          "bell_conditional_fidelity": 0.8615024787775655,
+          "bell_fidelity_weighted_attempt_rate_hz": 15.512574275694002,
+          "motion": {
+            "eta_com": 0.14065183020407798,
+            "eta_rms_initial": 0.14751688402936278,
+            "eta_rms_heated": 0.18169583784462068,
+            "nominal_detuning_hz": 35.162957551019495,
+            "nbar_after_diffusion": 0.33439018491236283,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 1.0594195349329611,
+            "nbar_before_recooling": 1.1106225349329613,
+            "nbar_after_recooling": 0.1978629747561034,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9205663636673923,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9232100302159968
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9967555000663703,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9996179652580868
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        },
+        "40Ca+": {
+          "ion": "40Ca+",
+          "encoding": "electronic optical S1/2-D5/2",
+          "transition_frequency_hz": 411237939643347.06,
+          "T1_s": 1.168,
+          "T1_reported_low_s": 1.161,
+          "T1_reported_high_s": 1.175,
+          "intrinsic_relaxation_only_T2_limit_s": 2.336,
+          "active_population_1e_s": 1.168,
+          "ramsey_1e_s": 0.7912930024374565,
+          "ramsey_conditional_1e_s": 0.7912930024374565,
+          "echo_1e_s": 1.6554493300484916,
+          "echo_conditional_1e_s": 1.6554493300484916,
+          "pi_s": 2e-05,
+          "ms_s": 0.0002919537444275589,
+          "heating_quanta_s": 6.361948535238696,
+          "same_field_spectrum": 4.3630930414534506e-14,
+          "X": {
+            "unconditional_fidelity": 0.9998291478642504,
+            "survival": 0.9999999999999999,
+            "conditional_fidelity": 0.9998291478642505
+          },
+          "H": {
+            "unconditional_fidelity": 0.9999556905375783,
+            "survival": 1.0,
+            "conditional_fidelity": 0.9999556905375783
+          },
+          "MS": {
+            "unconditional_fidelity": 0.9988326962690153,
+            "survival": 0.9999999999999992,
+            "conditional_fidelity": 0.998832696269016
+          },
+          "bell_unconditional_fidelity": 0.9985371364460395,
+          "bell_conditional_fidelity": 0.9985371364460404,
+          "bell_fidelity_weighted_attempt_rate_hz": 3420.1895180481297,
+          "motion": {
+            "eta_com": 0.06850400236932912,
+            "eta_rms_initial": 0.07184760382002141,
+            "eta_rms_heated": 0.0719688191662196,
+            "nominal_detuning_hz": 3425.200118466456,
+            "nbar_after_diffusion": 0.051857394696718365,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 0.18502708880338575,
+            "nbar_before_recooling": 0.23579243121217497,
+            "nbar_after_recooling": 0.07789474751546129,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9220127484809056,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9229356841650707
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9983101613306502,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9993094708014516
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        }
+      }
+    },
+    "low_noise": {
+      "environment": {
+        "trap_hz": 1000000.0,
+        "heating_th_quanta_s": 1.0,
+        "nbar": 0.05,
+        "slow_frequency_hz": 0.1,
+        "ou_frequency_hz": 0.06,
+        "ou_tau_s": 0.2,
+        "pure_dephasing_s": 0.01,
+        "frequency_policy": "equal_hz",
+        "angle_error_fraction": 0.001,
+        "ms_detuning_hz": 0.1,
+        "transport_distance_m": 0.0002,
+        "shuttle_s": 2.03e-05,
+        "dwell_s": 0.0001,
+        "cooling_s": 0.001,
+        "cooling_rate_s": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "transport_phase_hz": 100.0,
+        "cooling_contrast": 0.999,
+        "cooling_loss": 0.001,
+        "prep_flip": 0.005,
+        "readout_flip": 0.01
+      },
+      "profiles": {
+        "229Th3+": {
+          "ion": "229Th3+",
+          "encoding": "nuclear ground/isomer, active 7S control manifold",
+          "transition_frequency_hz": 2020407382738128.2,
+          "T1_s": 2019.773057244549,
+          "T1_reported_low_s": 1586.9645449778598,
+          "T1_reported_high_s": 2885.3900817779268,
+          "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+          "active_population_1e_s": 0.5998218150857292,
+          "ramsey_1e_s": 0.5539938856777799,
+          "ramsey_conditional_1e_s": 2.161346574706198,
+          "echo_1e_s": 0.5935422372138339,
+          "echo_conditional_1e_s": 26.299501660363934,
+          "pi_s": 0.004,
+          "ms_s": 0.028439018491236284,
+          "heating_quanta_s": 0.9999999999999999,
+          "same_field_spectrum": 4.36309304145345e-15,
+          "X": {
+            "unconditional_fidelity": 0.9734717813484969,
+            "survival": 0.9734883961299338,
+            "conditional_fidelity": 0.9999829327380758
+          },
+          "H": {
+            "unconditional_fidelity": 0.9866474937483084,
+            "survival": 0.9866551556293283,
+            "conditional_fidelity": 0.9999922344894504
+          },
+          "MS": {
+            "unconditional_fidelity": 0.5061702602183706,
+            "survival": 0.5120848721168257,
+            "conditional_fidelity": 0.9884499382416715
+          },
+          "bell_unconditional_fidelity": 0.5046917236916585,
+          "bell_conditional_fidelity": 0.9855626502017019,
+          "bell_fidelity_weighted_attempt_rate_hz": 17.74645365652065,
+          "motion": {
+            "eta_com": 0.14065183020407798,
+            "eta_rms_initial": 0.14751688402936278,
+            "eta_rms_heated": 0.15128266825834705,
+            "nominal_detuning_hz": 35.162957551019495,
+            "nbar_after_diffusion": 0.07843901849123629,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 1.0594195349329611,
+            "nbar_before_recooling": 1.109539834932961,
+            "nbar_after_recooling": 0.19382545601950785,
+            "uncorrected": {
+              "unconditional_fidelity": 0.920600686926031,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9232444520435755
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9968000460348665,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9996626391529243
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        },
+        "40Ca+": {
+          "ion": "40Ca+",
+          "encoding": "electronic optical S1/2-D5/2",
+          "transition_frequency_hz": 411237939643347.06,
+          "T1_s": 1.168,
+          "T1_reported_low_s": 1.161,
+          "T1_reported_high_s": 1.175,
+          "intrinsic_relaxation_only_T2_limit_s": 2.336,
+          "active_population_1e_s": 1.168,
+          "ramsey_1e_s": 1.3661051026827158,
+          "ramsey_conditional_1e_s": 1.3661051026827158,
+          "echo_1e_s": 2.179941198131549,
+          "echo_conditional_1e_s": 2.179941198131549,
+          "pi_s": 2e-05,
+          "ms_s": 0.0002919537444275589,
+          "heating_quanta_s": 0.6361948535238695,
+          "same_field_spectrum": 4.36309304145345e-15,
+          "X": {
+            "unconditional_fidelity": 0.9999925806607868,
+            "survival": 1.0,
+            "conditional_fidelity": 0.9999925806607868
+          },
+          "H": {
+            "unconditional_fidelity": 0.9999967015549758,
+            "survival": 1.0,
+            "conditional_fidelity": 0.9999967015549758
+          },
+          "MS": {
+            "unconditional_fidelity": 0.9997214386681048,
+            "survival": 0.9999999999999991,
+            "conditional_fidelity": 0.9997214386681057
+          },
+          "bell_unconditional_fidelity": 0.9996514464114183,
+          "bell_conditional_fidelity": 0.9996514464114192,
+          "bell_fidelity_weighted_attempt_rate_hz": 3424.0062526735537,
+          "motion": {
+            "eta_com": 0.06850400236932912,
+            "eta_rms_initial": 0.07184760382002141,
+            "eta_rms_heated": 0.07185973455579195,
+            "nominal_detuning_hz": 3425.200118466456,
+            "nbar_after_diffusion": 0.050185739469671836,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 0.18502708880338575,
+            "nbar_before_recooling": 0.2351036230442647,
+            "nbar_after_recooling": 0.07532609887423303,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9220388500407544,
+              "survival": 0.999,
+              "conditional_fidelity": 0.922961811852607
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9983440368806081,
+              "survival": 0.999,
+              "conditional_fidelity": 0.999343380260869
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        }
+      }
+    },
+    "stress": {
+      "environment": {
+        "trap_hz": 1000000.0,
+        "heating_th_quanta_s": 100.0,
+        "nbar": 0.05,
+        "slow_frequency_hz": 10.0,
+        "ou_frequency_hz": 6.0,
+        "ou_tau_s": 0.2,
+        "pure_dephasing_s": 1.0,
+        "frequency_policy": "equal_hz",
+        "angle_error_fraction": 0.03,
+        "ms_detuning_hz": 5.0,
+        "transport_distance_m": 0.0002,
+        "shuttle_s": 2.03e-05,
+        "dwell_s": 0.0001,
+        "cooling_s": 0.001,
+        "cooling_rate_s": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "transport_phase_hz": 100.0,
+        "cooling_contrast": 0.999,
+        "cooling_loss": 0.001,
+        "prep_flip": 0.005,
+        "readout_flip": 0.01
+      },
+      "profiles": {
+        "229Th3+": {
+          "ion": "229Th3+",
+          "encoding": "nuclear ground/isomer, active 7S control manifold",
+          "transition_frequency_hz": 2020407382738128.2,
+          "T1_s": 2019.773057244549,
+          "T1_reported_low_s": 1586.9645449778598,
+          "T1_reported_high_s": 2885.3900817779268,
+          "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+          "active_population_1e_s": 0.5998218150857292,
+          "ramsey_1e_s": 0.018885068948252728,
+          "ramsey_conditional_1e_s": 0.019193721414555373,
+          "echo_1e_s": 0.11317983344311347,
+          "echo_conditional_1e_s": 0.12282517352570349,
+          "pi_s": 0.004,
+          "ms_s": 0.028439018491236284,
+          "heating_quanta_s": 100.0,
+          "same_field_spectrum": 4.3630930414534504e-13,
+          "X": {
+            "unconditional_fidelity": 0.9572202113457987,
+            "survival": 0.9734883961299339,
+            "conditional_fidelity": 0.983288773806849
+          },
+          "H": {
+            "unconditional_fidelity": 0.9821322957926006,
+            "survival": 0.9866551556293282,
+            "conditional_fidelity": 0.9954159669557063
+          },
+          "MS": {
+            "unconditional_fidelity": 0.17033591747124271,
+            "survival": 0.5120848721168259,
+            "conditional_fidelity": 0.3326321997506356
+          },
+          "bell_unconditional_fidelity": 0.19382129526803366,
+          "bell_conditional_fidelity": 0.378494475860665,
+          "bell_fidelity_weighted_attempt_rate_hz": 6.815329977993484,
+          "motion": {
+            "eta_com": 0.14065183020407798,
+            "eta_rms_initial": 0.14751688402936278,
+            "eta_rms_heated": 0.36644603318496277,
+            "nominal_detuning_hz": 35.162957551019495,
+            "nbar_after_diffusion": 2.8939018491236284,
+            "eta_rms_below_0p3": false
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 1.0594195349329611,
+            "nbar_before_recooling": 1.1214495349329612,
+            "nbar_after_recooling": 0.23823816212205862,
+            "uncorrected": {
+              "unconditional_fidelity": 0.9194579954852068,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.922098479041251
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.995317019686471,
+              "survival": 0.9971364408291947,
+              "conditional_fidelity": 0.9981753538751319
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        },
+        "40Ca+": {
+          "ion": "40Ca+",
+          "encoding": "electronic optical S1/2-D5/2",
+          "transition_frequency_hz": 411237939643347.06,
+          "T1_s": 1.168,
+          "T1_reported_low_s": 1.161,
+          "T1_reported_high_s": 1.175,
+          "intrinsic_relaxation_only_T2_limit_s": 2.336,
+          "active_population_1e_s": 1.168,
+          "ramsey_1e_s": 0.01911399851800163,
+          "ramsey_conditional_1e_s": 0.01911399851800163,
+          "echo_1e_s": 0.12031722260324997,
+          "echo_conditional_1e_s": 0.12031722260324997,
+          "pi_s": 2e-05,
+          "ms_s": 0.0002919537444275589,
+          "heating_quanta_s": 63.61948535238697,
+          "same_field_spectrum": 4.3630930414534504e-13,
+          "X": {
+            "unconditional_fidelity": 0.9985079572605041,
+            "survival": 1.0000000000000002,
+            "conditional_fidelity": 0.9985079572605039
+          },
+          "H": {
+            "unconditional_fidelity": 0.9996236859393898,
+            "survival": 1.0,
+            "conditional_fidelity": 0.9996236859393898
+          },
+          "MS": {
+            "unconditional_fidelity": 0.9899975050163576,
+            "survival": 0.999999999999999,
+            "conditional_fidelity": 0.9899975050163586
+          },
+          "bell_unconditional_fidelity": 0.9874874534505889,
+          "bell_conditional_fidelity": 0.9874874534505897,
+          "bell_fidelity_weighted_attempt_rate_hz": 3382.3421425430956,
+          "motion": {
+            "eta_com": 0.06850400236932912,
+            "eta_rms_initial": 0.07184760382002141,
+            "eta_rms_heated": 0.07305070670220357,
+            "nominal_detuning_hz": 3425.200118466456,
+            "nbar_after_diffusion": 0.06857394696718361,
+            "eta_rms_below_0p3": true
+          },
+          "transport": {
+            "shuttle_s": 2.03e-05,
+            "total_overhead_s": 0.0011203,
+            "motion_excess": 0.18502708880338575,
+            "nbar_before_recooling": 0.2426805128912779,
+            "nbar_after_recooling": 0.10358123392774397,
+            "uncorrected": {
+              "unconditional_fidelity": 0.920894571599149,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9218163879871362
+            },
+            "phase_corrected": {
+              "unconditional_fidelity": 0.9968589508651061,
+              "survival": 0.999,
+              "conditional_fidelity": 0.9978568076727788
+            }
+          },
+          "prep_error": 0.005,
+          "measurement_error": 0.01,
+          "spam_identity_error": 0.0149,
+          "logical_error_rate": null
+        }
+      }
+    }
+  },
+  "hypothetical_th_storage_idle_only": {
+    "T1_s": 2019.773057244549,
+    "T1_reported_low_s": 1586.9645449778598,
+    "T1_reported_high_s": 2885.3900817779268,
+    "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+    "active_population_1e_s": 2019.773057244549,
+    "ramsey_1e_s": 0.19807651706782733,
+    "ramsey_conditional_1e_s": 0.19807651706782733,
+    "echo_1e_s": 0.8240433240555353,
+    "echo_conditional_1e_s": 0.8240433240555353
+  },
+  "lifetime_bounds_sweep": {
+    "229Th3+": [
+      {
+        "T1_s": 1586.9645449778598,
+        "T1_reported_low_s": 1586.9645449778598,
+        "T1_reported_high_s": 2885.3900817779268,
+        "intrinsic_relaxation_only_T2_limit_s": 3173.9290899557195,
+        "active_population_1e_s": 0.5997732375662213,
+        "ramsey_1e_s": 0.167155928347541,
+        "ramsey_conditional_1e_s": 0.1980751393584838,
+        "echo_1e_s": 0.43450123429183635,
+        "echo_conditional_1e_s": 0.8240187549907297
+      },
+      {
+        "T1_s": 2019.773057244549,
+        "T1_reported_low_s": 1586.9645449778598,
+        "T1_reported_high_s": 2885.3900817779268,
+        "intrinsic_relaxation_only_T2_limit_s": 4039.546114489098,
+        "active_population_1e_s": 0.5998218150857292,
+        "ramsey_1e_s": 0.16715705958951455,
+        "ramsey_conditional_1e_s": 0.19807651706782733,
+        "echo_1e_s": 0.43451096536100453,
+        "echo_conditional_1e_s": 0.8240433240555353
+      },
+      {
+        "T1_s": 2885.3900817779268,
+        "T1_reported_low_s": 1586.9645449778598,
+        "T1_reported_high_s": 2885.3900817779268,
+        "intrinsic_relaxation_only_T2_limit_s": 5770.7801635558535,
+        "active_population_1e_s": 0.599875259446568,
+        "ramsey_1e_s": 0.1671583039666083,
+        "ramsey_conditional_1e_s": 0.19807803256013246,
+        "echo_1e_s": 0.4345216699252395,
+        "echo_conditional_1e_s": 0.8240703512324231
+      }
+    ],
+    "40Ca+": [
+      {
+        "T1_s": 1.161,
+        "T1_reported_low_s": 1.161,
+        "T1_reported_high_s": 1.175,
+        "intrinsic_relaxation_only_T2_limit_s": 2.322,
+        "active_population_1e_s": 1.161,
+        "ramsey_1e_s": 0.1895037578001854,
+        "ramsey_conditional_1e_s": 0.1895037578001854,
+        "echo_1e_s": 0.6862851952544982,
+        "echo_conditional_1e_s": 0.6862851952544982
+      },
+      {
+        "T1_s": 1.168,
+        "T1_reported_low_s": 1.161,
+        "T1_reported_high_s": 1.175,
+        "intrinsic_relaxation_only_T2_limit_s": 2.336,
+        "active_population_1e_s": 1.168,
+        "ramsey_1e_s": 0.18955391856658846,
+        "ramsey_conditional_1e_s": 0.18955391856658846,
+        "echo_1e_s": 0.6870108882124196,
+        "echo_conditional_1e_s": 0.6870108882124196
+      },
+      {
+        "T1_s": 1.175,
+        "T1_reported_low_s": 1.161,
+        "T1_reported_high_s": 1.175,
+        "intrinsic_relaxation_only_T2_limit_s": 2.35,
+        "active_population_1e_s": 1.175,
+        "ramsey_1e_s": 0.18960349635181917,
+        "ramsey_conditional_1e_s": 0.18960349635181917,
+        "echo_1e_s": 0.6877289985545406,
+        "echo_conditional_1e_s": 0.6877289985545406
+      }
+    ]
+  },
+  "rb": {
+    "2d_equal_carrier_duration_229Th3+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9950000000000003,
+          "true_zero_sem": 5.982058249646422e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9850999999999994,
+          "reported_zero_sem": 9.970097082744039e-17,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000000000003
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9660408042730845,
+          "true_zero_sem": 0.003165636627149323,
+          "survival": 0.971195490567711,
+          "survival_sem": 0.003138269848559431,
+          "reported_zero": 0.9564319430932996,
+          "reported_zero_sem": 0.0031337056664798206,
+          "duration_s": 0.004375000000000002,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9946924318073044
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9460287130120674,
+          "true_zero_sem": 0.0023819721229111804,
+          "survival": 0.9513592553130631,
+          "survival_sem": 0.002364733198536042,
+          "reported_zero": 0.9366217313049565,
+          "reported_zero_sem": 0.002357975568028306,
+          "duration_s": 0.007437500000000003,
+          "duration_s_sem": 0.00037280946227435035,
+          "conditional_zero": 0.9943969197007059
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9134058577355569,
+          "true_zero_sem": 0.003261010334945777,
+          "survival": 0.9188682000828144,
+          "survival_sem": 0.0032439602634527845,
+          "reported_zero": 0.9043264225816738,
+          "reported_zero_sem": 0.003228225706627118,
+          "duration_s": 0.012625000000000006,
+          "duration_s_sem": 0.000526993144351564,
+          "conditional_zero": 0.9940553581604357
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.8538737612403166,
+          "true_zero_sem": 0.004547303002486804,
+          "survival": 0.8597313582406274,
+          "survival_sem": 0.00450500034515078,
+          "reported_zero": 0.8453935995979167,
+          "reported_zero_sem": 0.004501399956861745,
+          "duration_s": 0.022562500000000013,
+          "duration_s_sem": 0.0007789280009379307,
+          "conditional_zero": 0.9931867124024673
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.7407174933831543,
+          "true_zero_sem": 0.00504311608147006,
+          "survival": 0.7468185152094976,
+          "survival_sem": 0.005020602945218201,
+          "reported_zero": 0.7333713286675861,
+          "reported_zero_sem": 0.004992443344367482,
+          "duration_s": 0.04356250000000003,
+          "duration_s_sem": 0.0009908223002361026,
+          "conditional_zero": 0.991830650014573
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.574257887096947,
+          "true_zero_sem": 0.006646319643058037,
+          "survival": 0.5810257144259388,
+          "survival_sem": 0.0065195364852793985,
+          "reported_zero": 0.5685829864992675,
+          "reported_zero_sem": 0.006578526961790478,
+          "duration_s": 0.08112500000000003,
+          "duration_s_sem": 0.001691862640272073,
+          "conditional_zero": 0.9883519314877854
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.9991308007750296,
+        "A": 0.23645476775549099,
+        "B": 0.7584519068365606,
+        "rmse": 9.770253446987395e-05
+      },
+      "conditional_rb_error_proxy": 0.0004345996124852092,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9832081639380421,
+        "mean_survival": 0.9834004677478753,
+        "survival_weighted_conditional_fidelity": 0.9998044501541945
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_equal_carrier_duration_229Th3+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9921507613904376,
+          "true_zero_sem": 3.9880388330976154e-17,
+          "survival": 0.9971364408291947,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9822791105709212,
+          "reported_zero_sem": 5.982058249646422e-17,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000027733304
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9632744919526992,
+          "true_zero_sem": 0.003156571648273687,
+          "survival": 0.9684144148140507,
+          "survival_sem": 0.0031292832271541276,
+          "reported_zero": 0.9536931462617856,
+          "reported_zero_sem": 0.0031247321236210416,
+          "duration_s": 0.005495299999999998,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9946924345789108
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.8604233484383007,
+          "true_zero_sem": 0.007344565280489293,
+          "survival": 0.9486349817927803,
+          "survival_sem": 0.0023579616450988684,
+          "reported_zero": 0.8527012312874627,
+          "reported_zero_sem": 0.007196016774851499,
+          "duration_s": 0.0085578,
+          "duration_s_sem": 0.00037280946227435046,
+          "conditional_zero": 0.907012038299734
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.8416830813013549,
+          "true_zero_sem": 0.008330794692256178,
+          "survival": 0.9162369666217061,
+          "survival_sem": 0.0032346709912906527,
+          "reported_zero": 0.8340117893415445,
+          "reported_zero_sem": 0.008163089461853238,
+          "duration_s": 0.0137453,
+          "duration_s_sem": 0.0005269931443515639,
+          "conditional_zero": 0.918630345602359
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.8015491488802298,
+          "true_zero_sem": 0.009952283239302504,
+          "survival": 0.8572694666253085,
+          "survival_sem": 0.004492100010097937,
+          "reported_zero": 0.7940908605688783,
+          "reported_zero_sem": 0.009772452005115034,
+          "duration_s": 0.02368279999999999,
+          "duration_s_sem": 0.0007789280009379311,
+          "conditional_zero": 0.9350025634711744
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.6893812398862321,
+          "true_zero_sem": 0.009969203808564519,
+          "survival": 0.7446799562013421,
+          "survival_sem": 0.005006226151611444,
+          "reported_zero": 0.6830404146505212,
+          "reported_zero_sem": 0.009801020180885658,
+          "duration_s": 0.04468280000000001,
+          "duration_s_sem": 0.000990822300236103,
+          "conditional_zero": 0.9257416345711894
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.5350028849898866,
+          "true_zero_sem": 0.008061730081094148,
+          "survival": 0.5793619129129206,
+          "survival_sem": 0.00650086740678758,
+          "reported_zero": 0.530096446419218,
+          "reported_zero_sem": 0.007950177442433039,
+          "duration_s": 0.08224530000000004,
+          "duration_s_sem": 0.0016918626402720733,
+          "conditional_zero": 0.9234346840302198
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.4685196618687177,
+        "A": 0.08052109616329377,
+        "B": 0.9227891946816357,
+        "rmse": 0.019178164764184567
+      },
+      "conditional_rb_error_proxy": 0.26574016906564113,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9832081639380421,
+        "mean_survival": 0.9834004677478753,
+        "survival_weighted_conditional_fidelity": 0.9998044501541945
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_equal_carrier_duration_40Ca+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9950000000000003,
+          "true_zero_sem": 5.982058249646422e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9850999999999994,
+          "reported_zero_sem": 9.970097082744039e-17,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000000000003
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9940146428123708,
+          "true_zero_sem": 0.0001599741902248612,
+          "survival": 1.0,
+          "survival_sem": 2.442165053873401e-17,
+          "reported_zero": 0.9841343499561233,
+          "reported_zero_sem": 0.0001567747064203622,
+          "duration_s": 0.004375000000000002,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9940146428123708
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9928782780539437,
+          "true_zero_sem": 0.000209178251665588,
+          "survival": 1.0,
+          "survival_sem": 2.416591940225179e-17,
+          "reported_zero": 0.9830207124928649,
+          "reported_zero_sem": 0.00020499468663226722,
+          "duration_s": 0.007437500000000003,
+          "duration_s_sem": 0.00037280946227435035,
+          "conditional_zero": 0.9928782780539437
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9909477712691305,
+          "true_zero_sem": 0.00024579458140371914,
+          "survival": 1.0,
+          "survival_sem": 2.2844362283866477e-17,
+          "reported_zero": 0.9811288158437479,
+          "reported_zero_sem": 0.00024087868977564256,
+          "duration_s": 0.012625000000000006,
+          "duration_s_sem": 0.000526993144351564,
+          "conditional_zero": 0.9909477712691305
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.9874176482873419,
+          "true_zero_sem": 0.00041105821832504615,
+          "survival": 1.0,
+          "survival_sem": 3.560036737102021e-17,
+          "reported_zero": 0.9776692953215955,
+          "reported_zero_sem": 0.0004028370539585484,
+          "duration_s": 0.022562500000000013,
+          "duration_s_sem": 0.0007789280009379307,
+          "conditional_zero": 0.9874176482873419
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.9807336474633627,
+          "true_zero_sem": 0.000454498913730545,
+          "survival": 1.0000000000000002,
+          "survival_sem": 5.69474979192107e-17,
+          "reported_zero": 0.9711189745140951,
+          "reported_zero_sem": 0.0004454089354559343,
+          "duration_s": 0.04356250000000003,
+          "duration_s_sem": 0.0009908223002361026,
+          "conditional_zero": 0.9807336474633624
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.9665658196997465,
+          "true_zero_sem": 0.001147008454620348,
+          "survival": 1.0,
+          "survival_sem": 4.595987664894239e-17,
+          "reported_zero": 0.957234503305752,
+          "reported_zero_sem": 0.001124068285527938,
+          "duration_s": 0.08112500000000003,
+          "duration_s_sem": 0.001691862640272073,
+          "conditional_zero": 0.9665658196997465
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.9979596308000033,
+        "A": 0.4455334291919627,
+        "B": 0.549272496539686,
+        "rmse": 0.0001742689983878187
+      },
+      "conditional_rb_error_proxy": 0.0010201845999983639,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9990911350475531,
+        "mean_survival": 1.0,
+        "survival_weighted_conditional_fidelity": 0.9990911350475531
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_equal_carrier_duration_40Ca+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9940097887120494,
+          "true_zero_sem": 7.976077666195231e-17,
+          "survival": 0.9989999999999996,
+          "survival_sem": 7.976077666195231e-17,
+          "reported_zero": 0.9841195929378088,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950047935055554
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9930254014715374,
+          "true_zero_sem": 0.0001598158622159216,
+          "survival": 0.9989999999999994,
+          "survival_sem": 9.88875825151732e-17,
+          "reported_zero": 0.983154893442107,
+          "reported_zero_sem": 0.00015661954497160288,
+          "duration_s": 0.005495299999999998,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9940194208924303
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9046754096167826,
+          "true_zero_sem": 0.008109825556341797,
+          "survival": 0.9989999999999996,
+          "survival_sem": 9.346135136719405e-17,
+          "reported_zero": 0.8965719014244465,
+          "reported_zero_sem": 0.007947629045214956,
+          "duration_s": 0.0085578,
+          "duration_s_sem": 0.00037280946227435046,
+          "conditional_zero": 0.9055809906073904
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9151421447281518,
+          "true_zero_sem": 0.00964153927797683,
+          "survival": 0.9989999999999996,
+          "survival_sem": 9.158118952025254e-17,
+          "reported_zero": 0.9068293018335886,
+          "reported_zero_sem": 0.009448708492417295,
+          "duration_s": 0.0137453,
+          "duration_s_sem": 0.0005269931443515639,
+          "conditional_zero": 0.9160582029310833
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.9287703764743942,
+          "true_zero_sem": 0.010350138593568389,
+          "survival": 0.9989999999999996,
+          "survival_sem": 9.103686856491204e-17,
+          "reported_zero": 0.920184968944906,
+          "reported_zero_sem": 0.010143135821697024,
+          "duration_s": 0.02368279999999999,
+          "duration_s_sem": 0.0007789280009379311,
+          "conditional_zero": 0.9297000765509456
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.9147311622141633,
+          "true_zero_sem": 0.010393006766731277,
+          "survival": 0.9989999999999996,
+          "survival_sem": 1.0258789034038203e-16,
+          "reported_zero": 0.9064265389698802,
+          "reported_zero_sem": 0.010185146631396651,
+          "duration_s": 0.04468280000000001,
+          "duration_s_sem": 0.000990822300236103,
+          "conditional_zero": 0.9156468090231868
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.9034257416884403,
+          "true_zero_sem": 0.008506023092868006,
+          "survival": 0.9989999999999996,
+          "survival_sem": 8.670259200479635e-17,
+          "reported_zero": 0.8953472268546716,
+          "reported_zero_sem": 0.008335902631010644,
+          "duration_s": 0.08224530000000004,
+          "duration_s_sem": 0.0016918626402720733,
+          "conditional_zero": 0.9043300717602009
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.5200318531266862,
+        "A": 0.09086690578096025,
+        "B": 0.9129303251703585,
+        "rmse": 0.01927273241069511
+      },
+      "conditional_rb_error_proxy": 0.2399840734366569,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9990911350475531,
+        "mean_survival": 1.0,
+        "survival_weighted_conditional_fidelity": 0.9990911350475531
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_illustrative_native_speed_229Th3+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9950000000000003,
+          "true_zero_sem": 5.982058249646422e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9850999999999994,
+          "reported_zero_sem": 9.970097082744039e-17,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000000000003
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9660408042730845,
+          "true_zero_sem": 0.003165636627149323,
+          "survival": 0.971195490567711,
+          "survival_sem": 0.003138269848559431,
+          "reported_zero": 0.9564319430932996,
+          "reported_zero_sem": 0.0031337056664798206,
+          "duration_s": 0.004375000000000002,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9946924318073044
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9460287130120674,
+          "true_zero_sem": 0.0023819721229111804,
+          "survival": 0.9513592553130631,
+          "survival_sem": 0.002364733198536042,
+          "reported_zero": 0.9366217313049565,
+          "reported_zero_sem": 0.002357975568028306,
+          "duration_s": 0.007437500000000003,
+          "duration_s_sem": 0.00037280946227435035,
+          "conditional_zero": 0.9943969197007059
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9134058577355569,
+          "true_zero_sem": 0.003261010334945777,
+          "survival": 0.9188682000828144,
+          "survival_sem": 0.0032439602634527845,
+          "reported_zero": 0.9043264225816738,
+          "reported_zero_sem": 0.003228225706627118,
+          "duration_s": 0.012625000000000006,
+          "duration_s_sem": 0.000526993144351564,
+          "conditional_zero": 0.9940553581604357
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.8538737612403166,
+          "true_zero_sem": 0.004547303002486804,
+          "survival": 0.8597313582406274,
+          "survival_sem": 0.00450500034515078,
+          "reported_zero": 0.8453935995979167,
+          "reported_zero_sem": 0.004501399956861745,
+          "duration_s": 0.022562500000000013,
+          "duration_s_sem": 0.0007789280009379307,
+          "conditional_zero": 0.9931867124024673
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.7407174933831543,
+          "true_zero_sem": 0.00504311608147006,
+          "survival": 0.7468185152094976,
+          "survival_sem": 0.005020602945218201,
+          "reported_zero": 0.7333713286675861,
+          "reported_zero_sem": 0.004992443344367482,
+          "duration_s": 0.04356250000000003,
+          "duration_s_sem": 0.0009908223002361026,
+          "conditional_zero": 0.991830650014573
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.574257887096947,
+          "true_zero_sem": 0.006646319643058037,
+          "survival": 0.5810257144259388,
+          "survival_sem": 0.0065195364852793985,
+          "reported_zero": 0.5685829864992675,
+          "reported_zero_sem": 0.006578526961790478,
+          "duration_s": 0.08112500000000003,
+          "duration_s_sem": 0.001691862640272073,
+          "conditional_zero": 0.9883519314877854
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.9991308007750296,
+        "A": 0.23645476775549099,
+        "B": 0.7584519068365606,
+        "rmse": 9.770253446987395e-05
+      },
+      "conditional_rb_error_proxy": 0.0004345996124852092,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9832081639380421,
+        "mean_survival": 0.9834004677478753,
+        "survival_weighted_conditional_fidelity": 0.9998044501541945
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_illustrative_native_speed_229Th3+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9921507613904376,
+          "true_zero_sem": 3.9880388330976154e-17,
+          "survival": 0.9971364408291947,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9822791105709212,
+          "reported_zero_sem": 5.982058249646422e-17,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000027733304
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9632744919526992,
+          "true_zero_sem": 0.003156571648273687,
+          "survival": 0.9684144148140507,
+          "survival_sem": 0.0031292832271541276,
+          "reported_zero": 0.9536931462617856,
+          "reported_zero_sem": 0.0031247321236210416,
+          "duration_s": 0.005495299999999998,
+          "duration_s_sem": 0.0004788890032349405,
+          "conditional_zero": 0.9946924345789108
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.8604233484383007,
+          "true_zero_sem": 0.007344565280489293,
+          "survival": 0.9486349817927803,
+          "survival_sem": 0.0023579616450988684,
+          "reported_zero": 0.8527012312874627,
+          "reported_zero_sem": 0.007196016774851499,
+          "duration_s": 0.0085578,
+          "duration_s_sem": 0.00037280946227435046,
+          "conditional_zero": 0.907012038299734
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.8416830813013549,
+          "true_zero_sem": 0.008330794692256178,
+          "survival": 0.9162369666217061,
+          "survival_sem": 0.0032346709912906527,
+          "reported_zero": 0.8340117893415445,
+          "reported_zero_sem": 0.008163089461853238,
+          "duration_s": 0.0137453,
+          "duration_s_sem": 0.0005269931443515639,
+          "conditional_zero": 0.918630345602359
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.8015491488802298,
+          "true_zero_sem": 0.009952283239302504,
+          "survival": 0.8572694666253085,
+          "survival_sem": 0.004492100010097937,
+          "reported_zero": 0.7940908605688783,
+          "reported_zero_sem": 0.009772452005115034,
+          "duration_s": 0.02368279999999999,
+          "duration_s_sem": 0.0007789280009379311,
+          "conditional_zero": 0.9350025634711744
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.6893812398862321,
+          "true_zero_sem": 0.009969203808564519,
+          "survival": 0.7446799562013421,
+          "survival_sem": 0.005006226151611444,
+          "reported_zero": 0.6830404146505212,
+          "reported_zero_sem": 0.009801020180885658,
+          "duration_s": 0.04468280000000001,
+          "duration_s_sem": 0.000990822300236103,
+          "conditional_zero": 0.9257416345711894
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.5350028849898866,
+          "true_zero_sem": 0.008061730081094148,
+          "survival": 0.5793619129129206,
+          "survival_sem": 0.00650086740678758,
+          "reported_zero": 0.530096446419218,
+          "reported_zero_sem": 0.007950177442433039,
+          "duration_s": 0.08224530000000004,
+          "duration_s_sem": 0.0016918626402720733,
+          "conditional_zero": 0.9234346840302198
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.4685196618687177,
+        "A": 0.08052109616329377,
+        "B": 0.9227891946816357,
+        "rmse": 0.019178164764184567
+      },
+      "conditional_rb_error_proxy": 0.26574016906564113,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9832081639380421,
+        "mean_survival": 0.9834004677478753,
+        "survival_weighted_conditional_fidelity": 0.9998044501541945
+      },
+      "mean_clifford_duration_s": 0.0025
+    },
+    "2d_illustrative_native_speed_40Ca+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9950000000000003,
+          "true_zero_sem": 5.982058249646422e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.9850999999999994,
+          "reported_zero_sem": 9.970097082744039e-17,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950000000000003
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.994888508989668,
+          "true_zero_sem": 3.467542659005275e-05,
+          "survival": 1.0000000000000002,
+          "survival_sem": 2.7304235363676802e-17,
+          "reported_zero": 0.9849907388098746,
+          "reported_zero_sem": 3.398191805824603e-05,
+          "duration_s": 2.1875000000000003e-05,
+          "duration_s_sem": 2.3944450161747024e-06,
+          "conditional_zero": 0.9948885089896677
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9947427739203393,
+          "true_zero_sem": 5.586721745206435e-05,
+          "survival": 1.0000000000000002,
+          "survival_sem": 4.622943835421144e-17,
+          "reported_zero": 0.984847918441933,
+          "reported_zero_sem": 5.4749873103015505e-05,
+          "duration_s": 3.718750000000002e-05,
+          "duration_s_sem": 1.8640473113717529e-06,
+          "conditional_zero": 0.994742773920339
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9946239020466855,
+          "true_zero_sem": 5.82866645686801e-05,
+          "survival": 1.0000000000000004,
+          "survival_sem": 6.422785756455418e-17,
+          "reported_zero": 0.984731424005752,
+          "reported_zero_sem": 5.71209312773044e-05,
+          "duration_s": 6.312499999999999e-05,
+          "duration_s_sem": 2.6349657217578203e-06,
+          "conditional_zero": 0.994623902046685
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.9942625303708831,
+          "true_zero_sem": 0.00010473108426682014,
+          "survival": 1.0000000000000007,
+          "survival_sem": 1.3113615291065246e-16,
+          "reported_zero": 0.9843772797634653,
+          "reported_zero_sem": 0.00010263646258148463,
+          "duration_s": 0.00011281249999999998,
+          "duration_s_sem": 3.894640004689655e-06,
+          "conditional_zero": 0.9942625303708824
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.993895906214843,
+          "true_zero_sem": 0.0001831509380776045,
+          "survival": 1.0000000000000029,
+          "survival_sem": 9.920121344063679e-17,
+          "reported_zero": 0.9840179880905463,
+          "reported_zero_sem": 0.00017948791931605016,
+          "duration_s": 0.00021781250000000002,
+          "duration_s_sem": 4.954111501180513e-06,
+          "conditional_zero": 0.9938959062148401
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.9921682206545221,
+          "true_zero_sem": 0.0005984765892273211,
+          "survival": 1.0000000000000047,
+          "survival_sem": 1.200558669816035e-16,
+          "reported_zero": 0.9823248562414321,
+          "reported_zero_sem": 0.000586507057442774,
+          "duration_s": 0.000405625,
+          "duration_s_sem": 8.459313201360363e-06,
+          "conditional_zero": 0.9921682206545175
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.9994003451797999,
+        "A": 0.1423924881466962,
+        "B": 0.8525972287258072,
+        "rmse": 0.00011514623490624
+      },
+      "conditional_rb_error_proxy": 0.00029982741010003977,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9999274811985424,
+        "mean_survival": 1.0,
+        "survival_weighted_conditional_fidelity": 0.9999274811985424
+      },
+      "mean_clifford_duration_s": 1.25e-05
+    },
+    "2d_illustrative_native_speed_40Ca+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9940097887120494,
+          "true_zero_sem": 7.976077666195231e-17,
+          "survival": 0.9989999999999996,
+          "survival_sem": 7.976077666195231e-17,
+          "reported_zero": 0.9841195929378088,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9950047935055554
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.9938984080847402,
+          "true_zero_sem": 3.464108608197976e-05,
+          "survival": 0.9989999999999999,
+          "survival_sem": 7.198175336934812e-17,
+          "reported_zero": 0.9840104399230458,
+          "reported_zero_sem": 3.394826436034269e-05,
+          "duration_s": 0.0011421750000000003,
+          "duration_s_sem": 2.394445016174709e-06,
+          "conditional_zero": 0.9948933013861264
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9062907636647336,
+          "true_zero_sem": 0.008228589514981934,
+          "survival": 0.999,
+          "survival_sem": 8.069005978109602e-17,
+          "reported_zero": 0.8981549483914388,
+          "reported_zero_sem": 0.008064017724682295,
+          "duration_s": 0.0011574875000000002,
+          "duration_s_sem": 1.8640473113717565e-06,
+          "conditional_zero": 0.90719796162636
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9182655832828094,
+          "true_zero_sem": 0.009782875016049119,
+          "survival": 0.9990000000000012,
+          "survival_sem": 1.035523100474776e-16,
+          "reported_zero": 0.9098902716171531,
+          "reported_zero_sem": 0.009587217515728136,
+          "duration_s": 0.0011834250000000005,
+          "duration_s_sem": 2.6349657217578216e-06,
+          "conditional_zero": 0.9191847680508591
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.9347156838358105,
+          "true_zero_sem": 0.010514589711629524,
+          "survival": 0.9990000000000017,
+          "survival_sem": 9.028306894886757e-17,
+          "reported_zero": 0.9260113701590941,
+          "reported_zero_sem": 0.010304297917396933,
+          "duration_s": 0.0012331125,
+          "duration_s_sem": 3.8946400046896515e-06,
+          "conditional_zero": 0.9356513351709799
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.9259937495760504,
+          "true_zero_sem": 0.010672145714978945,
+          "survival": 0.9990000000000024,
+          "survival_sem": 8.236651956975623e-17,
+          "reported_zero": 0.9174638745845294,
+          "reported_zero_sem": 0.010458702800679365,
+          "duration_s": 0.0013381125000000002,
+          "duration_s_sem": 4.954111501180524e-06,
+          "conditional_zero": 0.9269206702462944
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.9254908898299713,
+          "true_zero_sem": 0.008912879706358534,
+          "survival": 0.9990000000000049,
+          "survival_sem": 1.1754571103051113e-16,
+          "reported_zero": 0.9169710720333719,
+          "reported_zero_sem": 0.008734622112231367,
+          "duration_s": 0.0015259250000000007,
+          "duration_s_sem": 8.459313201360365e-06,
+          "conditional_zero": 0.9264173071371039
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.4619325817522895,
+        "A": 0.07908222498496874,
+        "B": 0.9241453598484615,
+        "rmse": 0.019261996815821032
+      },
+      "conditional_rb_error_proxy": 0.26903370912385527,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9999274811985424,
+        "mean_survival": 1.0,
+        "survival_weighted_conditional_fidelity": 0.9999274811985424
+      },
+      "mean_clifford_duration_s": 1.25e-05
+    },
+    "4d_equal_carrier_duration_229Th3+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9900249999999995,
+          "true_zero_sem": 9.970097082744039e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.97042201,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900249999999995
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.08647937070708954,
+          "true_zero_sem": 0.0306296189325346,
+          "survival": 0.10601339860522947,
+          "survival_sem": 0.03115184392185487,
+          "reported_zero": 0.08491319099854719,
+          "reported_zero_sem": 0.030025300545770323,
+          "duration_s": 0.13264326724345651,
+          "duration_s_sem": 0.009091301357821548,
+          "conditional_zero": 0.8157400087617194
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.018219124806966892,
+          "true_zero_sem": 0.0039783384187741305,
+          "survival": 0.02881620232034983,
+          "survival_sem": 0.005518541029369758,
+          "reported_zero": 0.017933554264746878,
+          "reported_zero_sem": 0.003911525339872853,
+          "duration_s": 0.1820929529638643,
+          "duration_s_sem": 0.008094056381536598,
+          "conditional_zero": 0.632252807098757
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.00017216534135005397,
+          "true_zero_sem": 2.9040072217301715e-05,
+          "survival": 0.0004475345123776911,
+          "survival_sem": 7.516698833380223e-05,
+          "reported_zero": 0.00017057171043408486,
+          "reported_zero_sem": 2.8764534726601405e-05,
+          "duration_s": 0.3675319412226865,
+          "duration_s_sem": 0.009209065194274982,
+          "conditional_zero": 0.38469735090454255
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 7.150687196828021e-07,
+          "true_zero_sem": 1.8762692015857443e-07,
+          "survival": 2.3439144986416965e-06,
+          "survival_sem": 5.897087513621624e-07,
+          "reported_zero": 7.118700858643032e-07,
+          "reported_zero_sem": 1.866319713539719e-07,
+          "duration_s": 0.6205151244475349,
+          "duration_s_sem": 0.012279550620921884,
+          "conditional_zero": 0.30507457507395686
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 3.570970570834969e-11,
+          "true_zero_sem": 1.748223115651456e-11,
+          "survival": 1.383980512573939e-10,
+          "survival_sem": 6.709164412350326e-11,
+          "reported_zero": 3.5681374827896936e-11,
+          "reported_zero_sem": 1.7464054428156202e-11,
+          "duration_s": 1.1595241673720211,
+          "duration_s_sem": 0.024566672252481735,
+          "conditional_zero": 0.25802173790681826
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 5.109289127482381e-22,
+          "true_zero_sem": 2.8724286361190097e-22,
+          "survival": 2.043513073933128e-21,
+          "survival_sem": 1.148869741515806e-21,
+          "reported_zero": 5.109275080082171e-22,
+          "reported_zero_sem": 2.87242187032246e-22,
+          "duration_s": 2.308979738104786,
+          "duration_s_sem": 0.024791031828761818,
+          "conditional_zero": null
+        }
+      ],
+      "conditional_fit": null,
+      "conditional_rb_error_proxy": null,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.22097054702899718,
+        "mean_survival": 0.2645933976557865,
+        "survival_weighted_conditional_fidelity": 0.8351325051445958
+      },
+      "mean_clifford_duration_s": 0.06893907888351627
+    },
+    "4d_equal_carrier_duration_229Th3+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9843631333276261,
+          "true_zero_sem": 1.1964116499292845e-16,
+          "survival": 0.9942810816295138,
+          "survival_sem": 7.976077666195231e-17,
+          "reported_zero": 0.9648722510640004,
+          "reported_zero_sem": 1.3958135915841653e-16,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.990025005518929
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.08598480268359944,
+          "true_zero_sem": 0.03045445081129984,
+          "survival": 0.10540711663242838,
+          "survival_sem": 0.030973689069375678,
+          "reported_zero": 0.08442757981609735,
+          "reported_zero_sem": 0.02985358846703412,
+          "duration_s": 0.13376356724345648,
+          "duration_s_sem": 0.009091301357821551,
+          "conditional_zero": 0.8157400129200224
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.01573903008232558,
+          "true_zero_sem": 0.003440776942390609,
+          "survival": 0.028651404811532336,
+          "survival_sem": 0.005486980943698616,
+          "reported_zero": 0.015517454008127532,
+          "reported_zero_sem": 0.0033879732038019673,
+          "duration_s": 0.18321325296386431,
+          "duration_s_sem": 0.008094056381536598,
+          "conditional_zero": 0.5493283902083064
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.00015687477927456273,
+          "true_zero_sem": 2.6159114837850073e-05,
+          "survival": 0.0004449750990334279,
+          "survival_sem": 7.473711446336596e-05,
+          "reported_zero": 0.00015565564889152343,
+          "reported_zero_sem": 2.5959423103331257e-05,
+          "duration_s": 0.3686522412226866,
+          "duration_s_sem": 0.009209065194274986,
+          "conditional_zero": 0.35254732144635764
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 6.90481263641323e-07,
+          "true_zero_sem": 1.7917100222266354e-07,
+          "survival": 2.3305098429565656e-06,
+          "survival_sem": 5.863362551507612e-07,
+          "reported_zero": 6.878400154347342e-07,
+          "reported_zero_sem": 1.7837383408727138e-07,
+          "duration_s": 0.6216354244475348,
+          "duration_s_sem": 0.012279550620921887,
+          "conditional_zero": 0.2962790591630175
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 3.5374746919627535e-11,
+          "true_zero_sem": 1.7295688133400312e-11,
+          "survival": 1.3760656409961848e-10,
+          "survival_sem": 6.670795248741924e-11,
+          "reported_zero": 3.5349816589609154e-11,
+          "reported_zero_sem": 1.7279969788733913e-11,
+          "duration_s": 1.1606444673720209,
+          "duration_s_sem": 0.024566672252481738,
+          "conditional_zero": 0.2570716531663304
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 5.079956970788473e-22,
+          "true_zero_sem": 2.8559379743673965e-22,
+          "survival": 2.0318263894742837e-21,
+          "survival_sem": 1.1422994492457564e-21,
+          "reported_zero": 5.079946239277217e-22,
+          "reported_zero_sem": 2.85593327548029e-22,
+          "duration_s": 2.310100038104786,
+          "duration_s_sem": 0.02479103182876181,
+          "conditional_zero": null
+        }
+      ],
+      "conditional_fit": null,
+      "conditional_rb_error_proxy": null,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.22097054702899718,
+        "mean_survival": 0.2645933976557865,
+        "survival_weighted_conditional_fidelity": 0.8351325051445958
+      },
+      "mean_clifford_duration_s": 0.06893907888351627
+    },
+    "4d_equal_carrier_duration_40Ca+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9900249999999995,
+          "true_zero_sem": 9.970097082744039e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.97042201,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900249999999995
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.5032559959404033,
+          "true_zero_sem": 0.02702209729872908,
+          "survival": 0.9999999999999967,
+          "survival_sem": 2.632889147751203e-16,
+          "reported_zero": 0.4967439120540471,
+          "reported_zero_sem": 0.026323189045445908,
+          "duration_s": 0.2618101045687696,
+          "duration_s_sem": 0.01834272782178065,
+          "conditional_zero": 0.5032559959404049
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.40538148110549593,
+          "true_zero_sem": 0.013630452605522612,
+          "survival": 0.9999999999999951,
+          "survival_sem": 2.3087825951970163e-16,
+          "reported_zero": 0.40142264663523425,
+          "reported_zero_sem": 0.01328698504663891,
+          "duration_s": 0.35899536060505394,
+          "duration_s_sem": 0.016414804846417715,
+          "conditional_zero": 0.40538148110549793
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.28828802456842995,
+          "true_zero_sem": 0.002117331713817776,
+          "survival": 0.9999999999999899,
+          "survival_sem": 2.535768314211175e-16,
+          "reported_zero": 0.2874061092736014,
+          "reported_zero_sem": 0.002064727652636578,
+          "duration_s": 0.7278886975288136,
+          "duration_s_sem": 0.018747913465225134,
+          "conditional_zero": 0.28828802456843283
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.2733722115040161,
+          "true_zero_sem": 0.0019515303000202237,
+          "survival": 0.9999999999999828,
+          "survival_sem": 3.51914063517415e-16,
+          "reported_zero": 0.2729093323821992,
+          "reported_zero_sem": 0.0019007124905984806,
+          "duration_s": 1.2270376649316135,
+          "duration_s_sem": 0.02494668028092923,
+          "conditional_zero": 0.2733722115040208
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.2696564373556085,
+          "true_zero_sem": 0.0022969804711999403,
+          "survival": 0.9999999999999684,
+          "survival_sem": 6.810751305430889e-16,
+          "reported_zero": 0.26925525851774296,
+          "reported_zero_sem": 0.0022447596800794197,
+          "duration_s": 2.2911379813307415,
+          "duration_s_sem": 0.04952247677311874,
+          "conditional_zero": 0.26965643735561706
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.2716347605466584,
+          "true_zero_sem": 0.0021870540016289018,
+          "survival": 0.9999999999999369,
+          "survival_sem": 6.939789187299626e-16,
+          "reported_zero": 0.2712198736972336,
+          "reported_zero_sem": 0.0021367972728048024,
+          "duration_s": 4.567527408148122,
+          "duration_s_sem": 0.05044960559376293,
+          "conditional_zero": 0.27163476054667557
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.35803118568321535,
+        "A": 0.7084914930515384,
+        "B": 0.27668690772880306,
+        "rmse": 0.018044899988605048
+      },
+      "conditional_rb_error_proxy": 0.4814766107375885,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.6315856320404909,
+        "mean_survival": 0.9999999999999981,
+        "survival_weighted_conditional_fidelity": 0.6315856320404921
+      },
+      "mean_clifford_duration_s": 0.13625247297273435
+    },
+    "4d_equal_carrier_duration_40Ca+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9880554600553743,
+          "true_zero_sem": 3.9880388330976154e-17,
+          "survival": 0.9980009999999995,
+          "survival_sem": 1.3958135915841653e-16,
+          "reported_zero": 0.9684913732040783,
+          "reported_zero_sem": 5.982058249646422e-17,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900345390990337
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.5022529292625897,
+          "true_zero_sem": 0.026968425776366167,
+          "survival": 0.9980009999999965,
+          "survival_sem": 2.5710481487743843e-16,
+          "reported_zero": 0.49575377698860107,
+          "reported_zero_sem": 0.026270904673221858,
+          "duration_s": 0.26293040456876965,
+          "duration_s_sem": 0.01834272782178065,
+          "conditional_zero": 0.5032589438914304
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.37638402107180097,
+          "true_zero_sem": 0.012159010328385565,
+          "survival": 0.998000999999995,
+          "survival_sem": 2.264221998482927e-16,
+          "reported_zero": 0.3731953655457762,
+          "reported_zero_sem": 0.011855271493472212,
+          "duration_s": 0.360115660605054,
+          "duration_s_sem": 0.016414804846417715,
+          "conditional_zero": 0.3771379197734299
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.2839993507843399,
+          "true_zero_sem": 0.0019710587814512795,
+          "survival": 0.9980009999999903,
+          "survival_sem": 2.5350332023493123e-16,
+          "reported_zero": 0.2832087941447764,
+          "reported_zero_sem": 0.0019211056466302168,
+          "duration_s": 0.7290089975288138,
+          "duration_s_sem": 0.018747913465225134,
+          "conditional_zero": 0.2845682026213828
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.27261892303069224,
+          "true_zero_sem": 0.0019314503353238257,
+          "survival": 0.9980009999999832,
+          "survival_sem": 3.5609091882208903e-16,
+          "reported_zero": 0.27216311002466953,
+          "reported_zero_sem": 0.001881327516229884,
+          "duration_s": 1.2281579649316132,
+          "duration_s_sem": 0.02494668028092922,
+          "conditional_zero": 0.27316497982536775
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.26912465458430385,
+          "true_zero_sem": 0.0022927812762368743,
+          "survival": 0.9980009999999683,
+          "survival_sem": 6.838243857140668e-16,
+          "reported_zero": 0.26872416460879855,
+          "reported_zero_sem": 0.002240668165988402,
+          "duration_s": 2.292258281330742,
+          "duration_s_sem": 0.049522476773118745,
+          "conditional_zero": 0.26966371234529063
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.2710917782495659,
+          "true_zero_sem": 0.0021826782660761502,
+          "survival": 0.9980009999999371,
+          "survival_sem": 6.807375377695347e-16,
+          "reported_zero": 0.2706777200898051,
+          "reported_zero_sem": 0.0021325222420120363,
+          "duration_s": 4.568647708148124,
+          "duration_s_sem": 0.050449605593762936,
+          "conditional_zero": 0.2716347761671411
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.3400535463270461,
+        "A": 0.7131641519457568,
+        "B": 0.274521909037507,
+        "rmse": 0.009529459732029153
+      },
+      "conditional_rb_error_proxy": 0.4949598402547154,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.6315856320404909,
+        "mean_survival": 0.9999999999999981,
+        "survival_weighted_conditional_fidelity": 0.6315856320404921
+      },
+      "mean_clifford_duration_s": 0.13625247297273435
+    },
+    "4d_illustrative_native_speed_229Th3+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9900249999999995,
+          "true_zero_sem": 9.970097082744039e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.97042201,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900249999999995
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.08647937070708954,
+          "true_zero_sem": 0.0306296189325346,
+          "survival": 0.10601339860522947,
+          "survival_sem": 0.03115184392185487,
+          "reported_zero": 0.08491319099854719,
+          "reported_zero_sem": 0.030025300545770323,
+          "duration_s": 0.13264326724345651,
+          "duration_s_sem": 0.009091301357821548,
+          "conditional_zero": 0.8157400087617194
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.018219124806966892,
+          "true_zero_sem": 0.0039783384187741305,
+          "survival": 0.02881620232034983,
+          "survival_sem": 0.005518541029369758,
+          "reported_zero": 0.017933554264746878,
+          "reported_zero_sem": 0.003911525339872853,
+          "duration_s": 0.1820929529638643,
+          "duration_s_sem": 0.008094056381536598,
+          "conditional_zero": 0.632252807098757
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.00017216534135005397,
+          "true_zero_sem": 2.9040072217301715e-05,
+          "survival": 0.0004475345123776911,
+          "survival_sem": 7.516698833380223e-05,
+          "reported_zero": 0.00017057171043408486,
+          "reported_zero_sem": 2.8764534726601405e-05,
+          "duration_s": 0.3675319412226865,
+          "duration_s_sem": 0.009209065194274982,
+          "conditional_zero": 0.38469735090454255
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 7.150687196828021e-07,
+          "true_zero_sem": 1.8762692015857443e-07,
+          "survival": 2.3439144986416965e-06,
+          "survival_sem": 5.897087513621624e-07,
+          "reported_zero": 7.118700858643032e-07,
+          "reported_zero_sem": 1.866319713539719e-07,
+          "duration_s": 0.6205151244475349,
+          "duration_s_sem": 0.012279550620921884,
+          "conditional_zero": 0.30507457507395686
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 3.570970570834969e-11,
+          "true_zero_sem": 1.748223115651456e-11,
+          "survival": 1.383980512573939e-10,
+          "survival_sem": 6.709164412350326e-11,
+          "reported_zero": 3.5681374827896936e-11,
+          "reported_zero_sem": 1.7464054428156202e-11,
+          "duration_s": 1.1595241673720211,
+          "duration_s_sem": 0.024566672252481735,
+          "conditional_zero": 0.25802173790681826
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 5.109289127482381e-22,
+          "true_zero_sem": 2.8724286361190097e-22,
+          "survival": 2.043513073933128e-21,
+          "survival_sem": 1.148869741515806e-21,
+          "reported_zero": 5.109275080082171e-22,
+          "reported_zero_sem": 2.87242187032246e-22,
+          "duration_s": 2.308979738104786,
+          "duration_s_sem": 0.024791031828761818,
+          "conditional_zero": null
+        }
+      ],
+      "conditional_fit": null,
+      "conditional_rb_error_proxy": null,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.22097054702899718,
+        "mean_survival": 0.2645933976557865,
+        "survival_weighted_conditional_fidelity": 0.8351325051445958
+      },
+      "mean_clifford_duration_s": 0.06893907888351627
+    },
+    "4d_illustrative_native_speed_229Th3+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9843631333276261,
+          "true_zero_sem": 1.1964116499292845e-16,
+          "survival": 0.9942810816295138,
+          "survival_sem": 7.976077666195231e-17,
+          "reported_zero": 0.9648722510640004,
+          "reported_zero_sem": 1.3958135915841653e-16,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.990025005518929
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.08598480268359944,
+          "true_zero_sem": 0.03045445081129984,
+          "survival": 0.10540711663242838,
+          "survival_sem": 0.030973689069375678,
+          "reported_zero": 0.08442757981609735,
+          "reported_zero_sem": 0.02985358846703412,
+          "duration_s": 0.13376356724345648,
+          "duration_s_sem": 0.009091301357821551,
+          "conditional_zero": 0.8157400129200224
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.01573903008232558,
+          "true_zero_sem": 0.003440776942390609,
+          "survival": 0.028651404811532336,
+          "survival_sem": 0.005486980943698616,
+          "reported_zero": 0.015517454008127532,
+          "reported_zero_sem": 0.0033879732038019673,
+          "duration_s": 0.18321325296386431,
+          "duration_s_sem": 0.008094056381536598,
+          "conditional_zero": 0.5493283902083064
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.00015687477927456273,
+          "true_zero_sem": 2.6159114837850073e-05,
+          "survival": 0.0004449750990334279,
+          "survival_sem": 7.473711446336596e-05,
+          "reported_zero": 0.00015565564889152343,
+          "reported_zero_sem": 2.5959423103331257e-05,
+          "duration_s": 0.3686522412226866,
+          "duration_s_sem": 0.009209065194274986,
+          "conditional_zero": 0.35254732144635764
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 6.90481263641323e-07,
+          "true_zero_sem": 1.7917100222266354e-07,
+          "survival": 2.3305098429565656e-06,
+          "survival_sem": 5.863362551507612e-07,
+          "reported_zero": 6.878400154347342e-07,
+          "reported_zero_sem": 1.7837383408727138e-07,
+          "duration_s": 0.6216354244475348,
+          "duration_s_sem": 0.012279550620921887,
+          "conditional_zero": 0.2962790591630175
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 3.5374746919627535e-11,
+          "true_zero_sem": 1.7295688133400312e-11,
+          "survival": 1.3760656409961848e-10,
+          "survival_sem": 6.670795248741924e-11,
+          "reported_zero": 3.5349816589609154e-11,
+          "reported_zero_sem": 1.7279969788733913e-11,
+          "duration_s": 1.1606444673720209,
+          "duration_s_sem": 0.024566672252481738,
+          "conditional_zero": 0.2570716531663304
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 5.079956970788473e-22,
+          "true_zero_sem": 2.8559379743673965e-22,
+          "survival": 2.0318263894742837e-21,
+          "survival_sem": 1.1422994492457564e-21,
+          "reported_zero": 5.079946239277217e-22,
+          "reported_zero_sem": 2.85593327548029e-22,
+          "duration_s": 2.310100038104786,
+          "duration_s_sem": 0.02479103182876181,
+          "conditional_zero": null
+        }
+      ],
+      "conditional_fit": null,
+      "conditional_rb_error_proxy": null,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.22097054702899718,
+        "mean_survival": 0.2645933976557865,
+        "survival_weighted_conditional_fidelity": 0.8351325051445958
+      },
+      "mean_clifford_duration_s": 0.06893907888351627
+    },
+    "4d_illustrative_native_speed_40Ca+_stationary": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9900249999999995,
+          "true_zero_sem": 9.970097082744039e-17,
+          "survival": 1.0,
+          "survival_sem": 0.0,
+          "reported_zero": 0.97042201,
+          "reported_zero_sem": 0.0,
+          "duration_s": 0.0,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900249999999995
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.984382509979289,
+          "true_zero_sem": 0.0005452557480604164,
+          "survival": 0.9999999999999969,
+          "survival_sem": 2.5654844119605126e-16,
+          "reported_zero": 0.9649317696515063,
+          "reported_zero_sem": 0.0005311623196441182,
+          "duration_s": 0.0013090505228438476,
+          "duration_s_sem": 9.171363910890326e-05,
+          "conditional_zero": 0.9843825099792921
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.9822226434057992,
+          "true_zero_sem": 0.0005561388545427687,
+          "survival": 0.9999999999999959,
+          "survival_sem": 2.2697030570922393e-16,
+          "reported_zero": 0.9628286931759958,
+          "reported_zero_sem": 0.0005417321126060472,
+          "duration_s": 0.0017949768030252698,
+          "duration_s_sem": 8.20740242320886e-05,
+          "conditional_zero": 0.9822226434058032
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.9740364507952662,
+          "true_zero_sem": 0.0007098498007736779,
+          "survival": 0.9999999999999917,
+          "survival_sem": 2.6713069980473423e-16,
+          "reported_zero": 0.9548574977547187,
+          "reported_zero_sem": 0.0006914097762154162,
+          "duration_s": 0.003639443487644067,
+          "duration_s_sem": 9.373956732612569e-05,
+          "conditional_zero": 0.9740364507952743
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.96400186768168,
+          "true_zero_sem": 0.0010302246578784793,
+          "survival": 0.9999999999999858,
+          "survival_sem": 3.718124445786662e-16,
+          "reported_zero": 0.945097610617762,
+          "reported_zero_sem": 0.0010029784600280082,
+          "duration_s": 0.006135188324658068,
+          "duration_s_sem": 0.00012473340140464618,
+          "conditional_zero": 0.9640018676816936
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.9405269954215789,
+          "true_zero_sem": 0.0018019453908536063,
+          "survival": 0.9999999999999734,
+          "survival_sem": 6.597142497840073e-16,
+          "reported_zero": 0.9222399435416478,
+          "reported_zero_sem": 0.0017506482361467107,
+          "duration_s": 0.011455689906653714,
+          "duration_s_sem": 0.0002476123838655936,
+          "conditional_zero": 0.940526995421604
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.8919265679391534,
+          "true_zero_sem": 0.003637063241906423,
+          "survival": 0.9999999999999467,
+          "survival_sem": 6.746964404280365e-16,
+          "reported_zero": 0.8749155481717681,
+          "reported_zero_sem": 0.0035352325007621133,
+          "duration_s": 0.022837637040740606,
+          "duration_s_sem": 0.00025224802796881417,
+          "conditional_zero": 0.8919265679392009
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.9968093211325053,
+        "A": 0.9878697829380969,
+        "B": 0.0006052964178395673,
+        "rmse": 0.0011353101483370924
+      },
+      "conditional_rb_error_proxy": 0.002393009150621017,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9970225448652152,
+        "mean_survival": 0.9999999999999984,
+        "survival_weighted_conditional_fidelity": 0.9970225448652168
+      },
+      "mean_clifford_duration_s": 0.0006812623648636719
+    },
+    "4d_illustrative_native_speed_40Ca+_transport": {
+      "rows": [
+        {
+          "m": 0,
+          "n_sequences": 32,
+          "true_zero": 0.9880554600553743,
+          "true_zero_sem": 3.9880388330976154e-17,
+          "survival": 0.9980009999999995,
+          "survival_sem": 1.3958135915841653e-16,
+          "reported_zero": 0.9684913732040783,
+          "reported_zero_sem": 5.982058249646422e-17,
+          "duration_s": 0.0011203,
+          "duration_s_sem": 0.0,
+          "conditional_zero": 0.9900345390990337
+        },
+        {
+          "m": 1,
+          "n_sequences": 32,
+          "true_zero": 0.982424174056347,
+          "true_zero_sem": 0.0005441726334938954,
+          "survival": 0.9980009999999971,
+          "survival_sem": 2.5489640753743354e-16,
+          "reported_zero": 0.9630120348079647,
+          "reported_zero_sem": 0.0005301071758351749,
+          "duration_s": 0.0024293505228438483,
+          "duration_s_sem": 9.171363910890326e-05,
+          "conditional_zero": 0.9843919736115994
+        },
+        {
+          "m": 2,
+          "n_sequences": 32,
+          "true_zero": 0.82531843699018,
+          "true_zero_sem": 0.02020872434137685,
+          "survival": 0.9980009999999959,
+          "survival_sem": 2.256801453676917e-16,
+          "reported_zero": 0.8101611239561007,
+          "reported_zero_sem": 0.01967377076959781,
+          "duration_s": 0.00291527680302527,
+          "duration_s_sem": 8.20740242320886e-05,
+          "conditional_zero": 0.82697155312488
+        },
+        {
+          "m": 4,
+          "n_sequences": 32,
+          "true_zero": 0.8047380509852013,
+          "true_zero_sem": 0.0202168224141481,
+          "survival": 0.9980009999999914,
+          "survival_sem": 2.618930253541423e-16,
+          "reported_zero": 0.789937383612839,
+          "reported_zero_sem": 0.019694086325817418,
+          "duration_s": 0.004759743487644069,
+          "duration_s_sem": 9.37395673261257e-05,
+          "conditional_zero": 0.8063499445243124
+        },
+        {
+          "m": 8,
+          "n_sequences": 32,
+          "true_zero": 0.8105999889042633,
+          "true_zero_sem": 0.01936879693273717,
+          "survival": 0.9980009999999856,
+          "survival_sem": 3.6933120837608073e-16,
+          "reported_zero": 0.7957210556202603,
+          "reported_zero_sem": 0.018898808326321848,
+          "duration_s": 0.007255488324658068,
+          "duration_s_sem": 0.00012473340140464615,
+          "conditional_zero": 0.8122236239285081
+        },
+        {
+          "m": 16,
+          "n_sequences": 32,
+          "true_zero": 0.7666207627019769,
+          "true_zero_sem": 0.013758332614559611,
+          "survival": 0.9980009999999735,
+          "survival_sem": 6.521941121407191e-16,
+          "reported_zero": 0.7528046584058397,
+          "reported_zero_sem": 0.013390737678558253,
+          "duration_s": 0.012575989906653713,
+          "duration_s_sem": 0.0002476123838655936,
+          "conditional_zero": 0.76815630716001
+        },
+        {
+          "m": 32,
+          "n_sequences": 32,
+          "true_zero": 0.7482106767828517,
+          "true_zero_sem": 0.01844578528570468,
+          "survival": 0.9980009999999473,
+          "survival_sem": 6.797146133685652e-16,
+          "reported_zero": 0.7349181325080358,
+          "reported_zero_sem": 0.017998600691270558,
+          "duration_s": 0.02395793704074061,
+          "duration_s_sem": 0.00025224802796881417,
+          "conditional_zero": 0.7497093457650756
+        }
+      ],
+      "conditional_fit": {
+        "p": 0.6661237327850049,
+        "A": 0.23852727211121896,
+        "B": 0.7682875919986195,
+        "rmse": 0.032528806244699705
+      },
+      "conditional_rb_error_proxy": 0.2504072004112463,
+      "direct_clifford_metrics": {
+        "mean_unconditional_fidelity": 0.9970225448652152,
+        "mean_survival": 0.9999999999999984,
+        "survival_weighted_conditional_fidelity": 0.9970225448652168
+      },
+      "mean_clifford_duration_s": 0.0006812623648636719
+    }
+  },
+  "seed": 229,
+  "samples_per_length": 32,
+  "unavailable": [
+    "matched experimental T2, gate, SPAM, heating and transport data",
+    "calibrated species field susceptibility and control powers",
+    "logical error comparison (EXP-047 follow-up)"
+  ]
+}

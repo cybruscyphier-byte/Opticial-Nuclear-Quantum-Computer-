@@ -1,0 +1,12 @@
+metric,source,minimum,p05,median,p95,maximum,qualification,trial_mean,monte_carlo_sem
+active_ramsey_s,EXP-046,0.015609922057722546,0.019408055617673337,0.05885719061998159,0.18133148731963922,0.31320126171029894,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+active_echo_s,EXP-046,0.09787254177794108,0.1367822030844767,0.240233479829005,0.4522971995671894,0.8343400029596799,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+X_Favg,EXP-046,0.9378369909290583,0.9455444415438145,0.963720871108966,0.9817305201424327,0.9864540340398126,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+MS_Favg,EXP-046,0.06363045677077427,0.10236554147176988,0.24430951508491777,0.47140389831169693,0.5391828028160083,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+MS_survival,EXP-046,0.2384502727786375,0.26264501907967464,0.4409362928416284,0.6741990590571992,0.719690104702329,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+transport_corrected_Favg,EXP-046,0.993693951935389,0.9945889768688979,0.9960424865755304,0.9973437151478636,0.9976888629624913,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+heating_quanta_s,EXP-046,0.9819856034406863,3.5599214243827086,24.713275843751557,50.08598965146218,58.04811123546295,Sampled assumed parameter ranges; not experimentally calibrated confidence intervals,,
+epc_direct_unconditional_fidelity,EXP-049,,,,,,Monte Carlo SEM measures simulation sampling variation only,0.014816787744495241,0.0011840147397369025
+epc_sympathetic_unconditional_fidelity,EXP-049,,,,,,Monte Carlo SEM measures simulation sampling variation only,0.0181510497417194,0.0015276108842702165
+stationary_direct_unconditional_fidelity,EXP-049,,,,,,Monte Carlo SEM measures simulation sampling variation only,0.033291474212550305,0.003099006193826532
+epc_three_sites_unconditional_fidelity,EXP-049,,,,,,Monte Carlo SEM measures simulation sampling variation only,0.01699196180859271,0.00138835987758617

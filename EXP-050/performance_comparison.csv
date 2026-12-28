@@ -1,0 +1,33 @@
+scenario,metric,unit,th229,ca40,preferred_direction,modeled_numeric_advantage,source,qualification
+equal_carrier_duration,intrinsic T1,s,2019.773057244549,1.168,larger,Th,EXP-045,Different encodings; literature values carried forward from EXP-045.
+equal_carrier_duration,operational population 1/e,s,0.5998218150857292,1.168,larger,Ca,EXP-045,"Active control loss proxy, not intrinsic T1."
+equal_carrier_duration,Ramsey 1/e,s,0.16715705958951455,0.18955391856658846,larger,Ca,EXP-045,Unconditional coherence proxy.
+equal_carrier_duration,Echo 1/e,s,0.43451096536100453,0.6870108882124196,larger,Ca,EXP-045,Assumed noise and pulse conditions.
+equal_carrier_duration,X average fidelity,fraction,0.9730588795025942,0.998420252024924,larger,Ca,EXP-045,Includes leakage/loss.
+equal_carrier_duration,MS average fidelity,fraction,0.45517761027707576,0.7919527648275221,larger,Ca,EXP-045,Includes leakage/loss.
+equal_carrier_duration,Bell target fidelity,fraction,0.441162386673138,0.7485219711062444,larger,Ca,EXP-045,Not average gate fidelity.
+equal_carrier_duration,Preparation error,fraction,0.005,0.005,smaller,equal,EXP-045,"Same assumed error, not measured."
+equal_carrier_duration,Measurement error,fraction,0.01,0.01,smaller,equal,EXP-045,"Same assumed error, not measured."
+equal_carrier_duration,SPAM identity error,fraction,0.0149,0.0149,smaller,equal,EXP-045,Assumed composition.
+equal_carrier_duration,Heating,quanta/s,10.0,6.361948535238696,smaller,Ca,EXP-045,Same electric-field spectrum; distinct mass/charge.
+equal_carrier_duration,Transport corrected Favg,fraction,0.9967555000663703,0.9982994290454658,larger,Ca,EXP-045,Assumed common waveform/phase correction.
+equal_carrier_duration,Carrier pi duration,s,0.004,0.004,smaller,equal,EXP-045,Equal-duration or native-speed assumption.
+equal_carrier_duration,MS duration,s,0.028439018491236284,0.058390748885511774,smaller,Th,EXP-045,Mode-dependent model.
+equal_carrier_duration,Transport overhead,s,0.0011203,0.0011203,smaller,equal,EXP-045,Single prescribed transport and recooling proxy.
+equal_carrier_duration,Logical error rate,fraction,,,smaller,unavailable,EXP-045,No matched Ca code result; do not substitute EXP-047 workload failure.
+illustrative_native_speed,intrinsic T1,s,2019.773057244549,1.168,larger,Th,EXP-045,Different encodings; literature values carried forward from EXP-045.
+illustrative_native_speed,operational population 1/e,s,0.5998218150857292,1.168,larger,Ca,EXP-045,"Active control loss proxy, not intrinsic T1."
+illustrative_native_speed,Ramsey 1/e,s,0.16715705958951455,0.18955391856658846,larger,Ca,EXP-045,Unconditional coherence proxy.
+illustrative_native_speed,Echo 1/e,s,0.43451096536100453,0.6870108882124196,larger,Ca,EXP-045,Assumed noise and pulse conditions.
+illustrative_native_speed,X average fidelity,fraction,0.9730588795025942,0.9998291444340782,larger,Ca,EXP-045,Includes leakage/loss.
+illustrative_native_speed,MS average fidelity,fraction,0.45517761027707576,0.998830944351386,larger,Ca,EXP-045,Includes leakage/loss.
+illustrative_native_speed,Bell target fidelity,fraction,0.441162386673138,0.9985349470977921,larger,Ca,EXP-045,Not average gate fidelity.
+illustrative_native_speed,Preparation error,fraction,0.005,0.005,smaller,equal,EXP-045,"Same assumed error, not measured."
+illustrative_native_speed,Measurement error,fraction,0.01,0.01,smaller,equal,EXP-045,"Same assumed error, not measured."
+illustrative_native_speed,SPAM identity error,fraction,0.0149,0.0149,smaller,equal,EXP-045,Assumed composition.
+illustrative_native_speed,Heating,quanta/s,10.0,6.361948535238696,smaller,Ca,EXP-045,Same electric-field spectrum; distinct mass/charge.
+illustrative_native_speed,Transport corrected Favg,fraction,0.9967555000663703,0.9982994290454658,larger,Ca,EXP-045,Assumed common waveform/phase correction.
+illustrative_native_speed,Carrier pi duration,s,0.004,2e-05,smaller,Ca,EXP-045,Equal-duration or native-speed assumption.
+illustrative_native_speed,MS duration,s,0.028439018491236284,0.0002919537444275589,smaller,Ca,EXP-045,Mode-dependent model.
+illustrative_native_speed,Transport overhead,s,0.0011203,0.0011203,smaller,equal,EXP-045,Single prescribed transport and recooling proxy.
+illustrative_native_speed,Logical error rate,fraction,,,smaller,unavailable,EXP-045,No matched Ca code result; do not substitute EXP-047 workload failure.

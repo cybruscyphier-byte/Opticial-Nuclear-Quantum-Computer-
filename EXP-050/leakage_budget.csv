@@ -1,0 +1,7 @@
+gate,ions,duration_s,target_survival,max_independent_loss_rate_per_ion_s,model_loss_rate_per_ion_s,model_reduction_factor_needed,qualification
+X,1,0.004,0.95,12.823323596887644,6.717343496046533,0.5238379461684102,Loss-only necessary condition; excludes all other gate errors.
+X,1,0.004,0.99,2.5125839633753624,6.717343496046533,2.673480207611677,Loss-only necessary condition; excludes all other gate errors.
+X,1,0.004,0.999,0.2501250833958836,6.717343496046533,26.855937056959252,Loss-only necessary condition; excludes all other gate errors.
+MS,2,0.028439018491236284,0.95,0.9018119666006937,11.766666666666666,13.047804977594332,Loss-only necessary condition; excludes all other gate errors.
+MS,2,0.028439018491236284,0.99,0.1766997664950804,11.766666666666666,66.59129720465289,Loss-only necessary condition; excludes all other gate errors.
+MS,2,0.028439018491236284,0.999,0.01759027537978933,11.766666666666666,668.9302135762009,Loss-only necessary condition; excludes all other gate errors.

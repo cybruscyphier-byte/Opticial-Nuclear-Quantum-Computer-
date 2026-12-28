@@ -1,0 +1,2827 @@
+{
+  "species": "229Th3+",
+  "encoding": "|0>=229gTh3+; |1>=229mTh3+ (nuclear ground/isomer)",
+  "status": "two-logical-qubit EPC role-ring workload; model assumptions not device calibration",
+  "seed": 229,
+  "trials_per_case": 100,
+  "cases": {
+    "inherited_physical": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "ideal_gates": false,
+        "ideal_interface": false,
+        "ideal_idle": false
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.64955,
+        "mean_completed_wall_s": 0.64955,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 29.99,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 1.0,
+        "mean_wait_slots": 1.81,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.07555681380487499,
+          "conditional_state_fidelity": 0.6017297626655117,
+          "unconditional_average_fidelity": 0.0863776805093111,
+          "state_fidelity_sem": 0.00014321292730703916
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.07555681380487499,
+          "conditional_state_fidelity": 0.6017297626655117,
+          "unconditional_average_fidelity": 0.0863776805093111,
+          "state_fidelity_sem": 0.00014321292730703916
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.12556602397424596,
+          "unconditional_state_fidelity": 0.07932394871925391,
+          "conditional_state_fidelity": 0.6317309906661019,
+          "unconditional_average_fidelity": 0.09030157238458057,
+          "state_fidelity_sem": 6.0567137116552336e-05
+        },
+        "stationary_fast_all": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.08261766231658253,
+          "conditional_state_fidelity": 0.657961920762321,
+          "unconditional_average_fidelity": 0.09386508190258537,
+          "state_fidelity_sem": 1.3947701538996772e-18
+        },
+        "paired_rolling_minus_matched_fidelity": -0.0037671349143789303,
+        "paired_difference_sem": 0.00015769968159616506,
+        "fidelity_weighted_output_rate_proxy_hz": 0.1163217824722885,
+        "valid_output_rate_proxy_hz": 0.19331233003501808
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 40,
+        "true_heralds": 7,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              1
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 1,
+        "peak_stock": 3,
+        "wall_s": 0.77,
+        "wait_slots": 4,
+        "generation_slots": 10,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    },
+    "on_demand": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 0,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "on_demand"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "ideal_gates": false,
+        "ideal_interface": false,
+        "ideal_idle": false
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 87,
+        "schedule_completion_probability": 0.87,
+        "timeouts": 11,
+        "postcommit_aborts": 2,
+        "mean_planned_wall_s": 1.36565,
+        "mean_completed_wall_s": 1.3629885057471265,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 25.85,
+        "mean_consumed": 5.4,
+        "mean_handoffs": 2.68,
+        "mean_resets_started": 2.68,
+        "mean_reuses": 0.87,
+        "mean_wait_slots": 18.45,
+        "peak_stock": 2,
+        "rolling_all": {
+          "survival": 0.10924244085759399,
+          "unconditional_state_fidelity": 0.06232167651336035,
+          "conditional_state_fidelity": 0.5704896011487101,
+          "unconditional_average_fidelity": 0.07131065808157874,
+          "state_fidelity_sem": 0.0024377943817367543
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.12556602397424596,
+          "unconditional_state_fidelity": 0.07163411093489695,
+          "conditional_state_fidelity": 0.5704896011487102,
+          "unconditional_average_fidelity": 0.08196627365698707,
+          "state_fidelity_sem": 0.0003264753845959298
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.12556602397424596,
+          "unconditional_state_fidelity": 0.07576909263568128,
+          "conditional_state_fidelity": 0.6034203380623232,
+          "unconditional_average_fidelity": 0.08602934399743067,
+          "state_fidelity_sem": 0.00019724785141280474
+        },
+        "stationary_fast_all": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.08261766231658253,
+          "conditional_state_fidelity": 0.657961920762321,
+          "unconditional_average_fidelity": 0.09386508190258537,
+          "state_fidelity_sem": 1.3947701538996772e-18
+        },
+        "paired_rolling_minus_matched_fidelity": -0.004134981700784323,
+        "paired_difference_sem": 0.00015021165023153095,
+        "fidelity_weighted_output_rate_proxy_hz": 0.045635174834957964,
+        "valid_output_rate_proxy_hz": 0.07999300029846153
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 22,
+        "true_heralds": 6,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              8
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 0,
+        "peak_stock": 2,
+        "wall_s": 1.32,
+        "wait_slots": 17,
+        "generation_slots": 17,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    },
+    "two_sites": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 2,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "ideal_gates": false,
+        "ideal_interface": false,
+        "ideal_idle": false
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.64955,
+        "mean_completed_wall_s": 0.64955,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 29.99,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 2.0,
+        "mean_wait_slots": 1.81,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.07555681380487499,
+          "conditional_state_fidelity": 0.6017297626655117,
+          "unconditional_average_fidelity": 0.0863776805093111,
+          "state_fidelity_sem": 0.00014321292730703916
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.07555681380487499,
+          "conditional_state_fidelity": 0.6017297626655117,
+          "unconditional_average_fidelity": 0.0863776805093111,
+          "state_fidelity_sem": 0.00014321292730703916
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.12556602397424596,
+          "unconditional_state_fidelity": 0.07932394871925391,
+          "conditional_state_fidelity": 0.6317309906661019,
+          "unconditional_average_fidelity": 0.09030157238458057,
+          "state_fidelity_sem": 6.0567137116552336e-05
+        },
+        "stationary_fast_all": {
+          "survival": 0.125566023974246,
+          "unconditional_state_fidelity": 0.08261766231658253,
+          "conditional_state_fidelity": 0.657961920762321,
+          "unconditional_average_fidelity": 0.09386508190258537,
+          "state_fidelity_sem": 1.3947701538996772e-18
+        },
+        "paired_rolling_minus_matched_fidelity": -0.0037671349143789303,
+        "paired_difference_sem": 0.00015769968159616506,
+        "fidelity_weighted_output_rate_proxy_hz": 0.1163217824722885,
+        "valid_output_rate_proxy_hz": 0.19331233003501808
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 40,
+        "true_heralds": 7,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 2,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              1
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.055,
+            "reason": "precommit_wait"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "stock_remaining": 1,
+        "peak_stock": 3,
+        "wall_s": 0.77,
+        "wait_slots": 4,
+        "generation_slots": 10,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 4,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 16
+    },
+    "ideal_limit": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "ideal_gates": true,
+        "ideal_interface": true,
+        "ideal_idle": true
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.5499999999999998,
+        "mean_completed_wall_s": 0.5499999999999998,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 10.0,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 1.0,
+        "mean_wait_slots": 0.0,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9999999999999978,
+          "conditional_state_fidelity": 0.9999999999999993,
+          "unconditional_average_fidelity": 0.9999999999999994,
+          "state_fidelity_sem": 2.2316322462394835e-17
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9999999999999978,
+          "conditional_state_fidelity": 0.9999999999999993,
+          "unconditional_average_fidelity": 0.9999999999999994,
+          "state_fidelity_sem": 2.2316322462394835e-17
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9999999999999978,
+          "conditional_state_fidelity": 0.9999999999999993,
+          "unconditional_average_fidelity": 0.9999999999999994,
+          "state_fidelity_sem": 2.2316322462394835e-17
+        },
+        "stationary_fast_all": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9999999999999978,
+          "conditional_state_fidelity": 0.9999999999999993,
+          "unconditional_average_fidelity": 0.9999999999999994,
+          "state_fidelity_sem": 2.2316322462394835e-17
+        },
+        "paired_rolling_minus_matched_fidelity": 0.0,
+        "paired_difference_sem": 0.0,
+        "fidelity_weighted_output_rate_proxy_hz": 1.8181818181818148,
+        "valid_output_rate_proxy_hz": 1.818181818181816
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 10,
+        "true_heralds": 10,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              2,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 4,
+        "peak_stock": 6,
+        "wall_s": 0.55,
+        "wait_slots": 0,
+        "generation_slots": 4,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    },
+    "independent_static_proxy": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.5,
+        "ideal_gates": true,
+        "ideal_interface": true,
+        "ideal_idle": true
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.5499999999999998,
+        "mean_completed_wall_s": 0.5499999999999998,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 10.0,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 1.0,
+        "mean_wait_slots": 0.0,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.7499015818488216,
+          "conditional_state_fidelity": 0.7499015818488228,
+          "unconditional_average_fidelity": 0.801812922395022,
+          "state_fidelity_sem": 0.022530711938126998
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.7499015818488216,
+          "conditional_state_fidelity": 0.7499015818488228,
+          "unconditional_average_fidelity": 0.801812922395022,
+          "state_fidelity_sem": 0.022530711938126998
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.6612359027870868,
+          "conditional_state_fidelity": 0.6612359027870879,
+          "unconditional_average_fidelity": 0.7236231184588958,
+          "state_fidelity_sem": 0.029468421299530017
+        },
+        "stationary_fast_all": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.9892728704280315,
+          "conditional_state_fidelity": 0.9892728704280331,
+          "unconditional_average_fidelity": 0.9905441091718952,
+          "state_fidelity_sem": 0.001005263636511419
+        },
+        "paired_rolling_minus_matched_fidelity": 0.0886656790617348,
+        "paired_difference_sem": 0.01534820906744864,
+        "fidelity_weighted_output_rate_proxy_hz": 1.3634574215433124,
+        "valid_output_rate_proxy_hz": 1.8181818181818157
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 10,
+        "true_heralds": 10,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              2,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 4,
+        "peak_stock": 6,
+        "wall_s": 0.55,
+        "wait_slots": 0,
+        "generation_slots": 4,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    },
+    "common_static_proxy": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.5,
+        "site_static_hz": 0.0,
+        "ideal_gates": true,
+        "ideal_interface": true,
+        "ideal_idle": true
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.5499999999999998,
+        "mean_completed_wall_s": 0.5499999999999998,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 10.0,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 1.0,
+        "mean_wait_slots": 0.0,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.593079134692089,
+          "conditional_state_fidelity": 0.59307913469209,
+          "unconditional_average_fidelity": 0.7525362277522496,
+          "state_fidelity_sem": 0.02986740929122451
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.593079134692089,
+          "conditional_state_fidelity": 0.59307913469209,
+          "unconditional_average_fidelity": 0.7525362277522496,
+          "state_fidelity_sem": 0.02986740929122451
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.593079134692089,
+          "conditional_state_fidelity": 0.59307913469209,
+          "unconditional_average_fidelity": 0.7525362277522496,
+          "state_fidelity_sem": 0.02986740929122451
+        },
+        "stationary_fast_all": {
+          "survival": 0.9999999999999983,
+          "unconditional_state_fidelity": 0.9908481005938491,
+          "conditional_state_fidelity": 0.9908481005938508,
+          "unconditional_average_fidelity": 0.9911598294461454,
+          "state_fidelity_sem": 0.001034243762053004
+        },
+        "paired_rolling_minus_matched_fidelity": 0.0,
+        "paired_difference_sem": 0.0,
+        "fidelity_weighted_output_rate_proxy_hz": 1.078325699440162,
+        "valid_output_rate_proxy_hz": 1.8181818181818157
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 10,
+        "true_heralds": 10,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              2,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 4,
+        "peak_stock": 6,
+        "wall_s": 0.55,
+        "wait_slots": 0,
+        "generation_slots": 4,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    },
+    "markov_only_proxy": {
+      "config": {
+        "bank": {
+          "protocol": {
+            "link": {
+              "rail0": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "rail1": {
+                "source": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "receiver": {
+                  "drive_hz": 125.0,
+                  "cavity_g_hz": 1000.0,
+                  "excited_detuning_hz": 0.0,
+                  "cavity_detuning_hz": 0.0,
+                  "drive_phase_rad": 0.0,
+                  "output_offset_hz": 0.0,
+                  "excited_loss_s": 1000.0,
+                  "source_loss_s": 1.6666666666666667,
+                  "kappa_external_s": 22619.46710584651,
+                  "kappa_internal_s": 2513.2741228718346,
+                  "collection_efficiency": 1.0
+                },
+                "emission_s": 0.04,
+                "capture_s": 0.04,
+                "start_offset_s": 0.0,
+                "flight_s": 0.0,
+                "transmission": 1.0,
+                "phase_rad": 0.0
+              },
+              "residual_ion_overlap": 1.0,
+              "phase_correction_rad": 0.0
+            },
+            "max_attempts": 10,
+            "true_herald_efficiency": 0.95,
+            "false_herald_probability": 0.001,
+            "false_resource_output_fraction": 0.5,
+            "attempt_overhead_s": 0.01,
+            "commit_s": 0.01,
+            "data_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_memory": {
+              "relaxation_s_inv": 0.000495105143003694,
+              "pure_dephasing_s_inv": 0.1
+            },
+            "resource_hold_s": 0.005,
+            "local_depolarizing_probability": 0.002,
+            "x_bit_error": 0.001,
+            "z_bit_error": 0.001,
+            "postcommit_erasure": 0.001
+          },
+          "capacity": 6,
+          "workers": 4,
+          "commit_workers": 2,
+          "requests": 1,
+          "arrival_interval_slots": 3,
+          "deadline_slots": 20,
+          "warmup_slots": 3,
+          "max_age_slots": 20,
+          "minimum_quality": 0.95,
+          "policy": "freshest",
+          "replenish": "proactive"
+        },
+        "control": {
+          "h_time_s": 0.002,
+          "h_loss_s_inv": 6.717343496046533,
+          "h_phase_rad": 0.01,
+          "dephasing_s_inv": 0.1,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "ms_detuning_hz": 1.0,
+          "ms_heating_quanta_s": 10.0,
+          "crosstalk_rad": 0.05,
+          "spectator_readout_contrast": 0.99,
+          "storage_hold_s": 0.01,
+          "readout_flip": 0.01
+        },
+        "segments": 4,
+        "memory_sites": 3,
+        "reset_slots": 1,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "ideal_gates": true,
+        "ideal_interface": true,
+        "ideal_idle": false
+      },
+      "summary": {
+        "trials": 100,
+        "completed_schedules": 100,
+        "schedule_completion_probability": 1.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "mean_planned_wall_s": 0.5499999999999998,
+        "mean_completed_wall_s": 0.5499999999999998,
+        "mean_fast_stationary_s": 0.09531516160089755,
+        "mean_attempts": 10.0,
+        "mean_consumed": 6.0,
+        "mean_handoffs": 3.0,
+        "mean_resets_started": 3.0,
+        "mean_reuses": 1.0,
+        "mean_wait_slots": 0.0,
+        "peak_stock": 6,
+        "rolling_all": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9598411852164865,
+          "conditional_state_fidelity": 0.959841185216488,
+          "unconditional_average_fidelity": 0.9644179990871993,
+          "state_fidelity_sem": 1.1158161231197418e-17
+        },
+        "rolling_on_completed_schedules": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9598411852164865,
+          "conditional_state_fidelity": 0.959841185216488,
+          "unconditional_average_fidelity": 0.9644179990871993,
+          "state_fidelity_sem": 1.1158161231197418e-17
+        },
+        "stationary_matched_on_completed_schedules": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9598411852164865,
+          "conditional_state_fidelity": 0.959841185216488,
+          "unconditional_average_fidelity": 0.9644179990871993,
+          "state_fidelity_sem": 1.1158161231197418e-17
+        },
+        "stationary_fast_all": {
+          "survival": 0.9999999999999984,
+          "unconditional_state_fidelity": 0.9999999999999978,
+          "conditional_state_fidelity": 0.9999999999999993,
+          "unconditional_average_fidelity": 0.9999999999999994,
+          "state_fidelity_sem": 2.2316322462394835e-17
+        },
+        "paired_rolling_minus_matched_fidelity": 0.0,
+        "paired_difference_sem": 0.0,
+        "fidelity_weighted_output_rate_proxy_hz": 1.7451657913027034,
+        "valid_output_rate_proxy_hz": 1.818181818181816
+      },
+      "logical_gate_blocks": [
+        [
+          "H0",
+          "MS",
+          "T1"
+        ],
+        [
+          "H1",
+          "T0",
+          "MS"
+        ],
+        [
+          "X0",
+          "T1",
+          "S1"
+        ],
+        [
+          "MS",
+          "H0",
+          "T0"
+        ]
+      ],
+      "example_plan": {
+        "attempts": 10,
+        "true_heralds": 10,
+        "false_heralds": 0,
+        "expired": 0,
+        "quality_discarded": 0,
+        "consumed": 6,
+        "flagged": 0,
+        "false_delivered": 0,
+        "resets_started": 3,
+        "reuses": 1,
+        "completed_blocks": 4,
+        "handoffs": 3,
+        "outcome": "complete",
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.165,
+            "reason": "warmup"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 0,
+            "gates": [
+              0,
+              4,
+              6
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "time_s": 0.01,
+            "ages": [
+              2,
+              2
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 1,
+            "block": 1,
+            "gates": [
+              1,
+              5,
+              4
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 2,
+            "block": 2,
+            "gates": [
+              7,
+              6,
+              3
+            ],
+            "time_s": 0.004
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "time_s": 0.051000000000000004,
+            "reason": "slot_padding"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "time_s": 0.01,
+            "ages": [
+              0,
+              0
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.045,
+            "reason": "commit_padding"
+          },
+          {
+            "kind": "gates",
+            "site": 0,
+            "block": 3,
+            "gates": [
+              4,
+              0,
+              5
+            ],
+            "time_s": 0.030438387200299177
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "time_s": 0.024561612799700823,
+            "reason": "slot_padding"
+          }
+        ],
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "stock_remaining": 4,
+        "peak_stock": 6,
+        "wall_s": 0.55,
+        "wait_slots": 0,
+        "generation_slots": 4,
+        "slot_s": 0.055
+      },
+      "true_herald_probability": 0.21315522802036696,
+      "false_herald_probability": 0.0007756260757680348,
+      "reserved_data_role_ions": 6,
+      "bank_memory_ion_capacity": 12,
+      "minimum_modeled_memory_roles": 18
+    }
+  }
+}

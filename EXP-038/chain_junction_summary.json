@@ -1,0 +1,2210 @@
+{
+  "species": "229Th3+",
+  "encoding": "|0>=229gTh3+; |1>=229mTh3+ (nuclear ground/isomer)",
+  "mass_kg": 3.803135075e-25,
+  "charge_C": 4.806529901999999e-19,
+  "nuclear_T1_s": 2019.773057244549,
+  "status": "prescribed planar equilibrium and linearized four-mode Gaussian model; hypothetical simultaneous storage and recooling; no validated junction hardware",
+  "cases": {
+    "nominal": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003395986091207184,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "mode_nbar_after_cooling": [
+            0.050040710859288184,
+            0.050064251340222965,
+            0.050048405128713114,
+            0.050049454416410843
+          ],
+          "total_nbar_before_cooling": 0.2014986612491918,
+          "total_nbar_after_cooling": 0.2002028217446351,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.9937940961871732,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9906835362460987,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003396807129016384,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.055784091085210874,
+            0.05056518832468415,
+            0.05065660119005333,
+            0.05065848886978164
+          ],
+          "mode_nbar_after_cooling": [
+            0.05078279160528343,
+            0.05007648992200309,
+            0.05008886130802925,
+            0.050089116777700116
+          ],
+          "total_nbar_before_cooling": 0.20766436946973,
+          "total_nbar_after_cooling": 0.20103725961301588,
+          "phase_rad": [
+            0.22554987946202462,
+            0.29060082608402965
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9622587797046291,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.984199583047184,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9730840096729776,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0003396542444256983,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05118392471561373,
+            0.050477284267971045,
+            0.05061247763995924,
+            0.05057631588872513
+          ],
+          "mode_nbar_after_cooling": [
+            0.05016022678671839,
+            0.05006459340159031,
+            0.05008288983488007,
+            0.050077995874034276
+          ],
+          "total_nbar_before_cooling": 0.20285000251226915,
+          "total_nbar_after_cooling": 0.20038570589722304,
+          "phase_rad": [
+            0.502510313523872,
+            0.5364014095795239
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8813618813027666,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9716352092109489,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9483851445679166,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011496868663238514,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05046104160827847,
+            0.05054392979301914,
+            0.05044055799205671,
+            0.050443417330868656
+          ],
+          "mode_nbar_after_cooling": [
+            0.05006239519664035,
+            0.05007361289259904,
+            0.05005962304063705,
+            0.050060010010065104
+          ],
+          "total_nbar_before_cooling": 0.20188894672422297,
+          "total_nbar_after_cooling": 0.20025564113994154,
+          "phase_rad": [
+            0.7657683521488383,
+            0.7908778402661555
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7703830066226118,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.004150000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011496868663238514,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05046104160827847,
+          0.05054392979301914,
+          0.05044055799205671,
+          0.050443417330868656
+        ],
+        "mode_nbar_after_cooling": [
+          0.05006239519664035,
+          0.05007361289259904,
+          0.05005962304063705,
+          0.050060010010065104
+        ],
+        "total_nbar_before_cooling": 0.20188894672422297,
+        "total_nbar_after_cooling": 0.20025564113994154,
+        "phase_rad": [
+          0.7657683521488383,
+          0.7908778402661555
+        ],
+        "logical_survival": 0.992027944069944,
+        "conditional_average_fidelity": 0.7703830066226118,
+        "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+        "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+        "conditional_bell_fidelity_corrected": 0.9252967685625965,
+        "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9671735114665452,
+        "conditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "unconditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "conditional_bell_fidelity_corrected": 0.928714512826891,
+        "unconditional_bell_fidelity_corrected": 0.928714512826891,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.9999979453158256,
+        "ion_order_reversed": false
+      }
+    },
+    "straight_junction": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 0,
+        "junction_tilt_rad": 0,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003395986091207184,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "mode_nbar_after_cooling": [
+            0.050040710859288184,
+            0.050064251340222965,
+            0.050048405128713114,
+            0.050049454416410843
+          ],
+          "total_nbar_before_cooling": 0.2014986612491918,
+          "total_nbar_after_cooling": 0.2002028217446351,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.9937940961871732,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9906835362460987,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003396807312709676,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.055765862034866,
+            0.050565186493039205,
+            0.05065660237082836,
+            0.05065849002314471
+          ],
+          "mode_nbar_after_cooling": [
+            0.05078032457159187,
+            0.05007648967411693,
+            0.05008886146782987,
+            0.05008911693379081
+          ],
+          "total_nbar_before_cooling": 0.20764614092187827,
+          "total_nbar_after_cooling": 0.20103479264732949,
+          "phase_rad": [
+            0.22511224677826297,
+            0.29010894841046314
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9623498637163148,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.984199583047184,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9730840096729776,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.00033965424683790325,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05118145768236648,
+            0.05047728402318452,
+            0.050612478048458365,
+            0.050576316044980696
+          ],
+          "mode_nbar_after_cooling": [
+            0.05015989291007528,
+            0.05006459336846203,
+            0.050082889890164406,
+            0.05007799589518125
+          ],
+          "total_nbar_before_cooling": 0.20284753579899006,
+          "total_nbar_after_cooling": 0.20038537206388296,
+          "phase_rad": [
+            0.5020726808401104,
+            0.5359095319059574
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8815245538228709,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9716352092109489,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9483851445679166,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011496868222880062,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05046070773164102,
+            0.0505438856246917,
+            0.05044055804734249,
+            0.05044341735201563
+          ],
+          "mode_nbar_after_cooling": [
+            0.050062350011351064,
+            0.050073606915066016,
+            0.050059623048119284,
+            0.050060010012927036
+          ],
+          "total_nbar_before_cooling": 0.20188856875569083,
+          "total_nbar_after_cooling": 0.2002555899874634,
+          "phase_rad": [
+            0.7653307194650767,
+            0.790385962592589
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7705867852843731,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.004150000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011496868222880062,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05046070773164102,
+          0.0505438856246917,
+          0.05044055804734249,
+          0.05044341735201563
+        ],
+        "mode_nbar_after_cooling": [
+          0.050062350011351064,
+          0.050073606915066016,
+          0.050059623048119284,
+          0.050060010012927036
+        ],
+        "total_nbar_before_cooling": 0.20188856875569083,
+        "total_nbar_after_cooling": 0.2002555899874634,
+        "phase_rad": [
+          0.7653307194650767,
+          0.790385962592589
+        ],
+        "logical_survival": 0.992027944069944,
+        "conditional_average_fidelity": 0.7705867852843731,
+        "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+        "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+        "conditional_bell_fidelity_corrected": 0.9252967685625965,
+        "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9671735114665452,
+        "conditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "unconditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "conditional_bell_fidelity_corrected": 0.928714512826891,
+        "unconditional_bell_fidelity_corrected": 0.928714512826891,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.9999979453158256,
+        "ion_order_reversed": false
+      }
+    },
+    "no_recooling": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 3e-05,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003395986091207184,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "mode_nbar_after_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "total_nbar_before_cooling": 0.2014986612491918,
+          "total_nbar_after_cooling": 0.2014986612491918,
+          "phase_rad": [
+            -0.00029702611680467486,
+            0.00029702611680467486
+          ],
+          "logical_survival": 1.0,
+          "conditional_average_fidelity": 0.9999947104089951,
+          "conditional_phase_corrected_average_fidelity": 0.9999947456985151,
+          "unconditional_phase_corrected_average_fidelity": 0.9999947456985151,
+          "conditional_bell_fidelity_corrected": 0.9999916556299747,
+          "unconditional_bell_fidelity_corrected": 0.9999916556299747,
+          "logical_01_fidelity_tracked": 0.9999999851468463,
+          "logical_01_fidelity_untracked_slots": 0.9999999851468463,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 8e-05,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003398059430107086,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05604419589618814,
+            0.050975693474590744,
+            0.050965864273325945,
+            0.05097445591398453
+          ],
+          "mode_nbar_after_cooling": [
+            0.05604419589618814,
+            0.050975693474590744,
+            0.050965864273325945,
+            0.05097445591398453
+          ],
+          "total_nbar_before_cooling": 0.20896020955808936,
+          "total_nbar_after_cooling": 0.20896020955808936,
+          "phase_rad": [
+            0.005638393710739096,
+            0.007857487260948256
+          ],
+          "logical_survival": 1.0,
+          "conditional_average_fidelity": 0.9999593881393161,
+          "conditional_phase_corrected_average_fidelity": 0.9999780932868964,
+          "unconditional_phase_corrected_average_fidelity": 0.9999780932868964,
+          "conditional_bell_fidelity_corrected": 0.9999599844730741,
+          "unconditional_bell_fidelity_corrected": 0.9999599844730741,
+          "logical_01_fidelity_tracked": 0.9999999603915904,
+          "logical_01_fidelity_untracked_slots": 0.9999999603915904,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.00012000000000000002,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0003399206251786081,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.0564453275337683,
+            0.051376481051969125,
+            0.05148948314256341,
+            0.05146165502302691
+          ],
+          "mode_nbar_after_cooling": [
+            0.0564453275337683,
+            0.051376481051969125,
+            0.05148948314256341,
+            0.05146165502302691
+          ],
+          "total_nbar_before_cooling": 0.21077294675132774,
+          "total_nbar_after_cooling": 0.21077294675132774,
+          "phase_rad": [
+            0.015563452217454022,
+            0.018038621737208008
+          ],
+          "logical_survival": 1.0,
+          "conditional_average_fidelity": 0.9998462149216836,
+          "conditional_phase_corrected_average_fidelity": 0.9999597190610399,
+          "unconditional_phase_corrected_average_fidelity": 0.9999597190610399,
+          "conditional_bell_fidelity_corrected": 0.9999212282625939,
+          "unconditional_bell_fidelity_corrected": 0.9999212282625939,
+          "logical_01_fidelity_tracked": 0.9999999405873863,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.00015000000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011508668031162369,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05674614231718256,
+            0.051546431749098565,
+            0.0518471511692723,
+            0.05182707647983198
+          ],
+          "mode_nbar_after_cooling": [
+            0.05674614231718256,
+            0.051546431749098565,
+            0.0518471511692723,
+            0.05182707647983198
+          ],
+          "total_nbar_before_cooling": 0.2119668017153854,
+          "total_nbar_after_cooling": 0.2119668017153854,
+          "phase_rad": [
+            0.023400300702874202,
+            0.02528141798901884
+          ],
+          "logical_survival": 1.0,
+          "conditional_average_fidelity": 0.999705817213429,
+          "conditional_phase_corrected_average_fidelity": 0.9999430969276512,
+          "unconditional_phase_corrected_average_fidelity": 0.9999430969276512,
+          "conditional_bell_fidelity_corrected": 0.9998844665028961,
+          "unconditional_bell_fidelity_corrected": 0.9998844665028961,
+          "logical_01_fidelity_tracked": 0.9999999257342335,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.00015000000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011508668031162369,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05674614231718256,
+          0.051546431749098565,
+          0.0518471511692723,
+          0.05182707647983198
+        ],
+        "mode_nbar_after_cooling": [
+          0.05674614231718256,
+          0.051546431749098565,
+          0.0518471511692723,
+          0.05182707647983198
+        ],
+        "total_nbar_before_cooling": 0.2119668017153854,
+        "total_nbar_after_cooling": 0.2119668017153854,
+        "phase_rad": [
+          0.023400300702874202,
+          0.02528141798901884
+        ],
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.999705817213429,
+        "conditional_phase_corrected_average_fidelity": 0.9999430969276512,
+        "unconditional_phase_corrected_average_fidelity": 0.9999430969276512,
+        "conditional_bell_fidelity_corrected": 0.9998844665028961,
+        "unconditional_bell_fidelity_corrected": 0.9998844665028961,
+        "logical_01_fidelity_tracked": 0.9999999257342335,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9999430969276512,
+        "conditional_phase_corrected_average_fidelity": 0.9999430969276512,
+        "unconditional_phase_corrected_average_fidelity": 0.9999430969276512,
+        "conditional_bell_fidelity_corrected": 0.9998844665028961,
+        "unconditional_bell_fidelity_corrected": 0.9998844665028961,
+        "logical_01_fidelity_tracked": 0.9999999257342335,
+        "logical_01_fidelity_untracked_slots": 0.9999999257342335,
+        "ion_order_reversed": false
+      }
+    },
+    "slow_operations": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 6e-05,
+        "junction_s": 0.0001,
+        "reorder_s": 8e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00106,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.00033969423484090495,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05060162841733429,
+            0.05062358203827766,
+            0.05071533621147495,
+            0.050730842694558964
+          ],
+          "mode_nbar_after_cooling": [
+            0.05008142155226314,
+            0.05008439265177156,
+            0.05009681022878931,
+            0.05009890880306955
+          ],
+          "total_nbar_before_cooling": 0.20267138936164586,
+          "total_nbar_after_cooling": 0.20036153323589356,
+          "phase_rad": [
+            -0.016302015501558315,
+            0.016302015501558315
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9954804153586103,
+          "conditional_phase_corrected_average_fidelity": 0.9955860657559266,
+          "unconditional_phase_corrected_average_fidelity": 0.9935958892104805,
+          "conditional_bell_fidelity_corrected": 0.9922991966424283,
+          "unconditional_bell_fidelity_corrected": 0.9903155905483401,
+          "logical_01_fidelity_tracked": 0.999999475188701,
+          "logical_01_fidelity_untracked_slots": 0.999999475188701,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.00216,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003398516104030503,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05128761401966653,
+            0.05108626336463751,
+            0.051313203988752276,
+            0.05131697930791279
+          ],
+          "mode_nbar_after_cooling": [
+            0.050174259608051,
+            0.050147009760122874,
+            0.050177722833765315,
+            0.05017823376765318
+          ],
+          "total_nbar_before_cooling": 0.2050040606809691,
+          "total_nbar_after_cooling": 0.20067722596959237,
+          "phase_rad": [
+            0.2311882731727637,
+            0.2984583133449779
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9601710292727695,
+          "conditional_phase_corrected_average_fidelity": 0.9873585880793542,
+          "unconditional_phase_corrected_average_fidelity": 0.9834150739301183,
+          "conditional_bell_fidelity_corrected": 0.975383153722015,
+          "unconditional_bell_fidelity_corrected": 0.971487469505492,
+          "logical_01_fidelity_tracked": 0.9999989305734932,
+          "logical_01_fidelity_untracked_slots": 0.9999989305734932,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.00324,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.00033980666589935877,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05097645423137642,
+            0.05094852890764978,
+            0.051151796880297584,
+            0.051152675932723324
+          ],
+          "mode_nbar_after_cooling": [
+            0.05013214870997096,
+            0.05012836942837495,
+            0.050155878757026096,
+            0.050155997723835055
+          ],
+          "total_nbar_before_cooling": 0.2042294559520471,
+          "total_nbar_after_cooling": 0.20057239461920706,
+          "phase_rad": [
+            0.5180737657413259,
+            0.5544400313167319
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8743217463047557,
+          "conditional_phase_corrected_average_fidelity": 0.9759608938002732,
+          "unconditional_phase_corrected_average_fidelity": 0.9701197483462942,
+          "conditional_bell_fidelity_corrected": 0.9509022340151325,
+          "unconditional_bell_fidelity_corrected": 0.9452110651407651,
+          "logical_01_fidelity_tracked": 0.9999983958606687,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.0043,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011499617397710523,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05073377712661298,
+            0.05075229690833405,
+            0.050871214951919375,
+            0.0508868404183328
+          ],
+          "mode_nbar_after_cooling": [
+            0.050099305935262795,
+            0.050101812315167416,
+            0.050117906122277955,
+            0.05012002079920075
+          ],
+          "total_nbar_before_cooling": 0.2032441294051992,
+          "total_nbar_after_cooling": 0.20043904517190891,
+          "phase_rad": [
+            0.7891686528517124,
+            0.8161592582551744
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7587085071566626,
+          "conditional_phase_corrected_average_fidelity": 0.9618980355038506,
+          "unconditional_phase_corrected_average_fidelity": 0.9542297305658028,
+          "conditional_bell_fidelity_corrected": 0.9205212469763087,
+          "unconditional_bell_fidelity_corrected": 0.9131828001106086,
+          "logical_01_fidelity_tracked": 0.9999978710502117,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.0043,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011499617397710523,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05073377712661298,
+          0.05075229690833405,
+          0.050871214951919375,
+          0.0508868404183328
+        ],
+        "mode_nbar_after_cooling": [
+          0.050099305935262795,
+          0.050101812315167416,
+          0.050117906122277955,
+          0.05012002079920075
+        ],
+        "total_nbar_before_cooling": 0.2032441294051992,
+        "total_nbar_after_cooling": 0.20043904517190891,
+        "phase_rad": [
+          0.7891686528517124,
+          0.8161592582551744
+        ],
+        "logical_survival": 0.992027944069944,
+        "conditional_average_fidelity": 0.7587085071566626,
+        "conditional_phase_corrected_average_fidelity": 0.9618980355038506,
+        "unconditional_phase_corrected_average_fidelity": 0.9542297305658028,
+        "conditional_bell_fidelity_corrected": 0.9205212469763087,
+        "unconditional_bell_fidelity_corrected": 0.9131828001106086,
+        "logical_01_fidelity_tracked": 0.9999978710502117,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9648817108124277,
+        "conditional_phase_corrected_average_fidelity": 0.9648817108124277,
+        "unconditional_phase_corrected_average_fidelity": 0.9648817108124277,
+        "conditional_bell_fidelity_corrected": 0.9239006148728959,
+        "unconditional_bell_fidelity_corrected": 0.9239006148728959,
+        "logical_01_fidelity_tracked": 0.9999978710502117,
+        "logical_01_fidelity_untracked_slots": 0.9999978710502117,
+        "ion_order_reversed": false
+      }
+    },
+    "deep_dip": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.35,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.000339595705619198,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.050305498714439234,
+            0.05048601519796059,
+            0.050346745389603376,
+            0.05035444633347064
+          ],
+          "mode_nbar_after_cooling": [
+            0.05004134475504707,
+            0.05006577500447329,
+            0.05004692688551304,
+            0.050047969094932476
+          ],
+          "total_nbar_before_cooling": 0.20149270563547383,
+          "total_nbar_after_cooling": 0.20020201573996588,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.9937940961871732,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9906835362460987,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.00033967507295192624,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05415532680172663,
+            0.05057311698261868,
+            0.0506368495276851,
+            0.05063871040451029
+          ],
+          "mode_nbar_after_cooling": [
+            0.05056236232965239,
+            0.05007756294917043,
+            0.05008618821120847,
+            0.0500864400535006
+          ],
+          "total_nbar_before_cooling": 0.2060040037165407,
+          "total_nbar_after_cooling": 0.2008125535435319,
+          "phase_rad": [
+            0.22554987946202462,
+            0.29060082608402965
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9622587797046291,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.984199583047184,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9730840096729776,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.00033964973641475017,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.050969738812029264,
+            0.05048348520154877,
+            0.05062062887031615,
+            0.05055901219008696
+          ],
+          "mode_nbar_after_cooling": [
+            0.05013123987679158,
+            0.050065432606692384,
+            0.050083992983949055,
+            0.05007565407307801
+          ],
+          "total_nbar_before_cooling": 0.20263286507398115,
+          "total_nbar_after_cooling": 0.20035631954051103,
+          "phase_rad": [
+            0.502510313523872,
+            0.5364014095795239
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8813618813027666,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9716352092109489,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9483851445679166,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011496850920084411,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.050436738590375674,
+            0.05056011571030372,
+            0.050430738305552225,
+            0.05043010040617513
+          ],
+          "mode_nbar_after_cooling": [
+            0.05005910614082898,
+            0.050075803418299314,
+            0.0500582940905826,
+            0.05005820776028991
+          ],
+          "total_nbar_before_cooling": 0.20185769301240675,
+          "total_nbar_after_cooling": 0.2002514114100008,
+          "phase_rad": [
+            0.7657683521488383,
+            0.7908778402661555
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7703830066226118,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.004150000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011496850920084411,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.050436738590375674,
+          0.05056011571030372,
+          0.050430738305552225,
+          0.05043010040617513
+        ],
+        "mode_nbar_after_cooling": [
+          0.05005910614082898,
+          0.050075803418299314,
+          0.0500582940905826,
+          0.05005820776028991
+        ],
+        "total_nbar_before_cooling": 0.20185769301240675,
+        "total_nbar_after_cooling": 0.2002514114100008,
+        "phase_rad": [
+          0.7657683521488383,
+          0.7908778402661555
+        ],
+        "logical_survival": 0.992027944069944,
+        "conditional_average_fidelity": 0.7703830066226118,
+        "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+        "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+        "conditional_bell_fidelity_corrected": 0.9252967685625965,
+        "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9671735114665452,
+        "conditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "unconditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "conditional_bell_fidelity_corrected": 0.928714512826891,
+        "unconditional_bell_fidelity_corrected": 0.928714512826891,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.9999979453158256,
+        "ion_order_reversed": false
+      }
+    },
+    "high_heating": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 1000.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003494191026838599,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.08008148231110712,
+            0.0811679605427802,
+            0.08576682110792522,
+            0.08654214567809582
+          ],
+          "mode_nbar_after_cooling": [
+            0.05407108592875087,
+            0.05421812476796484,
+            0.054840512865114266,
+            0.0549454416354187
+          ],
+          "total_nbar_before_cooling": 0.33355840963990835,
+          "total_nbar_after_cooling": 0.21807516519724868,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.9937940961871732,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9906835362460987,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.00035698936765664823,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.10944899353137849,
+            0.10431182700328867,
+            0.11566011894101502,
+            0.11584888687369244
+          ],
+          "mode_nbar_after_cooling": [
+            0.05804554637770065,
+            0.05735030649058803,
+            0.058886130794231994,
+            0.05891167775586692
+          ],
+          "total_nbar_before_cooling": 0.4452698263493746,
+          "total_nbar_after_cooling": 0.2331936614183876,
+          "phase_rad": [
+            0.22554987946202462,
+            0.29060082608402965
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9622587797046291,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.984199583047184,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9730840096729776,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0003548413319950018,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.09815887664775802,
+            0.09742978078762654,
+            0.10757600490610175,
+            0.10763158885525603
+          ],
+          "mode_nbar_after_cooling": [
+            0.056517595211481475,
+            0.05641892281674388,
+            0.05779206493159994,
+            0.057799587401102026
+          ],
+          "total_nbar_before_cooling": 0.41079625119674235,
+          "total_nbar_after_cooling": 0.22852817036092732,
+          "phase_rad": [
+            0.502510313523872,
+            0.5364014095795239
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8813618813027666,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9716352092109489,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9483851445679166,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011908158968803458,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.08659907752212825,
+            0.08759146227082959,
+            0.09355888602943341,
+            0.09434173307919869
+          ],
+          "mode_nbar_after_cooling": [
+            0.05495314652265604,
+            0.055087451193701176,
+            0.05589505417826457,
+            0.05600100100547567
+          ],
+          "total_nbar_before_cooling": 0.36209115890158994,
+          "total_nbar_after_cooling": 0.22193665290009745,
+          "phase_rad": [
+            0.7657683521488383,
+            0.7908778402661555
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7703830066226118,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.004150000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011908158968803458,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.08659907752212825,
+          0.08759146227082959,
+          0.09355888602943341,
+          0.09434173307919869
+        ],
+        "mode_nbar_after_cooling": [
+          0.05495314652265604,
+          0.055087451193701176,
+          0.05589505417826457,
+          0.05600100100547567
+        ],
+        "total_nbar_before_cooling": 0.36209115890158994,
+        "total_nbar_after_cooling": 0.22193665290009745,
+        "phase_rad": [
+          0.7657683521488383,
+          0.7908778402661555
+        ],
+        "logical_survival": 0.992027944069944,
+        "conditional_average_fidelity": 0.7703830066226118,
+        "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+        "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+        "conditional_bell_fidelity_corrected": 0.9252967685625965,
+        "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.9671735114665452,
+        "conditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "unconditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "conditional_bell_fidelity_corrected": 0.928714512826891,
+        "unconditional_bell_fidelity_corrected": 0.928714512826891,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.9999979453158256,
+        "ion_order_reversed": false
+      }
+    },
+    "repeated_2": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 2,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 0.0,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003395986091207184,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "mode_nbar_after_cooling": [
+            0.050040710859288184,
+            0.050064251340222965,
+            0.050048405128713114,
+            0.050049454416410843
+          ],
+          "total_nbar_before_cooling": 0.2014986612491918,
+          "total_nbar_after_cooling": 0.2002028217446351,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.998001,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.9937940961871732,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9906835362460987,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003396807129016384,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.055784091085210874,
+            0.05056518832468415,
+            0.05065660119005333,
+            0.05065848886978164
+          ],
+          "mode_nbar_after_cooling": [
+            0.05078279160528343,
+            0.05007648992200309,
+            0.05008886130802925,
+            0.050089116777700116
+          ],
+          "total_nbar_before_cooling": 0.20766436946973,
+          "total_nbar_after_cooling": 0.20103725961301588,
+          "phase_rad": [
+            0.22554987946202462,
+            0.29060082608402965
+          ],
+          "logical_survival": 0.996005996001,
+          "conditional_average_fidelity": 0.9622587797046291,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.984199583047184,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9730840096729776,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0003396542444256983,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05118392471561373,
+            0.050477284267971045,
+            0.05061247763995924,
+            0.05057631588872513
+          ],
+          "mode_nbar_after_cooling": [
+            0.05016022678671839,
+            0.05006459340159031,
+            0.05008288983488007,
+            0.050077995874034276
+          ],
+          "total_nbar_before_cooling": 0.20285000251226915,
+          "total_nbar_after_cooling": 0.20038570589722304,
+          "phase_rad": [
+            0.502510313523872,
+            0.5364014095795239
+          ],
+          "logical_survival": 0.994014980014994,
+          "conditional_average_fidelity": 0.8813618813027666,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9716352092109489,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9483851445679166,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011496868663238514,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05046104160827847,
+            0.05054392979301914,
+            0.05044055799205671,
+            0.050443417330868656
+          ],
+          "mode_nbar_after_cooling": [
+            0.05006239519664035,
+            0.05007361289259904,
+            0.05005962304063705,
+            0.050060010010065104
+          ],
+          "total_nbar_before_cooling": 0.20188894672422297,
+          "total_nbar_after_cooling": 0.20025564113994154,
+          "phase_rad": [
+            0.7657683521488383,
+            0.7908778402661555
+          ],
+          "logical_survival": 0.992027944069944,
+          "conditional_average_fidelity": 0.7703830066226118,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9564898834487673,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9179202509717154,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "split",
+          "index": 5,
+          "elapsed_s": 0.005180000000000001,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.00033963119310107817,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.050363210019217064,
+            0.05049787718224319,
+            0.05041729123234784,
+            0.05042543146700107
+          ],
+          "mode_nbar_after_cooling": [
+            0.050049155130825085,
+            0.05006738034947589,
+            0.050056474227122005,
+            0.05005757588808446
+          ],
+          "total_nbar_before_cooling": 0.20170380990080916,
+          "total_nbar_after_cooling": 0.20023058559550744,
+          "phase_rad": [
+            1.0406405761893909,
+            1.0337400855372008
+          ],
+          "logical_survival": 0.9900448802097482,
+          "conditional_average_fidelity": 0.6488950757016106,
+          "conditional_phase_corrected_average_fidelity": 0.9484695830602445,
+          "unconditional_phase_corrected_average_fidelity": 0.9390274547434696,
+          "conditional_bell_fidelity_corrected": 0.8917068941547835,
+          "unconditional_bell_fidelity_corrected": 0.8828298452056793,
+          "logical_01_fidelity_tracked": 0.9999974353587207,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "junction",
+          "index": 6,
+          "elapsed_s": 0.00623,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.00033967924699200997,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.055699100584178485,
+            0.050568317355289216,
+            0.05066467018791698,
+            0.050666610342124496
+          ],
+          "mode_nbar_after_cooling": [
+            0.05077128939175379,
+            0.050076913390246336,
+            0.0500899533281407,
+            0.05009021589945983
+          ],
+          "total_nbar_before_cooling": 0.20759869846950918,
+          "total_nbar_after_cooling": 0.20102837200960066,
+          "phase_rad": [
+            1.0639090006014835,
+            1.0239675420967955
+          ],
+          "logical_survival": 0.9880657804942089,
+          "conditional_average_fidelity": 0.6437945330482436,
+          "conditional_phase_corrected_average_fidelity": 0.9303796113516416,
+          "unconditional_phase_corrected_average_fidelity": 0.9192762568460585,
+          "conditional_bell_fidelity_corrected": 0.8540203884339094,
+          "unconditional_bell_fidelity_corrected": 0.8438283216559181,
+          "logical_01_fidelity_tracked": 0.9999969154998036,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "reorder",
+          "index": 7,
+          "elapsed_s": 0.00727,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 6.283185307179586,
+          "relative_rms_over_spacing_before_cooling": 0.0003396541239819965,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05117242250225995,
+            0.05047770742070856,
+            0.05061306241165697,
+            0.050577415011042626
+          ],
+          "mode_nbar_after_cooling": [
+            0.05015867013141628,
+            0.05006465066908583,
+            0.05008296897512321,
+            0.05007814462406457
+          ],
+          "total_nbar_before_cooling": 0.2028406073456681,
+          "total_nbar_after_cooling": 0.2003844343996899,
+          "phase_rad": [
+            1.048329075318307,
+            1.039547467379972
+          ],
+          "logical_survival": 0.986090636999001,
+          "conditional_average_fidelity": 0.6415869452148744,
+          "conditional_phase_corrected_average_fidelity": 0.9108435438238811,
+          "unconditional_phase_corrected_average_fidelity": 0.8981742903357184,
+          "conditional_bell_fidelity_corrected": 0.8148254152732003,
+          "unconditional_bell_fidelity_corrected": 0.8034917127897256,
+          "logical_01_fidelity_tracked": 0.9999964005921903,
+          "logical_01_fidelity_untracked_slots": 0.9999964005921903,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "merge",
+          "index": 8,
+          "elapsed_s": 0.0083,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 6.283185307179586,
+          "relative_rms_over_spacing_before_cooling": 0.0011496925297769078,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05045948495299557,
+            0.0505486473931418,
+            0.05044063713273306,
+            0.05044356608090006
+          ],
+          "mode_nbar_after_cooling": [
+            0.05006218452625666,
+            0.05007425135034793,
+            0.05005963375116307,
+            0.050060030141192646
+          ],
+          "total_nbar_before_cooling": 0.20189233555977049,
+          "total_nbar_after_cooling": 0.2002560997689603,
+          "phase_rad": [
+            1.0439382713491396,
+            1.0439382713491394
+          ],
+          "logical_survival": 0.9841194418156399,
+          "conditional_average_fidelity": 0.6387918925515043,
+          "conditional_phase_corrected_average_fidelity": 0.8903238869406642,
+          "unconditional_phase_corrected_average_fidelity": 0.8761850466511774,
+          "conditional_bell_fidelity_corrected": 0.7756127683604208,
+          "unconditional_bell_fidelity_corrected": 0.7632956046639405,
+          "logical_01_fidelity_tracked": 0.999995890635873,
+          "logical_01_fidelity_untracked_slots": 0.999995890635873,
+          "ion_order_reversed": false
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 8,
+        "elapsed_s": 0.0083,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 6.283185307179586,
+        "relative_rms_over_spacing_before_cooling": 0.0011496925297769078,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05045948495299557,
+          0.0505486473931418,
+          0.05044063713273306,
+          0.05044356608090006
+        ],
+        "mode_nbar_after_cooling": [
+          0.05006218452625666,
+          0.05007425135034793,
+          0.05005963375116307,
+          0.050060030141192646
+        ],
+        "total_nbar_before_cooling": 0.20189233555977049,
+        "total_nbar_after_cooling": 0.2002560997689603,
+        "phase_rad": [
+          1.0439382713491396,
+          1.0439382713491394
+        ],
+        "logical_survival": 0.9841194418156399,
+        "conditional_average_fidelity": 0.6387918925515043,
+        "conditional_phase_corrected_average_fidelity": 0.8903238869406642,
+        "unconditional_phase_corrected_average_fidelity": 0.8761850466511774,
+        "conditional_bell_fidelity_corrected": 0.7756127683604208,
+        "unconditional_bell_fidelity_corrected": 0.7632956046639405,
+        "logical_01_fidelity_tracked": 0.999995890635873,
+        "logical_01_fidelity_untracked_slots": 0.999995890635873,
+        "ion_order_reversed": false
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 1.0,
+        "conditional_average_fidelity": 0.8954800063834334,
+        "conditional_phase_corrected_average_fidelity": 0.8954800063834334,
+        "unconditional_phase_corrected_average_fidelity": 0.8954800063834334,
+        "conditional_bell_fidelity_corrected": 0.780060315119165,
+        "unconditional_bell_fidelity_corrected": 0.780060315119165,
+        "logical_01_fidelity_tracked": 0.999995890635873,
+        "logical_01_fidelity_untracked_slots": 0.999995890635873,
+        "ion_order_reversed": false
+      }
+    },
+    "control_exposure": {
+      "config": {
+        "axial_hz": 1000000.0,
+        "radial_hz": 2000000.0,
+        "separated_distance_m": 2.5e-05,
+        "junction_distance_m": 0.0002,
+        "junction_bow_m": 5e-05,
+        "junction_tilt_rad": 0.3,
+        "split_s": 3e-05,
+        "junction_s": 5e-05,
+        "reorder_s": 4e-05,
+        "frequency_dip": 0.15,
+        "cycles": 1,
+        "initial_nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "cooling_s": 0.001,
+        "cooling_rate_s_inv": 2000.0,
+        "cooling_target_nbar": 0.05,
+        "cooling_contrast": 0.999,
+        "cooling_loss_probability": 0.001,
+        "gradient_x_hz_per_m": 200000.0,
+        "gradient_y_hz_per_m": 100000.0,
+        "common_noise_hz": 10.0,
+        "independent_noise_hz": 10.0,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "electronic_loss_s_inv": 1.6666666666666667,
+        "rtol": 2e-08
+      },
+      "initial_spacing_m": 6.515449811236465e-06,
+      "rows": [
+        {
+          "stage": "split",
+          "index": 1,
+          "elapsed_s": 0.00103,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003395986091207184,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05030081482311566,
+            0.05047475675733981,
+            0.05035766821153653,
+            0.0503654214571998
+          ],
+          "mode_nbar_after_cooling": [
+            0.050040710859288184,
+            0.050064251340222965,
+            0.050048405128713114,
+            0.050049454416410843
+          ],
+          "total_nbar_before_cooling": 0.2014986612491918,
+          "total_nbar_after_cooling": 0.2002028217446351,
+          "phase_rad": [
+            -0.01600498938475364,
+            0.01600498938475364
+          ],
+          "logical_survival": 0.9945804052810345,
+          "conditional_average_fidelity": 0.9956828083419487,
+          "conditional_phase_corrected_average_fidelity": 0.9957846697419874,
+          "unconditional_phase_corrected_average_fidelity": 0.990387920404627,
+          "conditional_bell_fidelity_corrected": 0.9926678793368932,
+          "unconditional_bell_fidelity_corrected": 0.9872880217403522,
+          "logical_01_fidelity_tracked": 0.9999994900418472,
+          "logical_01_fidelity_untracked_slots": 0.9999994900418472,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "junction",
+          "index": 2,
+          "elapsed_s": 0.0020800000000000003,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 0.0,
+          "relative_rms_over_spacing_before_cooling": 0.0003396807129016384,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.055784091085210874,
+            0.05056518832468415,
+            0.05065660119005333,
+            0.05065848886978164
+          ],
+          "mode_nbar_after_cooling": [
+            0.05078279160528343,
+            0.05007648992200309,
+            0.05008886130802925,
+            0.050089116777700116
+          ],
+          "total_nbar_before_cooling": 0.20766436946973,
+          "total_nbar_after_cooling": 0.20103725961301588,
+          "phase_rad": [
+            0.22554987946202462,
+            0.29060082608402965
+          ],
+          "logical_survival": 0.989124238754967,
+          "conditional_average_fidelity": 0.9622587797046291,
+          "conditional_phase_corrected_average_fidelity": 0.988146243093697,
+          "unconditional_phase_corrected_average_fidelity": 0.9773994004786337,
+          "conditional_bell_fidelity_corrected": 0.9769860960475589,
+          "unconditional_bell_fidelity_corrected": 0.9663606285272288,
+          "logical_01_fidelity_tracked": 0.999998970181862,
+          "logical_01_fidelity_untracked_slots": 0.999998970181862,
+          "ion_order_reversed": false
+        },
+        {
+          "stage": "reorder",
+          "index": 3,
+          "elapsed_s": 0.0031200000000000004,
+          "spacing_m": 2.5e-05,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0003396542444256983,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1017547.666694992,
+            1995569.686330645,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05118392471561373,
+            0.050477284267971045,
+            0.05061247763995924,
+            0.05057631588872513
+          ],
+          "mode_nbar_after_cooling": [
+            0.05016022678671839,
+            0.05006459340159031,
+            0.05008288983488007,
+            0.050077995874034276
+          ],
+          "total_nbar_before_cooling": 0.20285000251226915,
+          "total_nbar_after_cooling": 0.20038570589722304,
+          "phase_rad": [
+            0.502510313523872,
+            0.5364014095795239
+          ],
+          "logical_survival": 0.9837307946811972,
+          "conditional_average_fidelity": 0.8813618813027666,
+          "conditional_phase_corrected_average_fidelity": 0.9774854793398511,
+          "unconditional_phase_corrected_average_fidelity": 0.9615825673803227,
+          "conditional_bell_fidelity_corrected": 0.9540954247526641,
+          "unconditional_bell_fidelity_corrected": 0.9385730503936326,
+          "logical_01_fidelity_tracked": 0.9999984552731908,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        },
+        {
+          "stage": "merge",
+          "index": 4,
+          "elapsed_s": 0.004150000000000001,
+          "spacing_m": 6.515449811236465e-06,
+          "angle_rad": 3.141592653589793,
+          "relative_rms_over_spacing_before_cooling": 0.0011496868663238514,
+          "endpoint_linearization_indicator_ok": true,
+          "mode_frequencies_hz": [
+            1000000.0,
+            1732050.8075688754,
+            1732050.8075688782,
+            2000000.0
+          ],
+          "mode_nbar_before_cooling": [
+            0.05046104160827847,
+            0.05054392979301914,
+            0.05044055799205671,
+            0.050443417330868656
+          ],
+          "mode_nbar_after_cooling": [
+            0.05006239519664035,
+            0.05007361289259904,
+            0.05005962304063705,
+            0.050060010010065104
+          ],
+          "total_nbar_before_cooling": 0.20188894672422297,
+          "total_nbar_after_cooling": 0.20025564113994154,
+          "phase_rad": [
+            0.7657683521488383,
+            0.7908778402661555
+          ],
+          "logical_survival": 0.9783993724614591,
+          "conditional_average_fidelity": 0.7703830066226118,
+          "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+          "unconditional_phase_corrected_average_fidelity": 0.9433495370025852,
+          "conditional_bell_fidelity_corrected": 0.9252967685625965,
+          "unconditional_bell_fidelity_corrected": 0.9053097777022604,
+          "logical_01_fidelity_tracked": 0.9999979453158256,
+          "logical_01_fidelity_untracked_slots": 0.0,
+          "ion_order_reversed": true
+        }
+      ],
+      "final": {
+        "stage": "merge",
+        "index": 4,
+        "elapsed_s": 0.004150000000000001,
+        "spacing_m": 6.515449811236465e-06,
+        "angle_rad": 3.141592653589793,
+        "relative_rms_over_spacing_before_cooling": 0.0011496868663238514,
+        "endpoint_linearization_indicator_ok": true,
+        "mode_frequencies_hz": [
+          1000000.0,
+          1732050.8075688754,
+          1732050.8075688782,
+          2000000.0
+        ],
+        "mode_nbar_before_cooling": [
+          0.05046104160827847,
+          0.05054392979301914,
+          0.05044055799205671,
+          0.050443417330868656
+        ],
+        "mode_nbar_after_cooling": [
+          0.05006239519664035,
+          0.05007361289259904,
+          0.05005962304063705,
+          0.050060010010065104
+        ],
+        "total_nbar_before_cooling": 0.20188894672422297,
+        "total_nbar_after_cooling": 0.20025564113994154,
+        "phase_rad": [
+          0.7657683521488383,
+          0.7908778402661555
+        ],
+        "logical_survival": 0.9783993724614591,
+        "conditional_average_fidelity": 0.7703830066226118,
+        "conditional_phase_corrected_average_fidelity": 0.9641763512473485,
+        "unconditional_phase_corrected_average_fidelity": 0.9433495370025852,
+        "conditional_bell_fidelity_corrected": 0.9252967685625965,
+        "unconditional_bell_fidelity_corrected": 0.9053097777022604,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.0,
+        "ion_order_reversed": true
+      },
+      "stationary_same_time_phase_corrected": {
+        "logical_survival": 0.9862619075501325,
+        "conditional_average_fidelity": 0.9671735114665452,
+        "conditional_phase_corrected_average_fidelity": 0.9671735114665452,
+        "unconditional_phase_corrected_average_fidelity": 0.9538863923509548,
+        "conditional_bell_fidelity_corrected": 0.928714512826891,
+        "unconditional_bell_fidelity_corrected": 0.9159557469901416,
+        "logical_01_fidelity_tracked": 0.9999979453158256,
+        "logical_01_fidelity_untracked_slots": 0.9999979453158256,
+        "ion_order_reversed": false
+      }
+    }
+  }
+}

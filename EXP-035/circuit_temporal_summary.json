@@ -1,0 +1,2961 @@
+{
+  "species": "229Th3+",
+  "encoding": "|0>=229gTh3+; |1>=229mTh3+ (nuclear ground/isomer)",
+  "nuclear_T1_s": 2019.773057244549,
+  "EB_pi_benchmark_s": 0.004,
+  "MS_model_time_s": 0.02843838720029918,
+  "control_lifetime_s": 0.6,
+  "status": "circuit-derived correlated Pauli records, independent rounds, ideal final recovery and assumed electronic-loss abort; no measured fault tolerance",
+  "cases": {
+    "bare": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": false,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.6070141952047869,
+        "peak_ions": 6,
+        "two_ion_gates": 16,
+        "flag_gates": 0,
+        "control_ion_seconds": 1.1900283904095739,
+        "storage_ion_seconds": 2.452056780819148,
+        "assumed_survival_probability": 0.13760326154397093,
+        "assumed_abort_probability": 0.862396738456029
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.6070141952047869,
+          "cumulative_two_ion_gates": 16,
+          "survival_probability": 0.13760326154397093,
+          "abort_probability": 0.862396738456029,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.816625,
+              "strict_success_mc_se": 0.004326496986232048,
+              "posterior_expected_strict_success": 0.8185548986276467,
+              "logical_error_given_survival": 0.16937500000000005,
+              "residual_syndrome_given_survival": 0.180375,
+              "average_fidelity_given_survival": 0.8870833333333333,
+              "unconditional_strict_success": 0.11237026345834526,
+              "unconditional_average_fidelity": 0.12206555992796421
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.816625,
+              "strict_success_mc_se": 0.004326496986232048,
+              "posterior_expected_strict_success": 0.8185548986276467,
+              "logical_error_given_survival": 0.16937500000000005,
+              "residual_syndrome_given_survival": 0.180375,
+              "average_fidelity_given_survival": 0.8870833333333333,
+              "unconditional_strict_success": 0.11237026345834526,
+              "unconditional_average_fidelity": 0.12206555992796421
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.816625,
+              "strict_success_mc_se": 0.004326496986232048,
+              "posterior_expected_strict_success": 0.8185548986276467,
+              "logical_error_given_survival": 0.16937500000000005,
+              "residual_syndrome_given_survival": 0.180375,
+              "average_fidelity_given_survival": 0.8870833333333333,
+              "unconditional_strict_success": 0.11237026345834526,
+              "unconditional_average_fidelity": 0.12206555992796421
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.2140283904095739,
+          "cumulative_two_ion_gates": 32,
+          "survival_probability": 0.01893465758753847,
+          "abort_probability": 0.9810653424124616,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.778625,
+              "strict_success_mc_se": 0.004641768377663302,
+              "posterior_expected_strict_success": 0.7742791444410996,
+              "logical_error_given_survival": 0.19099999999999995,
+              "residual_syndrome_given_survival": 0.198,
+              "average_fidelity_given_survival": 0.8726666666666668,
+              "unconditional_strict_success": 0.01474299776409714,
+              "unconditional_average_fidelity": 0.016523644521391906
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.778625,
+              "strict_success_mc_se": 0.004641768377663302,
+              "posterior_expected_strict_success": 0.7742791444410996,
+              "logical_error_given_survival": 0.19099999999999995,
+              "residual_syndrome_given_survival": 0.198,
+              "average_fidelity_given_survival": 0.8726666666666668,
+              "unconditional_strict_success": 0.01474299776409714,
+              "unconditional_average_fidelity": 0.016523644521391906
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.772625,
+              "strict_success_mc_se": 0.004686091246644158,
+              "posterior_expected_strict_success": 0.7665586580124025,
+              "logical_error_given_survival": 0.19625000000000004,
+              "residual_syndrome_given_survival": 0.201875,
+              "average_fidelity_given_survival": 0.8691666666666666,
+              "unconditional_strict_success": 0.014629389818571911,
+              "unconditional_average_fidelity": 0.01645737321983552
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.006,
+              "paired_mc_se": 0.0011840292397804547
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 1.8210425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026054706402635895,
+          "abort_probability": 0.9973945293597364,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.742625,
+              "strict_success_mc_se": 0.0048879073919086274,
+              "posterior_expected_strict_success": 0.7419158850695908,
+              "logical_error_given_survival": 0.22375,
+              "residual_syndrome_given_survival": 0.208375,
+              "average_fidelity_given_survival": 0.8508333333333334,
+              "unconditional_strict_success": 0.001934887634225748,
+              "unconditional_average_fidelity": 0.002216821269757604
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.742625,
+              "strict_success_mc_se": 0.0048879073919086274,
+              "posterior_expected_strict_success": 0.7419158850695908,
+              "logical_error_given_survival": 0.22375,
+              "residual_syndrome_given_survival": 0.208375,
+              "average_fidelity_given_survival": 0.8508333333333334,
+              "unconditional_strict_success": 0.001934887634225748,
+              "unconditional_average_fidelity": 0.002216821269757604
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.72,
+              "strict_success_mc_se": 0.005019960159204453,
+              "posterior_expected_strict_success": 0.7189501618130277,
+              "logical_error_given_survival": 0.23262499999999997,
+              "residual_syndrome_given_survival": 0.2225,
+              "average_fidelity_given_survival": 0.8449166666666666,
+              "unconditional_strict_success": 0.0018759388609897844,
+              "unconditional_average_fidelity": 0.002201405568469378
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.022625,
+              "paired_mc_se": 0.0028694804253756373
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 2.4280567808191478,
+          "cumulative_two_ion_gates": 64,
+          "survival_probability": 0.0003585212579573281,
+          "abort_probability": 0.9996414787420427,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.71825,
+              "strict_success_mc_se": 0.005029499695546268,
+              "posterior_expected_strict_success": 0.7188175065924738,
+              "logical_error_given_survival": 0.24575000000000002,
+              "residual_syndrome_given_survival": 0.20575,
+              "average_fidelity_given_survival": 0.8361666666666666,
+              "unconditional_strict_success": 0.00025750789352785097,
+              "unconditional_average_fidelity": 0.00029978352519531917
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.71825,
+              "strict_success_mc_se": 0.005029499695546268,
+              "posterior_expected_strict_success": 0.7188175065924738,
+              "logical_error_given_survival": 0.24575000000000002,
+              "residual_syndrome_given_survival": 0.20575,
+              "average_fidelity_given_survival": 0.8361666666666666,
+              "unconditional_strict_success": 0.00025750789352785097,
+              "unconditional_average_fidelity": 0.00029978352519531917
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.68425,
+              "strict_success_mc_se": 0.005196777096191446,
+              "posterior_expected_strict_success": 0.6784120150389492,
+              "logical_error_given_survival": 0.268625,
+              "residual_syndrome_given_survival": 0.230875,
+              "average_fidelity_given_survival": 0.8209166666666666,
+              "unconditional_strict_success": 0.00024531817075730176,
+              "unconditional_average_fidelity": 0.00029431607601146994
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.034,
+              "paired_mc_se": 0.003323308674734931
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 3.0350709760239347,
+          "cumulative_two_ion_gates": 80,
+          "survival_probability": 4.933369442777569e-05,
+          "abort_probability": 0.9999506663055723,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.67975,
+              "strict_success_mc_se": 0.00521643960834399,
+              "posterior_expected_strict_success": 0.6900650020492137,
+              "logical_error_given_survival": 0.284875,
+              "residual_syndrome_given_survival": 0.21225,
+              "average_fidelity_given_survival": 0.8100833333333334,
+              "unconditional_strict_success": 3.353457878728052e-05,
+              "unconditional_average_fidelity": 3.9964403627700624e-05
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.67975,
+              "strict_success_mc_se": 0.00521643960834399,
+              "posterior_expected_strict_success": 0.6900650020492137,
+              "logical_error_given_survival": 0.284875,
+              "residual_syndrome_given_survival": 0.21225,
+              "average_fidelity_given_survival": 0.8100833333333334,
+              "unconditional_strict_success": 3.353457878728052e-05,
+              "unconditional_average_fidelity": 3.9964403627700624e-05
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.623,
+              "strict_success_mc_se": 0.00541838306139387,
+              "posterior_expected_strict_success": 0.6345204331426749,
+              "logical_error_given_survival": 0.32862499999999994,
+              "residual_syndrome_given_survival": 0.241375,
+              "average_fidelity_given_survival": 0.7809166666666667,
+              "unconditional_strict_success": 3.073489162850425e-05,
+              "unconditional_average_fidelity": 3.85255042068905e-05
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.05675,
+              "paired_mc_se": 0.003708827188261682
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.8189808136819413,
+        "syndrome_history": 0.8189808136819412,
+        "latest_record": 0.8189808136819413
+      }
+    },
+    "interior_flag": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 1.7810425856143608,
+        "storage_ion_seconds": 4.564606464035902,
+        "assumed_survival_probability": 0.05138523989389034,
+        "assumed_abort_probability": 0.9486147601061097
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.05138523989389034,
+          "abort_probability": 0.9486147601061097,
+          "ever_flag_probability_given_survival": 0.083,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 0.038648123555192274,
+              "unconditional_average_fidelity": 0.04363035077323739
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.747625,
+              "strict_success_mc_se": 0.004856462953825037,
+              "posterior_expected_strict_success": 0.7531494470120665,
+              "logical_error_given_survival": 0.22924999999999995,
+              "residual_syndrome_given_survival": 0.248875,
+              "average_fidelity_given_survival": 0.8471666666666667,
+              "unconditional_strict_success": 0.03841688997566977,
+              "unconditional_average_fidelity": 0.043531862396774104
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 0.038648123555192274,
+              "unconditional_average_fidelity": 0.04363035077323739
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0045,
+              "paired_mc_se": 0.0008825055818592604
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026404428789526596,
+          "abort_probability": 0.9973595571210473,
+          "ever_flag_probability_given_survival": 0.161875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.699,
+              "strict_success_mc_se": 0.005128340374819129,
+              "posterior_expected_strict_success": 0.6997319375148537,
+              "logical_error_given_survival": 0.26025,
+              "residual_syndrome_given_survival": 0.271625,
+              "average_fidelity_given_survival": 0.8264999999999999,
+              "unconditional_strict_success": 0.0018456695723879089,
+              "unconditional_average_fidelity": 0.002182326039454373
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.689875,
+              "strict_success_mc_se": 0.005171405567819546,
+              "posterior_expected_strict_success": 0.6917430378465992,
+              "logical_error_given_survival": 0.26525,
+              "residual_syndrome_given_survival": 0.2775,
+              "average_fidelity_given_survival": 0.8231666666666667,
+              "unconditional_strict_success": 0.0018215755311174662,
+              "unconditional_average_fidelity": 0.0021735245631911977
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.682875,
+              "strict_success_mc_se": 0.005202844587038421,
+              "posterior_expected_strict_success": 0.6840843367454651,
+              "logical_error_given_survival": 0.274,
+              "residual_syndrome_given_survival": 0.280375,
+              "average_fidelity_given_survival": 0.8173333333333334,
+              "unconditional_strict_success": 0.0018030924309647973,
+              "unconditional_average_fidelity": 0.0021581219797306406
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.009125,
+              "paired_mc_se": 0.0018301326372858221
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.016125,
+              "paired_mc_se": 0.0020952140194019295
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.00013567979076109686,
+          "abort_probability": 0.9998643202092389,
+          "ever_flag_probability_given_survival": 0.23525,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.654,
+              "strict_success_mc_se": 0.0053184114169552545,
+              "posterior_expected_strict_success": 0.6617324391800926,
+              "logical_error_given_survival": 0.29574999999999996,
+              "residual_syndrome_given_survival": 0.286625,
+              "average_fidelity_given_survival": 0.8028333333333334,
+              "unconditional_strict_success": 8.873458315775735e-05,
+              "unconditional_average_fidelity": 0.00010892825868270061
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.64325,
+              "strict_success_mc_se": 0.005355831372205439,
+              "posterior_expected_strict_success": 0.6491636569121506,
+              "logical_error_given_survival": 0.30474999999999997,
+              "residual_syndrome_given_survival": 0.289125,
+              "average_fidelity_given_survival": 0.7968333333333334,
+              "unconditional_strict_success": 8.727602540707555e-05,
+              "unconditional_average_fidelity": 0.00010811417993813403
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.617375,
+              "strict_success_mc_se": 0.005433956999450308,
+              "posterior_expected_strict_success": 0.6239548525647859,
+              "logical_error_given_survival": 0.3165,
+              "residual_syndrome_given_survival": 0.3115,
+              "average_fidelity_given_survival": 0.789,
+              "unconditional_strict_success": 8.376531082113217e-05,
+              "unconditional_average_fidelity": 0.00010705135491050543
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01075,
+              "paired_mc_se": 0.002095794296136065
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.036625,
+              "paired_mc_se": 0.0034963522751260303
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 6.97193859701181e-06,
+          "abort_probability": 0.999993028061403,
+          "ever_flag_probability_given_survival": 0.30625,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.626375,
+              "strict_success_mc_se": 0.005408666186951733,
+              "posterior_expected_strict_success": 0.6268357831530255,
+              "logical_error_given_survival": 0.32075,
+              "residual_syndrome_given_survival": 0.28325,
+              "average_fidelity_given_survival": 0.7861666666666668,
+              "unconditional_strict_success": 4.367048038703273e-06,
+              "unconditional_average_fidelity": 5.4811057270174515e-06
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.611625,
+              "strict_success_mc_se": 0.005449080878632193,
+              "posterior_expected_strict_success": 0.6118410849327701,
+              "logical_error_given_survival": 0.33762499999999995,
+              "residual_syndrome_given_survival": 0.285375,
+              "average_fidelity_given_survival": 0.7749166666666666,
+              "unconditional_strict_success": 4.264211944397348e-06,
+              "unconditional_average_fidelity": 5.402671417801068e-06
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.569875,
+              "strict_success_mc_se": 0.0055353125970332515,
+              "posterior_expected_strict_success": 0.5706948888965085,
+              "logical_error_given_survival": 0.369375,
+              "residual_syndrome_given_survival": 0.307375,
+              "average_fidelity_given_survival": 0.75375,
+              "unconditional_strict_success": 3.973133507972105e-06,
+              "unconditional_average_fidelity": 5.2550987174976515e-06
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01475,
+              "paired_mc_se": 0.002574856000425629
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0565,
+              "paired_mc_se": 0.0038090723777643525
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 3.582547373329251e-07,
+          "abort_probability": 0.9999996417452627,
+          "ever_flag_probability_given_survival": 0.3635,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.594875,
+              "strict_success_mc_se": 0.0054886101880963455,
+              "posterior_expected_strict_success": 0.6036367492249053,
+              "logical_error_given_survival": 0.351,
+              "residual_syndrome_given_survival": 0.287875,
+              "average_fidelity_given_survival": 0.766,
+              "unconditional_strict_success": 2.1311678687092384e-07,
+              "unconditional_average_fidelity": 2.7442312879702064e-07
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.575125,
+              "strict_success_mc_se": 0.005526710531308384,
+              "posterior_expected_strict_success": 0.5844545126420504,
+              "logical_error_given_survival": 0.36775,
+              "residual_syndrome_given_survival": 0.289875,
+              "average_fidelity_given_survival": 0.7548333333333334,
+              "unconditional_strict_success": 2.0604125580859855e-07,
+              "unconditional_average_fidelity": 2.7042261756346964e-07
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.52,
+              "strict_success_mc_se": 0.005585696017507576,
+              "posterior_expected_strict_success": 0.5231168117735736,
+              "logical_error_given_survival": 0.40425,
+              "residual_syndrome_given_survival": 0.303875,
+              "average_fidelity_given_survival": 0.7305,
+              "unconditional_strict_success": 1.8629246341312105e-07,
+              "unconditional_average_fidelity": 2.617050856217018e-07
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01975,
+              "paired_mc_se": 0.002769648182780991
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.074875,
+              "paired_mc_se": 0.004202475389196182
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.756354443605756,
+        "syndrome_history": 0.7526285300689712,
+        "latest_record": 0.756354443605756
+      }
+    },
+    "outer_flag": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "outer"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 1.7810425856143608,
+        "storage_ion_seconds": 4.564606464035902,
+        "assumed_survival_probability": 0.05138523989389034,
+        "assumed_abort_probability": 0.9486147601061097
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.05138523989389034,
+          "abort_probability": 0.9486147601061097,
+          "ever_flag_probability_given_survival": 0.096,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.762625,
+              "strict_success_mc_se": 0.004756943732258665,
+              "posterior_expected_strict_success": 0.7695018799974025,
+              "logical_error_given_survival": 0.21487500000000004,
+              "residual_syndrome_given_survival": 0.235,
+              "average_fidelity_given_survival": 0.8567499999999999,
+              "unconditional_strict_success": 0.03918766857407812,
+              "unconditional_average_fidelity": 0.04402430427909055
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.75975,
+              "strict_success_mc_se": 0.004776635027663303,
+              "posterior_expected_strict_success": 0.7658827398862054,
+              "logical_error_given_survival": 0.21737499999999998,
+              "residual_syndrome_given_survival": 0.2375,
+              "average_fidelity_given_survival": 0.8550833333333333,
+              "unconditional_strict_success": 0.03903993600938319,
+              "unconditional_average_fidelity": 0.04393866221260073
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.762625,
+              "strict_success_mc_se": 0.004756943732258665,
+              "posterior_expected_strict_success": 0.7695018799974025,
+              "logical_error_given_survival": 0.21487500000000004,
+              "residual_syndrome_given_survival": 0.235,
+              "average_fidelity_given_survival": 0.8567499999999999,
+              "unconditional_strict_success": 0.03918766857407812,
+              "unconditional_average_fidelity": 0.04402430427909055
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.002875,
+              "paired_mc_se": 0.0011920651929752156
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026404428789526596,
+          "abort_probability": 0.9973595571210473,
+          "ever_flag_probability_given_survival": 0.18975,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.71175,
+              "strict_success_mc_se": 0.005064113168907267,
+              "posterior_expected_strict_success": 0.708418330392177,
+              "logical_error_given_survival": 0.240375,
+              "residual_syndrome_given_survival": 0.266375,
+              "average_fidelity_given_survival": 0.83975,
+              "unconditional_strict_success": 0.0018793352190945554,
+              "unconditional_average_fidelity": 0.002217311907600496
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.699375,
+              "strict_success_mc_se": 0.005126519401297044,
+              "posterior_expected_strict_success": 0.6960026394702435,
+              "logical_error_given_survival": 0.253375,
+              "residual_syndrome_given_survival": 0.2725,
+              "average_fidelity_given_survival": 0.8310833333333333,
+              "unconditional_strict_success": 0.0018466597384675161,
+              "unconditional_average_fidelity": 0.0021944280693162394
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.699625,
+              "strict_success_mc_se": 0.005125303154143664,
+              "posterior_expected_strict_success": 0.6951727968869866,
+              "logical_error_given_survival": 0.25425,
+              "residual_syndrome_given_survival": 0.269,
+              "average_fidelity_given_survival": 0.8305000000000001,
+              "unconditional_strict_success": 0.0018473198491872546,
+              "unconditional_average_fidelity": 0.002192887810970184
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.012375,
+              "paired_mc_se": 0.0019517834419321538
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.012125,
+              "paired_mc_se": 0.0019994368620553306
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.00013567979076109686,
+          "abort_probability": 0.9998643202092389,
+          "ever_flag_probability_given_survival": 0.275875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.67175,
+              "strict_success_mc_se": 0.005250023065425523,
+              "posterior_expected_strict_success": 0.6716727704170137,
+              "logical_error_given_survival": 0.273,
+              "residual_syndrome_given_survival": 0.279125,
+              "average_fidelity_given_survival": 0.818,
+              "unconditional_strict_success": 9.114289944376681e-05,
+              "unconditional_average_fidelity": 0.00011098606884257723
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.655,
+              "strict_success_mc_se": 0.005314778922965658,
+              "posterior_expected_strict_success": 0.6557215422767237,
+              "logical_error_given_survival": 0.2915,
+              "residual_syndrome_given_survival": 0.28725,
+              "average_fidelity_given_survival": 0.8056666666666666,
+              "unconditional_strict_success": 8.887026294851845e-05,
+              "unconditional_average_fidelity": 0.0001093126847565237
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.643625,
+              "strict_success_mc_se": 0.0053545758395857086,
+              "posterior_expected_strict_success": 0.6413227241985949,
+              "logical_error_given_survival": 0.289625,
+              "residual_syndrome_given_survival": 0.295625,
+              "average_fidelity_given_survival": 0.8069166666666666,
+              "unconditional_strict_success": 8.732690532861097e-05,
+              "unconditional_average_fidelity": 0.00010948228449497507
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01675,
+              "paired_mc_se": 0.0024232031851888908
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.028125,
+              "paired_mc_se": 0.002774700058912154
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 6.97193859701181e-06,
+          "abort_probability": 0.999993028061403,
+          "ever_flag_probability_given_survival": 0.356875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.642625,
+              "strict_success_mc_se": 0.005357915982159015,
+              "posterior_expected_strict_success": 0.6429471529220918,
+              "logical_error_given_survival": 0.29800000000000004,
+              "residual_syndrome_given_survival": 0.280875,
+              "average_fidelity_given_survival": 0.8013333333333333,
+              "unconditional_strict_success": 4.480342040904714e-06,
+              "unconditional_average_fidelity": 5.586846795738797e-06
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.624625,
+              "strict_success_mc_se": 0.005413739573702728,
+              "posterior_expected_strict_success": 0.6247118580280064,
+              "logical_error_given_survival": 0.31837499999999996,
+              "residual_syndrome_given_survival": 0.28525,
+              "average_fidelity_given_survival": 0.78775,
+              "unconditional_strict_success": 4.354847146158502e-06,
+              "unconditional_average_fidelity": 5.492144629796053e-06
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.59275,
+              "strict_success_mc_se": 0.00549314843122776,
+              "posterior_expected_strict_success": 0.5913513700222818,
+              "logical_error_given_survival": 0.32725000000000004,
+              "residual_syndrome_given_survival": 0.31775,
+              "average_fidelity_given_survival": 0.7818333333333333,
+              "unconditional_strict_success": 4.13261660337875e-06,
+              "unconditional_average_fidelity": 5.450893993097066e-06
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.018,
+              "paired_mc_se": 0.002644167913161742
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.049875,
+              "paired_mc_se": 0.003590793404184365
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 3.582547373329251e-07,
+          "abort_probability": 0.9999996417452627,
+          "ever_flag_probability_given_survival": 0.42275,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.61625,
+              "strict_success_mc_se": 0.005436979141720152,
+              "posterior_expected_strict_success": 0.6194094618278577,
+              "logical_error_given_survival": 0.328125,
+              "residual_syndrome_given_survival": 0.283125,
+              "average_fidelity_given_survival": 0.78125,
+              "unconditional_strict_success": 2.2077448188141506e-07,
+              "unconditional_average_fidelity": 2.798865135413477e-07
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.5925,
+              "strict_success_mc_se": 0.005493675340789625,
+              "posterior_expected_strict_success": 0.5966542092080114,
+              "logical_error_given_survival": 0.35024999999999995,
+              "residual_syndrome_given_survival": 0.29,
+              "average_fidelity_given_survival": 0.7665000000000001,
+              "unconditional_strict_success": 2.1226593186975812e-07,
+              "unconditional_average_fidelity": 2.746022561656871e-07
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.55175,
+              "strict_success_mc_se": 0.005560147676770825,
+              "posterior_expected_strict_success": 0.5503379515910934,
+              "logical_error_given_survival": 0.36512500000000003,
+              "residual_syndrome_given_survival": 0.31575,
+              "average_fidelity_given_survival": 0.7565833333333334,
+              "unconditional_strict_success": 1.976670513234414e-07,
+              "unconditional_average_fidelity": 2.7104956335380226e-07
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.02375,
+              "paired_mc_se": 0.0029089173093247355
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0645,
+              "paired_mc_se": 0.0036674787047788356
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.7682109543787095,
+        "syndrome_history": 0.7647262139079247,
+        "latest_record": 0.7682109543787095
+      }
+    },
+    "flag_ideal_storage": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "ideal_storage",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 0.0,
+        "storage_ion_seconds": 6.345649049650262,
+        "assumed_survival_probability": 1.0,
+        "assumed_abort_probability": 0.0
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 1.0,
+          "abort_probability": 0.0,
+          "ever_flag_probability_given_survival": 0.083,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 0.752125,
+              "unconditional_average_fidelity": 0.8490833333333333
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.747625,
+              "strict_success_mc_se": 0.004856462953825037,
+              "posterior_expected_strict_success": 0.7531494470120665,
+              "logical_error_given_survival": 0.22924999999999995,
+              "residual_syndrome_given_survival": 0.248875,
+              "average_fidelity_given_survival": 0.8471666666666667,
+              "unconditional_strict_success": 0.747625,
+              "unconditional_average_fidelity": 0.8471666666666667
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 0.752125,
+              "unconditional_average_fidelity": 0.8490833333333333
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0045,
+              "paired_mc_se": 0.0008825055818592604
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 1.0,
+          "abort_probability": 0.0,
+          "ever_flag_probability_given_survival": 0.161875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.699,
+              "strict_success_mc_se": 0.005128340374819129,
+              "posterior_expected_strict_success": 0.6997319375148537,
+              "logical_error_given_survival": 0.26025,
+              "residual_syndrome_given_survival": 0.271625,
+              "average_fidelity_given_survival": 0.8264999999999999,
+              "unconditional_strict_success": 0.699,
+              "unconditional_average_fidelity": 0.8264999999999999
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.689875,
+              "strict_success_mc_se": 0.005171405567819546,
+              "posterior_expected_strict_success": 0.6917430378465992,
+              "logical_error_given_survival": 0.26525,
+              "residual_syndrome_given_survival": 0.2775,
+              "average_fidelity_given_survival": 0.8231666666666667,
+              "unconditional_strict_success": 0.689875,
+              "unconditional_average_fidelity": 0.8231666666666667
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.682875,
+              "strict_success_mc_se": 0.005202844587038421,
+              "posterior_expected_strict_success": 0.6840843367454651,
+              "logical_error_given_survival": 0.274,
+              "residual_syndrome_given_survival": 0.280375,
+              "average_fidelity_given_survival": 0.8173333333333334,
+              "unconditional_strict_success": 0.682875,
+              "unconditional_average_fidelity": 0.8173333333333334
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.009125,
+              "paired_mc_se": 0.0018301326372858221
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.016125,
+              "paired_mc_se": 0.0020952140194019295
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 1.0,
+          "abort_probability": 0.0,
+          "ever_flag_probability_given_survival": 0.23525,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.654,
+              "strict_success_mc_se": 0.0053184114169552545,
+              "posterior_expected_strict_success": 0.6617324391800926,
+              "logical_error_given_survival": 0.29574999999999996,
+              "residual_syndrome_given_survival": 0.286625,
+              "average_fidelity_given_survival": 0.8028333333333334,
+              "unconditional_strict_success": 0.654,
+              "unconditional_average_fidelity": 0.8028333333333334
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.64325,
+              "strict_success_mc_se": 0.005355831372205439,
+              "posterior_expected_strict_success": 0.6491636569121506,
+              "logical_error_given_survival": 0.30474999999999997,
+              "residual_syndrome_given_survival": 0.289125,
+              "average_fidelity_given_survival": 0.7968333333333334,
+              "unconditional_strict_success": 0.64325,
+              "unconditional_average_fidelity": 0.7968333333333334
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.617375,
+              "strict_success_mc_se": 0.005433956999450308,
+              "posterior_expected_strict_success": 0.6239548525647859,
+              "logical_error_given_survival": 0.3165,
+              "residual_syndrome_given_survival": 0.3115,
+              "average_fidelity_given_survival": 0.789,
+              "unconditional_strict_success": 0.617375,
+              "unconditional_average_fidelity": 0.789
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01075,
+              "paired_mc_se": 0.002095794296136065
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.036625,
+              "paired_mc_se": 0.0034963522751260303
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 1.0,
+          "abort_probability": 0.0,
+          "ever_flag_probability_given_survival": 0.30625,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.626375,
+              "strict_success_mc_se": 0.005408666186951733,
+              "posterior_expected_strict_success": 0.6268357831530255,
+              "logical_error_given_survival": 0.32075,
+              "residual_syndrome_given_survival": 0.28325,
+              "average_fidelity_given_survival": 0.7861666666666668,
+              "unconditional_strict_success": 0.626375,
+              "unconditional_average_fidelity": 0.7861666666666668
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.611625,
+              "strict_success_mc_se": 0.005449080878632193,
+              "posterior_expected_strict_success": 0.6118410849327701,
+              "logical_error_given_survival": 0.33762499999999995,
+              "residual_syndrome_given_survival": 0.285375,
+              "average_fidelity_given_survival": 0.7749166666666666,
+              "unconditional_strict_success": 0.611625,
+              "unconditional_average_fidelity": 0.7749166666666666
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.569875,
+              "strict_success_mc_se": 0.0055353125970332515,
+              "posterior_expected_strict_success": 0.5706948888965085,
+              "logical_error_given_survival": 0.369375,
+              "residual_syndrome_given_survival": 0.307375,
+              "average_fidelity_given_survival": 0.75375,
+              "unconditional_strict_success": 0.569875,
+              "unconditional_average_fidelity": 0.75375
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01475,
+              "paired_mc_se": 0.002574856000425629
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0565,
+              "paired_mc_se": 0.0038090723777643525
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 1.0,
+          "abort_probability": 0.0,
+          "ever_flag_probability_given_survival": 0.3635,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.594875,
+              "strict_success_mc_se": 0.0054886101880963455,
+              "posterior_expected_strict_success": 0.6036367492249053,
+              "logical_error_given_survival": 0.351,
+              "residual_syndrome_given_survival": 0.287875,
+              "average_fidelity_given_survival": 0.766,
+              "unconditional_strict_success": 0.594875,
+              "unconditional_average_fidelity": 0.766
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.575125,
+              "strict_success_mc_se": 0.005526710531308384,
+              "posterior_expected_strict_success": 0.5844545126420504,
+              "logical_error_given_survival": 0.36775,
+              "residual_syndrome_given_survival": 0.289875,
+              "average_fidelity_given_survival": 0.7548333333333334,
+              "unconditional_strict_success": 0.575125,
+              "unconditional_average_fidelity": 0.7548333333333334
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.52,
+              "strict_success_mc_se": 0.005585696017507576,
+              "posterior_expected_strict_success": 0.5231168117735736,
+              "logical_error_given_survival": 0.40425,
+              "residual_syndrome_given_survival": 0.303875,
+              "average_fidelity_given_survival": 0.7305,
+              "unconditional_strict_success": 0.52,
+              "unconditional_average_fidelity": 0.7305
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01975,
+              "paired_mc_se": 0.002769648182780991
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.074875,
+              "paired_mc_se": 0.004202475389196182
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.756354443605756,
+        "syndrome_history": 0.7526285300689712,
+        "latest_record": 0.756354443605756
+      }
+    },
+    "flag_all_control": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "all_control",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 6.345649049650262,
+        "storage_ion_seconds": 0.0,
+        "assumed_survival_probability": 2.5519141268249422e-05,
+        "assumed_abort_probability": 0.9999744808587318
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 2.5519141268249422e-05,
+          "abort_probability": 0.9999744808587318,
+          "ever_flag_probability_given_survival": 0.083,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 1.9193584126382098e-05,
+              "unconditional_average_fidelity": 2.1667877531849447e-05
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.747625,
+              "strict_success_mc_se": 0.004856462953825037,
+              "posterior_expected_strict_success": 0.7531494470120665,
+              "logical_error_given_survival": 0.22924999999999995,
+              "residual_syndrome_given_survival": 0.248875,
+              "average_fidelity_given_survival": 0.8471666666666667,
+              "unconditional_strict_success": 1.9078747990674972e-05,
+              "unconditional_average_fidelity": 2.1618965844418636e-05
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.752125,
+              "strict_success_mc_se": 0.004827434416631157,
+              "posterior_expected_strict_success": 0.7568221813358459,
+              "logical_error_given_survival": 0.226375,
+              "residual_syndrome_given_survival": 0.244375,
+              "average_fidelity_given_survival": 0.8490833333333333,
+              "unconditional_strict_success": 1.9193584126382098e-05,
+              "unconditional_average_fidelity": 2.1667877531849447e-05
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0045,
+              "paired_mc_se": 0.0008825055818592604
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 6.512265710688707e-10,
+          "abort_probability": 0.9999999993487735,
+          "ever_flag_probability_given_survival": 0.161875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.699,
+              "strict_success_mc_se": 0.005128340374819129,
+              "posterior_expected_strict_success": 0.6997319375148537,
+              "logical_error_given_survival": 0.26025,
+              "residual_syndrome_given_survival": 0.271625,
+              "average_fidelity_given_survival": 0.8264999999999999,
+              "unconditional_strict_success": 4.552073731771406e-10,
+              "unconditional_average_fidelity": 5.382387609884216e-10
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.689875,
+              "strict_success_mc_se": 0.005171405567819546,
+              "posterior_expected_strict_success": 0.6917430378465992,
+              "logical_error_given_survival": 0.26525,
+              "residual_syndrome_given_survival": 0.2775,
+              "average_fidelity_given_survival": 0.8231666666666667,
+              "unconditional_strict_success": 4.492649307161372e-10,
+              "unconditional_average_fidelity": 5.360680057515254e-10
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.682875,
+              "strict_success_mc_se": 0.005202844587038421,
+              "posterior_expected_strict_success": 0.6840843367454651,
+              "logical_error_given_survival": 0.274,
+              "residual_syndrome_given_survival": 0.280375,
+              "average_fidelity_given_survival": 0.8173333333333334,
+              "unconditional_strict_success": 4.447063447186551e-10,
+              "unconditional_average_fidelity": 5.322691840869571e-10
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.009125,
+              "paired_mc_se": 0.0018301326372858221
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.016125,
+              "paired_mc_se": 0.0020952140194019295
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 1.6618742864744183e-14,
+          "abort_probability": 0.9999999999999833,
+          "ever_flag_probability_given_survival": 0.23525,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.654,
+              "strict_success_mc_se": 0.0053184114169552545,
+              "posterior_expected_strict_success": 0.6617324391800926,
+              "logical_error_given_survival": 0.29574999999999996,
+              "residual_syndrome_given_survival": 0.286625,
+              "average_fidelity_given_survival": 0.8028333333333334,
+              "unconditional_strict_success": 1.0868657833542696e-14,
+              "unconditional_average_fidelity": 1.3342080729912123e-14
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.64325,
+              "strict_success_mc_se": 0.005355831372205439,
+              "posterior_expected_strict_success": 0.6491636569121506,
+              "logical_error_given_survival": 0.30474999999999997,
+              "residual_syndrome_given_survival": 0.289125,
+              "average_fidelity_given_survival": 0.7968333333333334,
+              "unconditional_strict_success": 1.0690006347746695e-14,
+              "unconditional_average_fidelity": 1.3242368272723658e-14
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.617375,
+              "strict_success_mc_se": 0.005433956999450308,
+              "posterior_expected_strict_success": 0.6239548525647859,
+              "logical_error_given_survival": 0.3165,
+              "residual_syndrome_given_survival": 0.3115,
+              "average_fidelity_given_survival": 0.789,
+              "unconditional_strict_success": 1.025999637612144e-14,
+              "unconditional_average_fidelity": 1.3112188120283161e-14
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01075,
+              "paired_mc_se": 0.002095794296136065
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.036625,
+              "paired_mc_se": 0.0034963522751260303
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 4.240960468661189e-19,
+          "abort_probability": 1.0,
+          "ever_flag_probability_given_survival": 0.30625,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.626375,
+              "strict_success_mc_se": 0.005408666186951733,
+              "posterior_expected_strict_success": 0.6268357831530255,
+              "logical_error_given_survival": 0.32075,
+              "residual_syndrome_given_survival": 0.28325,
+              "average_fidelity_given_survival": 0.7861666666666668,
+              "unconditional_strict_success": 2.6564316135576525e-19,
+              "unconditional_average_fidelity": 3.334101755112472e-19
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.611625,
+              "strict_success_mc_se": 0.005449080878632193,
+              "posterior_expected_strict_success": 0.6118410849327701,
+              "logical_error_given_survival": 0.33762499999999995,
+              "residual_syndrome_given_survival": 0.285375,
+              "average_fidelity_given_survival": 0.7749166666666666,
+              "unconditional_strict_success": 2.5938774466448997e-19,
+              "unconditional_average_fidelity": 3.2863909498400327e-19
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.569875,
+              "strict_success_mc_se": 0.0055353125970332515,
+              "posterior_expected_strict_success": 0.5706948888965085,
+              "logical_error_given_survival": 0.369375,
+              "residual_syndrome_given_survival": 0.307375,
+              "average_fidelity_given_survival": 0.75375,
+              "unconditional_strict_success": 2.416817347078295e-19,
+              "unconditional_average_fidelity": 3.1966239532533715e-19
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01475,
+              "paired_mc_se": 0.002574856000425629
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0565,
+              "paired_mc_se": 0.0038090723777643525
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 1.0822566931282616e-23,
+          "abort_probability": 1.0,
+          "ever_flag_probability_given_survival": 0.3635,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.594875,
+              "strict_success_mc_se": 0.0054886101880963455,
+              "posterior_expected_strict_success": 0.6036367492249053,
+              "logical_error_given_survival": 0.351,
+              "residual_syndrome_given_survival": 0.287875,
+              "average_fidelity_given_survival": 0.766,
+              "unconditional_strict_success": 6.4380745032467464e-24,
+              "unconditional_average_fidelity": 8.290086269362483e-24
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.575125,
+              "strict_success_mc_se": 0.005526710531308384,
+              "posterior_expected_strict_success": 0.5844545126420504,
+              "logical_error_given_survival": 0.36775,
+              "residual_syndrome_given_survival": 0.289875,
+              "average_fidelity_given_survival": 0.7548333333333334,
+              "unconditional_strict_success": 6.224328806353914e-24,
+              "unconditional_average_fidelity": 8.169234271963161e-24
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.52,
+              "strict_success_mc_se": 0.005585696017507576,
+              "posterior_expected_strict_success": 0.5231168117735736,
+              "logical_error_given_survival": 0.40425,
+              "residual_syndrome_given_survival": 0.303875,
+              "average_fidelity_given_survival": 0.7305,
+              "unconditional_strict_success": 5.62773480426696e-24,
+              "unconditional_average_fidelity": 7.90588514330195e-24
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01975,
+              "paired_mc_se": 0.002769648182780991
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.074875,
+              "paired_mc_se": 0.004202475389196182
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.756354443605756,
+        "syndrome_history": 0.7526285300689712,
+        "latest_record": 0.756354443605756
+      }
+    },
+    "fast_flag": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.007109596800074795,
+          "local_overhead_s": 0.002,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.2506303232017951,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 0.4692606464035902,
+        "storage_ion_seconds": 1.2851516160089755,
+        "assumed_survival_probability": 0.45744387593702074,
+        "assumed_abort_probability": 0.5425561240629793
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.2506303232017951,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.45744387593702074,
+          "abort_probability": 0.5425561240629793,
+          "ever_flag_probability_given_survival": 0.087375,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.88275,
+              "strict_success_mc_se": 0.0035969159967255276,
+              "posterior_expected_strict_success": 0.8758674039816385,
+              "logical_error_given_survival": 0.10999999999999999,
+              "residual_syndrome_given_survival": 0.116625,
+              "average_fidelity_given_survival": 0.9266666666666667,
+              "unconditional_strict_success": 0.4038085814834051,
+              "unconditional_average_fidelity": 0.4238979917016393
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.87825,
+              "strict_success_mc_se": 0.003655935883942715,
+              "posterior_expected_strict_success": 0.8707139655597093,
+              "logical_error_given_survival": 0.11275000000000002,
+              "residual_syndrome_given_survival": 0.119875,
+              "average_fidelity_given_survival": 0.9248333333333333,
+              "unconditional_strict_success": 0.40175008404168844,
+              "unconditional_average_fidelity": 0.42305934459575467
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.88275,
+              "strict_success_mc_se": 0.0035969159967255276,
+              "posterior_expected_strict_success": 0.8758674039816385,
+              "logical_error_given_survival": 0.10999999999999999,
+              "residual_syndrome_given_survival": 0.116625,
+              "average_fidelity_given_survival": 0.9266666666666667,
+              "unconditional_strict_success": 0.4038085814834051,
+              "unconditional_average_fidelity": 0.4238979917016393
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0045,
+              "paired_mc_se": 0.001074180144516207
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 0.5012606464035902,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.2092548996322844,
+          "abort_probability": 0.7907451003677156,
+          "ever_flag_probability_given_survival": 0.16775,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.85075,
+              "strict_success_mc_se": 0.003983943358972364,
+              "posterior_expected_strict_success": 0.8483772133638785,
+              "logical_error_given_survival": 0.13837500000000003,
+              "residual_syndrome_given_survival": 0.13975,
+              "average_fidelity_given_survival": 0.9077500000000001,
+              "unconditional_strict_success": 0.17802360586216598,
+              "unconditional_average_fidelity": 0.18995113514120618
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.837875,
+              "strict_success_mc_se": 0.0041206869023107055,
+              "posterior_expected_strict_success": 0.8343931945305783,
+              "logical_error_given_survival": 0.149625,
+              "residual_syndrome_given_survival": 0.1455,
+              "average_fidelity_given_survival": 0.9002500000000001,
+              "unconditional_strict_success": 0.1753294490294003,
+              "unconditional_average_fidelity": 0.18838172339396406
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.82425,
+              "strict_success_mc_se": 0.004255319281499333,
+              "posterior_expected_strict_success": 0.8207117496925155,
+              "logical_error_given_survival": 0.15812499999999996,
+              "residual_syndrome_given_survival": 0.156625,
+              "average_fidelity_given_survival": 0.8945833333333333,
+              "unconditional_strict_success": 0.17247835102191045,
+              "unconditional_average_fidelity": 0.18719594562938108
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.012875,
+              "paired_mc_se": 0.0018014743852245243
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0265,
+              "paired_mc_se": 0.0029433487157840875
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 0.7518909696053854,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.09572237234660444,
+          "abort_probability": 0.9042776276533956,
+          "ever_flag_probability_given_survival": 0.240625,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.828125,
+              "strict_success_mc_se": 0.00421802655834159,
+              "posterior_expected_strict_success": 0.8265059937659205,
+              "logical_error_given_survival": 0.15849999999999997,
+              "residual_syndrome_given_survival": 0.146375,
+              "average_fidelity_given_survival": 0.8943333333333333,
+              "unconditional_strict_success": 0.0792700895995318,
+              "unconditional_average_fidelity": 0.08560770833531324
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.810375,
+              "strict_success_mc_se": 0.004382741142467235,
+              "posterior_expected_strict_success": 0.8051840113196446,
+              "logical_error_given_survival": 0.173875,
+              "residual_syndrome_given_survival": 0.15225,
+              "average_fidelity_given_survival": 0.8840833333333333,
+              "unconditional_strict_success": 0.07757101749037956,
+              "unconditional_average_fidelity": 0.08462655401876054
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.782125,
+              "strict_success_mc_se": 0.004615266573760935,
+              "posterior_expected_strict_success": 0.778150941863422,
+              "logical_error_given_survival": 0.19474999999999998,
+              "residual_syndrome_given_survival": 0.1725,
+              "average_fidelity_given_survival": 0.8701666666666666,
+              "unconditional_strict_success": 0.074866860471588,
+              "unconditional_average_fidelity": 0.0832944176702703
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.01775,
+              "paired_mc_se": 0.0021560840138511177
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.046,
+              "paired_mc_se": 0.003484719200809236
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 1.0025212928071805,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 0.043787613020117425,
+          "abort_probability": 0.9562123869798825,
+          "ever_flag_probability_given_survival": 0.302125,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.808125,
+              "strict_success_mc_se": 0.00440254165759678,
+              "posterior_expected_strict_success": 0.8070226964641042,
+              "logical_error_given_survival": 0.17637499999999995,
+              "residual_syndrome_given_survival": 0.1535,
+              "average_fidelity_given_survival": 0.8824166666666667,
+              "unconditional_strict_success": 0.035385864771882394,
+              "unconditional_average_fidelity": 0.03863891952250195
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.780375,
+              "strict_success_mc_se": 0.0046285777968912865,
+              "posterior_expected_strict_success": 0.7796771117031379,
+              "logical_error_given_survival": 0.20162500000000005,
+              "residual_syndrome_given_survival": 0.162875,
+              "average_fidelity_given_survival": 0.8655833333333334,
+              "unconditional_strict_success": 0.034170758510574134,
+              "unconditional_average_fidelity": 0.03790182803666331
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.7395,
+              "strict_success_mc_se": 0.004907134474415796,
+              "posterior_expected_strict_success": 0.7388294596509223,
+              "logical_error_given_survival": 0.23524999999999996,
+              "residual_syndrome_given_survival": 0.186875,
+              "average_fidelity_given_survival": 0.8431666666666667,
+              "unconditional_strict_success": 0.03238093982837684,
+              "unconditional_average_fidelity": 0.036920255711462346
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.02775,
+              "paired_mc_se": 0.002474521690084639
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.068625,
+              "paired_mc_se": 0.00397541528179231
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 1.2531516160089757,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 0.02003037541795287,
+          "abort_probability": 0.9799696245820472,
+          "ever_flag_probability_given_survival": 0.35825,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.792375,
+              "strict_success_mc_se": 0.004534821652708626,
+              "posterior_expected_strict_success": 0.7911575289112025,
+              "logical_error_given_survival": 0.190125,
+              "residual_syndrome_given_survival": 0.153875,
+              "average_fidelity_given_survival": 0.87325,
+              "unconditional_strict_success": 0.015871568721800407,
+              "unconditional_average_fidelity": 0.01749152533372734
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.761875,
+              "strict_success_mc_se": 0.00476210935897896,
+              "posterior_expected_strict_success": 0.756522589139618,
+              "logical_error_given_survival": 0.21862499999999996,
+              "residual_syndrome_given_survival": 0.159875,
+              "average_fidelity_given_survival": 0.8542500000000001,
+              "unconditional_strict_success": 0.015260642271552842,
+              "unconditional_average_fidelity": 0.01711094820078624
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.699625,
+              "strict_success_mc_se": 0.005125303154143664,
+              "posterior_expected_strict_success": 0.7042827579179348,
+              "logical_error_given_survival": 0.27225,
+              "residual_syndrome_given_survival": 0.188,
+              "average_fidelity_given_survival": 0.8184999999999999,
+              "unconditional_strict_success": 0.014013751401785278,
+              "unconditional_average_fidelity": 0.01639486227959442
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0305,
+              "paired_mc_se": 0.0027517567608091437
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.09275,
+              "paired_mc_se": 0.0043325253645540625
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.8778368401478293,
+        "syndrome_history": 0.872927644916199,
+        "latest_record": 0.8778368401478293
+      }
+    },
+    "fast_bare": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.007109596800074795,
+          "local_overhead_s": 0.002,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": false,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.16975354880119672,
+        "peak_ions": 6,
+        "two_ion_gates": 16,
+        "flag_gates": 0,
+        "control_ion_seconds": 0.3155070976023935,
+        "storage_ion_seconds": 0.7030141952047868,
+        "assumed_survival_probability": 0.591055615069699,
+        "assumed_abort_probability": 0.40894438493030105
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.16975354880119672,
+          "cumulative_two_ion_gates": 16,
+          "survival_probability": 0.591055615069699,
+          "abort_probability": 0.40894438493030105,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.907625,
+              "strict_success_mc_se": 0.0032373187087271775,
+              "posterior_expected_strict_success": 0.9056092009783419,
+              "logical_error_given_survival": 0.08612500000000001,
+              "residual_syndrome_given_survival": 0.08975,
+              "average_fidelity_given_survival": 0.9425833333333333,
+              "unconditional_strict_success": 0.5364568526276355,
+              "unconditional_average_fidelity": 0.5571191718377804
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.907625,
+              "strict_success_mc_se": 0.0032373187087271775,
+              "posterior_expected_strict_success": 0.9056092009783419,
+              "logical_error_given_survival": 0.08612500000000001,
+              "residual_syndrome_given_survival": 0.08975,
+              "average_fidelity_given_survival": 0.9425833333333333,
+              "unconditional_strict_success": 0.5364568526276355,
+              "unconditional_average_fidelity": 0.5571191718377804
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.907625,
+              "strict_success_mc_se": 0.0032373187087271775,
+              "posterior_expected_strict_success": 0.9056092009783419,
+              "logical_error_given_survival": 0.08612500000000001,
+              "residual_syndrome_given_survival": 0.08975,
+              "average_fidelity_given_survival": 0.9425833333333333,
+              "unconditional_strict_success": 0.5364568526276355,
+              "unconditional_average_fidelity": 0.5571191718377804
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 0.33950709760239345,
+          "cumulative_two_ion_gates": 32,
+          "survival_probability": 0.3493467401054201,
+          "abort_probability": 0.6506532598945799,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.873375,
+              "strict_success_mc_se": 0.003718049041079878,
+              "posterior_expected_strict_success": 0.8745867516513444,
+              "logical_error_given_survival": 0.11487499999999995,
+              "residual_syndrome_given_survival": 0.111625,
+              "average_fidelity_given_survival": 0.9234166666666667,
+              "unconditional_strict_success": 0.3051107091395713,
+              "unconditional_average_fidelity": 0.3225926022590134
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.873375,
+              "strict_success_mc_se": 0.003718049041079878,
+              "posterior_expected_strict_success": 0.8745867516513444,
+              "logical_error_given_survival": 0.11487499999999995,
+              "residual_syndrome_given_survival": 0.111625,
+              "average_fidelity_given_survival": 0.9234166666666667,
+              "unconditional_strict_success": 0.3051107091395713,
+              "unconditional_average_fidelity": 0.3225926022590134
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.859,
+              "strict_success_mc_se": 0.0038909992289899004,
+              "posterior_expected_strict_success": 0.8599878094264775,
+              "logical_error_given_survival": 0.12824999999999998,
+              "residual_syndrome_given_survival": 0.127375,
+              "average_fidelity_given_survival": 0.9145,
+              "unconditional_strict_success": 0.3000888497505559,
+              "unconditional_average_fidelity": 0.31947759382640667
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.014375,
+              "paired_mc_se": 0.0016926763027845138
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 0.5092606464035901,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.20648335234560336,
+          "abort_probability": 0.7935166476543967,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.8505,
+              "strict_success_mc_se": 0.003986692708248279,
+              "posterior_expected_strict_success": 0.8510816560966217,
+              "logical_error_given_survival": 0.13849999999999996,
+              "residual_syndrome_given_survival": 0.11775,
+              "average_fidelity_given_survival": 0.9076666666666666,
+              "unconditional_strict_success": 0.17561409116993568,
+              "unconditional_average_fidelity": 0.18741805614569265
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.8505,
+              "strict_success_mc_se": 0.003986692708248279,
+              "posterior_expected_strict_success": 0.8510816560966217,
+              "logical_error_given_survival": 0.13849999999999996,
+              "residual_syndrome_given_survival": 0.11775,
+              "average_fidelity_given_survival": 0.9076666666666666,
+              "unconditional_strict_success": 0.17561409116993568,
+              "unconditional_average_fidelity": 0.18741805614569265
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.827,
+              "strict_success_mc_se": 0.004228933080577181,
+              "posterior_expected_strict_success": 0.8247624898373755,
+              "logical_error_given_survival": 0.15825,
+              "residual_syndrome_given_survival": 0.135375,
+              "average_fidelity_given_survival": 0.8945,
+              "unconditional_strict_success": 0.17076173238981396,
+              "unconditional_average_fidelity": 0.1846993586731422
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0235,
+              "paired_mc_se": 0.0028876047223657672
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 0.6790141952047869,
+          "cumulative_two_ion_gates": 64,
+          "survival_probability": 0.12204314482228396,
+          "abort_probability": 0.877956855177716,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.83225,
+              "strict_success_mc_se": 0.0041774683945542904,
+              "posterior_expected_strict_success": 0.8312902828820877,
+              "logical_error_given_survival": 0.15337500000000004,
+              "residual_syndrome_given_survival": 0.119,
+              "average_fidelity_given_survival": 0.8977499999999999,
+              "unconditional_strict_success": 0.10157040727834583,
+              "unconditional_average_fidelity": 0.10956423326420542
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.83225,
+              "strict_success_mc_se": 0.0041774683945542904,
+              "posterior_expected_strict_success": 0.8312902828820877,
+              "logical_error_given_survival": 0.15337500000000004,
+              "residual_syndrome_given_survival": 0.119,
+              "average_fidelity_given_survival": 0.8977499999999999,
+              "unconditional_strict_success": 0.10157040727834583,
+              "unconditional_average_fidelity": 0.10956423326420542
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.7945,
+              "strict_success_mc_se": 0.004517600994997235,
+              "posterior_expected_strict_success": 0.794415102585773,
+              "logical_error_given_survival": 0.18300000000000005,
+              "residual_syndrome_given_survival": 0.145875,
+              "average_fidelity_given_survival": 0.878,
+              "unconditional_strict_success": 0.0969632785613046,
+              "unconditional_average_fidelity": 0.10715388115396532
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.03775,
+              "paired_mc_se": 0.003289866272359904
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 0.8487677440059836,
+          "cumulative_two_ion_gates": 80,
+          "survival_probability": 0.07213428602797539,
+          "abort_probability": 0.9278657139720246,
+          "ever_flag_probability_given_survival": 0.0,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.8125,
+              "strict_success_mc_se": 0.004363825013677794,
+              "posterior_expected_strict_success": 0.8149016545616343,
+              "logical_error_given_survival": 0.17500000000000004,
+              "residual_syndrome_given_survival": 0.119375,
+              "average_fidelity_given_survival": 0.8833333333333333,
+              "unconditional_strict_success": 0.05860910739773001,
+              "unconditional_average_fidelity": 0.0637186193247116
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.8125,
+              "strict_success_mc_se": 0.004363825013677794,
+              "posterior_expected_strict_success": 0.8149016545616343,
+              "logical_error_given_survival": 0.17500000000000004,
+              "residual_syndrome_given_survival": 0.119375,
+              "average_fidelity_given_survival": 0.8833333333333333,
+              "unconditional_strict_success": 0.05860910739773001,
+              "unconditional_average_fidelity": 0.0637186193247116
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.765625,
+              "strict_success_mc_se": 0.004736076426946149,
+              "posterior_expected_strict_success": 0.7672676706308165,
+              "logical_error_given_survival": 0.21137499999999998,
+              "residual_syndrome_given_survival": 0.149125,
+              "average_fidelity_given_survival": 0.8590833333333334,
+              "unconditional_strict_success": 0.05522781274016866,
+              "unconditional_average_fidelity": 0.0619693628885332
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.046875,
+              "paired_mc_se": 0.0034221602379873746
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.9044087841950589,
+        "syndrome_history": 0.904408784195059,
+        "latest_record": 0.9044087841950589
+      }
+    },
+    "low_gate_error": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.001,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 1.7810425856143608,
+        "storage_ion_seconds": 4.564606464035902,
+        "assumed_survival_probability": 0.05138523989389034,
+        "assumed_abort_probability": 0.9486147601061097
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.05138523989389034,
+          "abort_probability": 0.9486147601061097,
+          "ever_flag_probability_given_survival": 0.051125,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.7985,
+              "strict_success_mc_se": 0.004484664842549552,
+              "posterior_expected_strict_success": 0.8010938395572246,
+              "logical_error_given_survival": 0.18425000000000002,
+              "residual_syndrome_given_survival": 0.201375,
+              "average_fidelity_given_survival": 0.8771666666666667,
+              "unconditional_strict_success": 0.04103111405527144,
+              "unconditional_average_fidelity": 0.04507341959359081
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.79775,
+              "strict_success_mc_se": 0.004490892693830482,
+              "posterior_expected_strict_success": 0.800329046414606,
+              "logical_error_given_survival": 0.18500000000000005,
+              "residual_syndrome_given_survival": 0.202125,
+              "average_fidelity_given_survival": 0.8766666666666666,
+              "unconditional_strict_success": 0.04099257512535102,
+              "unconditional_average_fidelity": 0.04504772697364386
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.7985,
+              "strict_success_mc_se": 0.004484664842549552,
+              "posterior_expected_strict_success": 0.8010938395572246,
+              "logical_error_given_survival": 0.18425000000000002,
+              "residual_syndrome_given_survival": 0.201375,
+              "average_fidelity_given_survival": 0.8771666666666667,
+              "unconditional_strict_success": 0.04103111405527144,
+              "unconditional_average_fidelity": 0.04507341959359081
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.00075,
+              "paired_mc_se": 0.00030609050773401257
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026404428789526596,
+          "abort_probability": 0.9973595571210473,
+          "ever_flag_probability_given_survival": 0.105875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.777,
+              "strict_success_mc_se": 0.004653909646737891,
+              "posterior_expected_strict_success": 0.7704159844439068,
+              "logical_error_given_survival": 0.18225000000000002,
+              "residual_syndrome_given_survival": 0.213875,
+              "average_fidelity_given_survival": 0.8785,
+              "unconditional_strict_success": 0.0020516241169462168,
+              "unconditional_average_fidelity": 0.0023196290691599114
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.77325,
+              "strict_success_mc_se": 0.004681538709388185,
+              "posterior_expected_strict_success": 0.7678679899421543,
+              "logical_error_given_survival": 0.1855,
+              "residual_syndrome_given_survival": 0.2165,
+              "average_fidelity_given_survival": 0.8763333333333333,
+              "unconditional_strict_success": 0.002041722456150144,
+              "unconditional_average_fidelity": 0.002313908109588847
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.770625,
+              "strict_success_mc_se": 0.004700559931739515,
+              "posterior_expected_strict_success": 0.7648459529930665,
+              "logical_error_given_survival": 0.17212499999999997,
+              "residual_syndrome_given_survival": 0.218,
+              "average_fidelity_given_survival": 0.8852500000000001,
+              "unconditional_strict_success": 0.0020347912935928933,
+              "unconditional_average_fidelity": 0.0023374520585928422
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.00375,
+              "paired_mc_se": 0.0007895062396921346
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.006375,
+              "paired_mc_se": 0.0024132494470084694
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.00013567979076109686,
+          "abort_probability": 0.9998643202092389,
+          "ever_flag_probability_given_survival": 0.161125,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.747375,
+              "strict_success_mc_se": 0.004858055287033588,
+              "posterior_expected_strict_success": 0.752302613911335,
+              "logical_error_given_survival": 0.20375,
+              "residual_syndrome_given_survival": 0.234375,
+              "average_fidelity_given_survival": 0.8641666666666667,
+              "unconditional_strict_success": 0.00010140368362007476,
+              "unconditional_average_fidelity": 0.00011724995251604788
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.744375,
+              "strict_success_mc_se": 0.004876997787766056,
+              "posterior_expected_strict_success": 0.7485992423514519,
+              "logical_error_given_survival": 0.20625000000000004,
+              "residual_syndrome_given_survival": 0.234375,
+              "average_fidelity_given_survival": 0.8624999999999999,
+              "unconditional_strict_success": 0.00010099664424779147,
+              "unconditional_average_fidelity": 0.00011702381953144604
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.731625,
+              "strict_success_mc_se": 0.004954163140417865,
+              "posterior_expected_strict_success": 0.7352685390394057,
+              "logical_error_given_survival": 0.1995,
+              "residual_syndrome_given_survival": 0.246125,
+              "average_fidelity_given_survival": 0.867,
+              "unconditional_strict_success": 9.926672691558749e-05,
+              "unconditional_average_fidelity": 0.00011763437858987098
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.003,
+              "paired_mc_se": 0.000918003453856608
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.01575,
+              "paired_mc_se": 0.0027558921523155432
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 6.97193859701181e-06,
+          "abort_probability": 0.999993028061403,
+          "ever_flag_probability_given_survival": 0.207625,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.734375,
+              "strict_success_mc_se": 0.004937969716581401,
+              "posterior_expected_strict_success": 0.7408664237352276,
+              "logical_error_given_survival": 0.21625000000000005,
+              "residual_syndrome_given_survival": 0.23625,
+              "average_fidelity_given_survival": 0.8558333333333333,
+              "unconditional_strict_success": 5.120017407180548e-06,
+              "unconditional_average_fidelity": 5.966817449275941e-06
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.7295,
+              "strict_success_mc_se": 0.0049665097150816085,
+              "posterior_expected_strict_success": 0.7369662336185566,
+              "logical_error_given_survival": 0.22024999999999995,
+              "residual_syndrome_given_survival": 0.23775,
+              "average_fidelity_given_survival": 0.8531666666666666,
+              "unconditional_strict_success": 5.086029206520115e-06,
+              "unconditional_average_fidelity": 5.948225613017242e-06
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.7075,
+              "strict_success_mc_se": 0.005086056306216045,
+              "posterior_expected_strict_success": 0.7105112960511452,
+              "logical_error_given_survival": 0.21737499999999998,
+              "residual_syndrome_given_survival": 0.256625,
+              "average_fidelity_given_survival": 0.8550833333333333,
+              "unconditional_strict_success": 4.932646557385855e-06,
+              "unconditional_average_fidelity": 5.961588495328181e-06
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.004875,
+              "paired_mc_se": 0.0009748195120175457
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.026875,
+              "paired_mc_se": 0.0029929436197185296
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 3.582547373329251e-07,
+          "abort_probability": 0.9999996417452627,
+          "ever_flag_probability_given_survival": 0.25,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.726875,
+              "strict_success_mc_se": 0.004981562686233607,
+              "posterior_expected_strict_success": 0.727187580429043,
+              "logical_error_given_survival": 0.22550000000000003,
+              "residual_syndrome_given_survival": 0.231125,
+              "average_fidelity_given_survival": 0.8496666666666667,
+              "unconditional_strict_success": 2.6040641219886994e-07,
+              "unconditional_average_fidelity": 3.043971084872087e-07
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.72075,
+              "strict_success_mc_se": 0.005015842869099869,
+              "posterior_expected_strict_success": 0.721500785222087,
+              "logical_error_given_survival": 0.23162499999999997,
+              "residual_syndrome_given_survival": 0.232375,
+              "average_fidelity_given_survival": 0.8455833333333334,
+              "unconditional_strict_success": 2.5821210193270576e-07,
+              "unconditional_average_fidelity": 3.0293423497643256e-07
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.6745,
+              "strict_success_mc_se": 0.005238675285795065,
+              "posterior_expected_strict_success": 0.6803339581009663,
+              "logical_error_given_survival": 0.246375,
+              "residual_syndrome_given_survival": 0.263,
+              "average_fidelity_given_survival": 0.83575,
+              "unconditional_strict_success": 2.4164282033105795e-07,
+              "unconditional_average_fidelity": 2.9941139672599214e-07
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.006125,
+              "paired_mc_se": 0.0012544449971626348
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.052375,
+              "paired_mc_se": 0.0030081328976320557
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.8025231996016264,
+        "syndrome_history": 0.8017313424451746,
+        "latest_record": 0.8025231996016264
+      }
+    },
+    "noisy_flag_readout": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.1,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.1,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 1.7810425856143608,
+        "storage_ion_seconds": 4.564606464035902,
+        "assumed_survival_probability": 0.05138523989389034,
+        "assumed_abort_probability": 0.9486147601061097
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.05138523989389034,
+          "abort_probability": 0.9486147601061097,
+          "ever_flag_probability_given_survival": 0.361,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.749125,
+              "strict_success_mc_se": 0.004846864119910419,
+              "posterior_expected_strict_success": 0.7544564222843309,
+              "logical_error_given_survival": 0.229375,
+              "residual_syndrome_given_survival": 0.247875,
+              "average_fidelity_given_survival": 0.8470833333333333,
+              "unconditional_strict_success": 0.0384939678355106,
+              "unconditional_average_fidelity": 0.04352758029344961
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.747625,
+              "strict_success_mc_se": 0.004856462953825037,
+              "posterior_expected_strict_success": 0.7531494470120665,
+              "logical_error_given_survival": 0.22924999999999995,
+              "residual_syndrome_given_survival": 0.248875,
+              "average_fidelity_given_survival": 0.8471666666666667,
+              "unconditional_strict_success": 0.03841688997566977,
+              "unconditional_average_fidelity": 0.043531862396774104
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.749125,
+              "strict_success_mc_se": 0.004846864119910419,
+              "posterior_expected_strict_success": 0.7544564222843309,
+              "logical_error_given_survival": 0.229375,
+              "residual_syndrome_given_survival": 0.247875,
+              "average_fidelity_given_survival": 0.8470833333333333,
+              "unconditional_strict_success": 0.0384939678355106,
+              "unconditional_average_fidelity": 0.04352758029344961
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0015,
+              "paired_mc_se": 0.0005300979866821186
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026404428789526596,
+          "abort_probability": 0.9973595571210473,
+          "ever_flag_probability_given_survival": 0.59475,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.6925,
+              "strict_success_mc_se": 0.005159260484798185,
+              "posterior_expected_strict_success": 0.6945199682894574,
+              "logical_error_given_survival": 0.26225,
+              "residual_syndrome_given_survival": 0.275875,
+              "average_fidelity_given_survival": 0.8251666666666667,
+              "unconditional_strict_success": 0.0018285066936747168,
+              "unconditional_average_fidelity": 0.002178805448949103
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.689875,
+              "strict_success_mc_se": 0.005171405567819546,
+              "posterior_expected_strict_success": 0.6917430378465992,
+              "logical_error_given_survival": 0.26525,
+              "residual_syndrome_given_survival": 0.2775,
+              "average_fidelity_given_survival": 0.8231666666666667,
+              "unconditional_strict_success": 0.0018215755311174662,
+              "unconditional_average_fidelity": 0.0021735245631911977
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.679375,
+              "strict_success_mc_se": 0.005218052910030235,
+              "posterior_expected_strict_success": 0.6815399978975022,
+              "logical_error_given_survival": 0.27537500000000004,
+              "residual_syndrome_given_survival": 0.284,
+              "average_fidelity_given_survival": 0.8164166666666667,
+              "unconditional_strict_success": 0.001793850880888463,
+              "unconditional_average_fidelity": 0.0021557015737582673
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.002625,
+              "paired_mc_se": 0.0012308342865735929
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.013125,
+              "paired_mc_se": 0.0018942783146007466
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.00013567979076109686,
+          "abort_probability": 0.9998643202092389,
+          "ever_flag_probability_given_survival": 0.748,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.64775,
+              "strict_success_mc_se": 0.005340528268579804,
+              "posterior_expected_strict_success": 0.6539425376324792,
+              "logical_error_given_survival": 0.29937499999999995,
+              "residual_syndrome_given_survival": 0.289375,
+              "average_fidelity_given_survival": 0.8004166666666667,
+              "unconditional_strict_success": 8.78865844655005e-05,
+              "unconditional_average_fidelity": 0.00010860036585502795
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.64325,
+              "strict_success_mc_se": 0.005355831372205439,
+              "posterior_expected_strict_success": 0.6491636569121506,
+              "logical_error_given_survival": 0.30474999999999997,
+              "residual_syndrome_given_survival": 0.289125,
+              "average_fidelity_given_survival": 0.7968333333333334,
+              "unconditional_strict_success": 8.727602540707555e-05,
+              "unconditional_average_fidelity": 0.00010811417993813403
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.615,
+              "strict_success_mc_se": 0.005440301002701964,
+              "posterior_expected_strict_success": 0.6215500143142685,
+              "logical_error_given_survival": 0.319125,
+              "residual_syndrome_given_survival": 0.3115,
+              "average_fidelity_given_survival": 0.7872499999999999,
+              "unconditional_strict_success": 8.344307131807457e-05,
+              "unconditional_average_fidelity": 0.00010681391527667348
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0045,
+              "paired_mc_se": 0.0015199531348668368
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.03275,
+              "paired_mc_se": 0.0032584132403066343
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 6.97193859701181e-06,
+          "abort_probability": 0.999993028061403,
+          "ever_flag_probability_given_survival": 0.846,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.617125,
+              "strict_success_mc_se": 0.005434631247552588,
+              "posterior_expected_strict_success": 0.6183155169070078,
+              "logical_error_given_survival": 0.33075,
+              "residual_syndrome_given_survival": 0.284875,
+              "average_fidelity_given_survival": 0.7795,
+              "unconditional_strict_success": 4.3025576066809135e-06,
+              "unconditional_average_fidelity": 5.434626136370705e-06
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.611625,
+              "strict_success_mc_se": 0.005449080878632193,
+              "posterior_expected_strict_success": 0.6118410849327701,
+              "logical_error_given_survival": 0.33762499999999995,
+              "residual_syndrome_given_survival": 0.285375,
+              "average_fidelity_given_survival": 0.7749166666666666,
+              "unconditional_strict_success": 4.264211944397348e-06,
+              "unconditional_average_fidelity": 5.402671417801068e-06
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.568,
+              "strict_success_mc_se": 0.0055382307644228764,
+              "posterior_expected_strict_success": 0.5698646251312378,
+              "logical_error_given_survival": 0.37124999999999997,
+              "residual_syndrome_given_survival": 0.308375,
+              "average_fidelity_given_survival": 0.7525000000000001,
+              "unconditional_strict_success": 3.960061123102707e-06,
+              "unconditional_average_fidelity": 5.246383794251387e-06
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0055,
+              "paired_mc_se": 0.0018615590039643265
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.049125,
+              "paired_mc_se": 0.003574641807913327
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 3.582547373329251e-07,
+          "abort_probability": 0.9999996417452627,
+          "ever_flag_probability_given_survival": 0.903,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.581875,
+              "strict_success_mc_se": 0.0055147130974217504,
+              "posterior_expected_strict_success": 0.5922087592306589,
+              "logical_error_given_survival": 0.36087499999999995,
+              "residual_syndrome_given_survival": 0.2895,
+              "average_fidelity_given_survival": 0.7594166666666666,
+              "unconditional_strict_success": 2.084594752855958e-07,
+              "unconditional_average_fidelity": 2.720646184429122e-07
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.575125,
+              "strict_success_mc_se": 0.005526710531308384,
+              "posterior_expected_strict_success": 0.5844545126420504,
+              "logical_error_given_survival": 0.36775,
+              "residual_syndrome_given_survival": 0.289875,
+              "average_fidelity_given_survival": 0.7548333333333334,
+              "unconditional_strict_success": 2.0604125580859855e-07,
+              "unconditional_average_fidelity": 2.7042261756346964e-07
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.519375,
+              "strict_success_mc_se": 0.005585971372274924,
+              "posterior_expected_strict_success": 0.5224624193171028,
+              "logical_error_given_survival": 0.40712499999999996,
+              "residual_syndrome_given_survival": 0.30425,
+              "average_fidelity_given_survival": 0.7285833333333334,
+              "unconditional_strict_success": 1.8606855420228798e-07,
+              "unconditional_average_fidelity": 2.6101843070848034e-07
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.00675,
+              "paired_mc_se": 0.002105316777195665
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0625,
+              "paired_mc_se": 0.003978215306469482
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.7537826723182605,
+        "syndrome_history": 0.7526285300689709,
+        "latest_record": 0.7537826723182605
+      }
+    },
+    "low_dephasing": {
+      "config": {
+        "circuit": {
+          "code": "five",
+          "layout": "active_only",
+          "h_s": 0.002,
+          "ms_s": 0.02843838720029918,
+          "local_overhead_s": 0.008,
+          "prep_s": 0.001,
+          "measure_s": 0.001,
+          "p_prep": 0.002,
+          "p_single": 0.002,
+          "p_two": 0.005,
+          "p_readout": 0.01,
+          "nuclear_decay_s_inv": 0.0004951051289713895,
+          "pure_dephasing_s_inv": 0.01,
+          "control_loss_s_inv": 1.6666666666666667,
+          "storage_loss_s_inv": 0.0,
+          "gate_loss_probability": 0.0,
+          "flagged": true,
+          "flag_readout_error": 0.01,
+          "placement": "interior"
+        },
+        "rounds": 5
+      },
+      "runs": 8000,
+      "seed": 3501,
+      "round_exposure": {
+        "elapsed_s": 0.9065212928071804,
+        "peak_ions": 7,
+        "two_ion_gates": 24,
+        "flag_gates": 8,
+        "control_ion_seconds": 1.7810425856143608,
+        "storage_ion_seconds": 4.564606464035902,
+        "assumed_survival_probability": 0.05138523989389034,
+        "assumed_abort_probability": 0.9486147601061097
+      },
+      "rows": [
+        {
+          "round": 1,
+          "elapsed_s": 0.9065212928071804,
+          "cumulative_two_ion_gates": 24,
+          "survival_probability": 0.05138523989389034,
+          "abort_probability": 0.9486147601061097,
+          "ever_flag_probability_given_survival": 0.090875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.9135,
+              "strict_success_mc_se": 0.003142804281211288,
+              "posterior_expected_strict_success": 0.909535323166014,
+              "logical_error_given_survival": 0.07950000000000002,
+              "residual_syndrome_given_survival": 0.08575,
+              "average_fidelity_given_survival": 0.9470000000000001,
+              "unconditional_strict_success": 0.046940416643068826,
+              "unconditional_average_fidelity": 0.04866182217951416
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.908375,
+              "strict_success_mc_se": 0.003225481734853725,
+              "posterior_expected_strict_success": 0.9054926619383211,
+              "logical_error_given_survival": 0.08262499999999995,
+              "residual_syndrome_given_survival": 0.08975,
+              "average_fidelity_given_survival": 0.9449166666666667,
+              "unconditional_strict_success": 0.04667706728861264,
+              "unconditional_average_fidelity": 0.048554769596401884
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.9135,
+              "strict_success_mc_se": 0.003142804281211288,
+              "posterior_expected_strict_success": 0.909535323166014,
+              "logical_error_given_survival": 0.07950000000000002,
+              "residual_syndrome_given_survival": 0.08575,
+              "average_fidelity_given_survival": 0.9470000000000001,
+              "unconditional_strict_success": 0.046940416643068826,
+              "unconditional_average_fidelity": 0.04866182217951416
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.005125,
+              "paired_mc_se": 0.0010665289411791864
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0,
+              "paired_mc_se": 0.0
+            }
+          }
+        },
+        {
+          "round": 2,
+          "elapsed_s": 1.8130425856143608,
+          "cumulative_two_ion_gates": 48,
+          "survival_probability": 0.0026404428789526596,
+          "abort_probability": 0.9973595571210473,
+          "ever_flag_probability_given_survival": 0.167125,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.883,
+              "strict_success_mc_se": 0.003593588039828717,
+              "posterior_expected_strict_success": 0.8881666675630855,
+              "logical_error_given_survival": 0.10650000000000004,
+              "residual_syndrome_given_survival": 0.11,
+              "average_fidelity_given_survival": 0.9289999999999999,
+              "unconditional_strict_success": 0.0023315110621151985,
+              "unconditional_average_fidelity": 0.0024529714345470207
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.870125,
+              "strict_success_mc_se": 0.003758448555837235,
+              "posterior_expected_strict_success": 0.8732779240295852,
+              "logical_error_given_survival": 0.11924999999999997,
+              "residual_syndrome_given_survival": 0.114375,
+              "average_fidelity_given_survival": 0.9205,
+              "unconditional_strict_success": 0.002297515360048683,
+              "unconditional_average_fidelity": 0.002430527670075923
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.8565,
+              "strict_success_mc_se": 0.003919626098239473,
+              "posterior_expected_strict_success": 0.859563761992682,
+              "logical_error_given_survival": 0.13249999999999995,
+              "residual_syndrome_given_survival": 0.131875,
+              "average_fidelity_given_survival": 0.9116666666666667,
+              "unconditional_strict_success": 0.002261539325822953,
+              "unconditional_average_fidelity": 0.002407203757978508
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.012875,
+              "paired_mc_se": 0.0017927788636309097
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.0265,
+              "paired_mc_se": 0.0021665769099984355
+            }
+          }
+        },
+        {
+          "round": 3,
+          "elapsed_s": 2.7195638784215412,
+          "cumulative_two_ion_gates": 72,
+          "survival_probability": 0.00013567979076109686,
+          "abort_probability": 0.9998643202092389,
+          "ever_flag_probability_given_survival": 0.239375,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.87,
+              "strict_success_mc_se": 0.0037599867021041447,
+              "posterior_expected_strict_success": 0.8729010923186643,
+              "logical_error_given_survival": 0.118,
+              "residual_syndrome_given_survival": 0.113,
+              "average_fidelity_given_survival": 0.9213333333333334,
+              "unconditional_strict_success": 0.00011804141796215427,
+              "unconditional_average_fidelity": 0.0001250063138878906
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.845375,
+              "strict_success_mc_se": 0.004042216430607718,
+              "posterior_expected_strict_success": 0.8489969890255548,
+              "logical_error_given_survival": 0.13987499999999997,
+              "residual_syndrome_given_survival": 0.12175,
+              "average_fidelity_given_survival": 0.9067500000000001,
+              "unconditional_strict_success": 0.00011470030311466226,
+              "unconditional_average_fidelity": 0.0001230276502726246
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.818125,
+              "strict_success_mc_se": 0.0043127207823919,
+              "posterior_expected_strict_success": 0.8197396553582255,
+              "logical_error_given_survival": 0.16862500000000002,
+              "residual_syndrome_given_survival": 0.148125,
+              "average_fidelity_given_survival": 0.8875833333333333,
+              "unconditional_strict_success": 0.00011100302881642237,
+              "unconditional_average_fidelity": 0.00012042712094970354
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.024625,
+              "paired_mc_se": 0.002129352704401614
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.051875,
+              "paired_mc_se": 0.003111343456473106
+            }
+          }
+        },
+        {
+          "round": 4,
+          "elapsed_s": 3.6260851712287216,
+          "cumulative_two_ion_gates": 96,
+          "survival_probability": 6.97193859701181e-06,
+          "abort_probability": 0.999993028061403,
+          "ever_flag_probability_given_survival": 0.302875,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.8585,
+              "strict_success_mc_se": 0.0038967574661505425,
+              "posterior_expected_strict_success": 0.8590714222919555,
+              "logical_error_given_survival": 0.12849999999999995,
+              "residual_syndrome_given_survival": 0.115125,
+              "average_fidelity_given_survival": 0.9143333333333334,
+              "unconditional_strict_success": 5.985409285534639e-06,
+              "unconditional_average_fidelity": 6.374675857201132e-06
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.8275,
+              "strict_success_mc_se": 0.004224093837736089,
+              "posterior_expected_strict_success": 0.8274998318419096,
+              "logical_error_given_survival": 0.15874999999999995,
+              "residual_syndrome_given_survival": 0.125375,
+              "average_fidelity_given_survival": 0.8941666666666667,
+              "unconditional_strict_success": 5.7692791890272725e-06,
+              "unconditional_average_fidelity": 6.234075095494727e-06
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.78525,
+              "strict_success_mc_se": 0.004591193165997267,
+              "posterior_expected_strict_success": 0.786013757284442,
+              "logical_error_given_survival": 0.19362500000000005,
+              "residual_syndrome_given_survival": 0.157,
+              "average_fidelity_given_survival": 0.8709166666666667,
+              "unconditional_strict_success": 5.4747147833035235e-06,
+              "unconditional_average_fidelity": 6.071977523114202e-06
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.031,
+              "paired_mc_se": 0.0023662892713306317
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.07325,
+              "paired_mc_se": 0.00366397772633751
+            }
+          }
+        },
+        {
+          "round": 5,
+          "elapsed_s": 4.5326064640359025,
+          "cumulative_two_ion_gates": 120,
+          "survival_probability": 3.582547373329251e-07,
+          "abort_probability": 0.9999996417452627,
+          "ever_flag_probability_given_survival": 0.359375,
+          "decoders": {
+            "full_history": {
+              "strict_success_given_survival": 0.851625,
+              "strict_success_mc_se": 0.003974290178368334,
+              "posterior_expected_strict_success": 0.8503237364002081,
+              "logical_error_given_survival": 0.13687499999999997,
+              "residual_syndrome_given_survival": 0.113,
+              "average_fidelity_given_survival": 0.9087500000000001,
+              "unconditional_strict_success": 3.050986906811523e-07,
+              "unconditional_average_fidelity": 3.2556399255129567e-07
+            },
+            "syndrome_history": {
+              "strict_success_given_survival": 0.812125,
+              "strict_success_mc_se": 0.004367178499543498,
+              "posterior_expected_strict_success": 0.8101580152539527,
+              "logical_error_given_survival": 0.173875,
+              "residual_syndrome_given_survival": 0.122125,
+              "average_fidelity_given_survival": 0.8840833333333333,
+              "unconditional_strict_success": 2.909476285565018e-07,
+              "unconditional_average_fidelity": 3.1672704236375017e-07
+            },
+            "latest_record": {
+              "strict_success_given_survival": 0.757,
+              "strict_success_mc_se": 0.004795192905400157,
+              "posterior_expected_strict_success": 0.7604418992440917,
+              "logical_error_given_survival": 0.22162499999999996,
+              "residual_syndrome_given_survival": 0.15625,
+              "average_fidelity_given_survival": 0.8522500000000001,
+              "unconditional_strict_success": 2.711988361610243e-07,
+              "unconditional_average_fidelity": 3.053225998919854e-07
+            }
+          },
+          "paired_comparison": {
+            "syndrome_history": {
+              "strict_success_improvement": 0.0395,
+              "paired_mc_se": 0.0026913517369105567
+            },
+            "latest_record": {
+              "strict_success_improvement": 0.094625,
+              "paired_mc_se": 0.003935997355343707
+            }
+          }
+        }
+      ],
+      "exact_one_round": {
+        "full_history": 0.9096865981185646,
+        "syndrome_history": 0.9050598025583098,
+        "latest_record": 0.9096865981185646
+      }
+    }
+  }
+}

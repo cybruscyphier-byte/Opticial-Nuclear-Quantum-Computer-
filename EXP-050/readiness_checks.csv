@@ -1,0 +1,33 @@
+id,kind,source,values,status,criterion
+workflow_bounds_epc_direct,integrity,EXP-049,"[0.014816787744495241, 0.027358668801185506, 0.8333333333333334]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_epc_sympathetic,integrity,EXP-049,"[0.0181510497417194, 0.03399190717678748, 0.84375]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_stationary_direct,integrity,EXP-049,"[0.033291474212550305, 0.057262125575562074, 0.9270833333333334]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_epc_three_sites,integrity,EXP-049,"[0.01699196180859271, 0.03395899645888712, 0.8854166666666666]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_ideal_epc,integrity,EXP-049,"[0.9999999999999996, 0.9999999999999997, 1.0]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_interface_unavailable,integrity,EXP-049,"[0.0, 0.0, 0.0]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_local_only,integrity,EXP-049,"[0.03495065354865306, 0.05230827223966339, 1.0]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+workflow_bounds_reset_stress,integrity,EXP-049,"[0.0, 0.0, 0.0]",met,0 <= unconditional fidelity <= survival <= completion <= 1
+resource_trace_epc_direct,integrity,EXP-049,"[""structured artifact inspected""]",met,"Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+resource_trace_ideal_epc,integrity,EXP-049,"[""structured artifact inspected""]",met,"Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+resource_trace_reset_stress,integrity,EXP-049,"[""structured artifact inspected""]",met,"Example trace: unique pair consumption, conservation, reset ownership and exclusive maintenance"
+ideal_workflow,integrity,EXP-049,"[1.0, 0.9999999999999996, 0.9999999999999997]",met,"Ideal completion, unconditional fidelity and survival are one"
+absent_interface,integrity,EXP-049,"[0.0, 0.0]",met,No completion or network pair consumption without interface
+schedule_2,integrity,EXP-048,"[true, 0.13873767396494502]",met,Recorded schedule audit passes with positive execution time
+schedule_4,integrity,EXP-048,"[true, 0.19906531094741747]",met,Recorded schedule audit passes with positive execution time
+schedule_8,integrity,EXP-048,"[true, 0.3197605849123629]",met,Recorded schedule audit passes with positive execution time
+schedule_16,integrity,EXP-048,"[true, 0.7224654068071964]",met,Recorded schedule audit passes with positive execution time
+schedule_32,integrity,EXP-048,"[true, 1.376475176631926]",met,Recorded schedule audit passes with positive execution time
+single_gate_range,integrity,EXP-046,[0.9731396448550479],met,"Probability in [0,1]"
+single_gate_target,illustrative_target,EXP-046,[0.9731396448550479],not_met,"Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+two_gate_range,integrity,EXP-046,[0.4548335177818359],met,"Probability in [0,1]"
+two_gate_target,illustrative_target,EXP-046,[0.4548335177818359],not_met,"Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+transport_range,integrity,EXP-046,[0.9967551734931521],met,"Probability in [0,1]"
+transport_target,illustrative_target,EXP-046,[0.9967551734931521],met,"Unconditional Favg >= 0.99 (chosen screening target, not a fault-tolerance threshold)"
+survival_bound_41,integrity,EXP-041,"[0.003492696299130716, 0.0035245588481878734]",met,Unconditional metric bounded by retained population
+survival_bound_42,integrity,EXP-042,"[0.00031991493436743756, 0.0035245588481878946]",met,Unconditional metric bounded by retained population
+passive_reset_consistency,integrity,EXP-046/049,"[9301.398665684612, 2019.773057244549]",met,Passive reset time equals T1 ln(100); not active preparation
+qec_bounds,integrity,EXP-047,"[1.0, 1.0, 0.9386666666666666]",met,"All workload joint failure probabilities are in [0,1]"
+qec_suppression,illustrative_target,EXP-047,"[1.0, 1.0, 0.9386666666666666]",not_met,Encoded joint failure strictly below both uncoded comparisons (point estimate only)
+workflow_target,illustrative_target,EXP-049,[0.014816787744495241],not_met,End-to-end mean unconditional fidelity >= 0.99 (illustrative)
+epc_vs_stationary,illustrative_target,EXP-049,"[0.014816787744495241, 0.033291474212550305]",not_met,EPC fidelity strictly improves on stationary comparator; point estimate only
+motion_screen_32,illustrative_target,EXP-048,[0.0],not_met,All nominal 32-ion MS events pass the Lamb-Dicke screen

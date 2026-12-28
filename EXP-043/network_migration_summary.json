@@ -1,0 +1,4177 @@
+{
+  "status": "conditional on one initially established remote Bell resource; not hardware networking",
+  "reference_memory": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+  "computing_alternative": "229Th3+ nuclear-ground/isomer alternative",
+  "cases": {
+    "ideal_migration": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 1.0,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 0.0,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": true
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": null,
+        "local_herald_probability": 1.0,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.9999999999999997,
+          "conditional": {
+            "fidelity": 0.9999999999999997,
+            "xx": 0.9999999999999999,
+            "yy": -0.9999999999999999,
+            "zz": 0.9999999999999999,
+            "witness_fidelity": 1.0,
+            "negativity": 0.49999999999999994,
+            "bell_witness_certifies": true,
+            "purity": 0.9999999999999998
+          },
+          "mean_individual_negativity_diagnostic": 0.49999999999999994
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.9999999999999997,
+          "conditional": {
+            "fidelity": 0.9999999999999997,
+            "xx": 0.9999999999999999,
+            "yy": -0.9999999999999999,
+            "zz": 0.9999999999999999,
+            "witness_fidelity": 1.0,
+            "negativity": 0.49999999999999994,
+            "bell_witness_certifies": true,
+            "purity": 0.9999999999999998
+          },
+          "mean_individual_negativity_diagnostic": 0.49999999999999994
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.9999999999999997,
+          "conditional": {
+            "fidelity": 0.9999999999999997,
+            "xx": 0.9999999999999999,
+            "yy": -0.9999999999999999,
+            "zz": 0.9999999999999999,
+            "witness_fidelity": 1.0,
+            "negativity": 0.49999999999999994,
+            "bell_witness_certifies": true,
+            "purity": 0.9999999999999998
+          },
+          "mean_individual_negativity_diagnostic": 0.49999999999999994
+        },
+        "paired_fidelity_difference": 0.0,
+        "paired_sem": 0.0,
+        "mean_wall_s": 3601.092000000002,
+        "mean_completed_wall_s": 3601.092000000002,
+        "mean_local_attempts": 12.0,
+        "mean_handoffs": 6.0,
+        "mean_reuses": 8.0,
+        "mean_control_messages": 18.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 1.0,
+          "conservative_lower_bound": 0.8962124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 6,
+        "attempts_b": 6,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.092000000001,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_reference": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 0.801,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 0.97,
+          "unconditional_bell_overlap": 0.7235392902101019,
+          "conditional": {
+            "fidelity": 0.7459167940310328,
+            "xx": 0.6225703217806741,
+            "yy": -0.607791901814137,
+            "zz": 0.7533049525293185,
+            "witness_fidelity": 0.7459167940310324,
+            "negativity": 0.24591679403103175,
+            "bell_witness_certifies": true,
+            "purity": 0.5811182882445353
+          },
+          "mean_individual_negativity_diagnostic": 0.24720545382484604
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690403982839628,
+          "conditional": {
+            "fidelity": 0.8690403982839628,
+            "xx": 0.7714141299012581,
+            "yy": -0.7714141299012581,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690403982839627,
+            "negativity": 0.36904039828396246,
+            "bell_witness_certifies": true,
+            "purity": 0.7653176576834366
+          },
+          "mean_individual_negativity_diagnostic": 0.36904039828396207
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690638708913105,
+          "conditional": {
+            "fidelity": 0.8690638708913105,
+            "xx": 0.7714610751159535,
+            "yy": -0.7714610751159535,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690638708913103,
+            "negativity": 0.3690638708913101,
+            "bell_witness_certifies": true,
+            "purity": 0.7653538729873105
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": -0.12312360425293024,
+        "paired_sem": 0.0025695147566838165,
+        "mean_wall_s": 3541.1316,
+        "mean_completed_wall_s": 3601.1501443298976,
+        "mean_local_attempts": 14.905,
+        "mean_handoffs": 5.87,
+        "mean_reuses": 7.78,
+        "mean_control_messages": 17.7,
+        "timeouts": 0,
+        "postcommit_aborts": 6,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.734,
+          "conservative_lower_bound": 0.6302124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 8,
+        "attempts_b": 8,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.1520000000005,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.12100000000009459
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.12100000000009459,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_local_distance": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 0.801,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.0
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 0.97,
+          "unconditional_bell_overlap": 0.7235724434784969,
+          "conditional": {
+            "fidelity": 0.7459509726582443,
+            "xx": 0.6226395001040425,
+            "yy": -0.6078594379996142,
+            "zz": 0.7533049525293186,
+            "witness_fidelity": 0.7459509726582438,
+            "negativity": 0.2459509726582432,
+            "bell_witness_certifies": true,
+            "purity": 0.5811603487400557
+          },
+          "mean_individual_negativity_diagnostic": 0.24723963245205746
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690587657243735,
+          "conditional": {
+            "fidelity": 0.8690587657243735,
+            "xx": 0.7714508647820794,
+            "yy": -0.7714508647820794,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690587657243733,
+            "negativity": 0.3690587657243731,
+            "bell_witness_certifies": true,
+            "purity": 0.7653459961642881
+          },
+          "mean_individual_negativity_diagnostic": 0.3690587657243723
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690638708913105,
+          "conditional": {
+            "fidelity": 0.8690638708913105,
+            "xx": 0.7714610751159535,
+            "yy": -0.7714610751159535,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690638708913103,
+            "negativity": 0.3690638708913101,
+            "bell_witness_certifies": true,
+            "purity": 0.7653538729873105
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": -0.12310779306612868,
+        "paired_sem": 0.0025696918479065343,
+        "mean_wall_s": 3540.2466000000013,
+        "mean_completed_wall_s": 3600.250144329898,
+        "mean_local_attempts": 14.905,
+        "mean_handoffs": 5.87,
+        "mean_reuses": 7.78,
+        "mean_control_messages": 17.7,
+        "timeouts": 0,
+        "postcommit_aborts": 6,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.734,
+          "conservative_lower_bound": 0.6302124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 8,
+        "attempts_b": 8,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3600.2520000000018,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.0009999999999763531,
+              0.0009999999999763531
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.0009999999999763531,
+              0.0009999999999763531
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.0009999999999763531,
+              0.0009999999999763531
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.0010000000002037268,
+              0.021000000000185537
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.0010000000002037268,
+              0.0010000000002037268
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.001,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.021000000000185537,
+              0.0010000000002037268
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.001,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_two_roles": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 2,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 0.801,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 2,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 10,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 0.97,
+          "unconditional_bell_overlap": 0.7235392902101019,
+          "conditional": {
+            "fidelity": 0.7459167940310328,
+            "xx": 0.6225703217806741,
+            "yy": -0.607791901814137,
+            "zz": 0.7533049525293185,
+            "witness_fidelity": 0.7459167940310324,
+            "negativity": 0.24591679403103175,
+            "bell_witness_certifies": true,
+            "purity": 0.5811182882445353
+          },
+          "mean_individual_negativity_diagnostic": 0.24720545382484604
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690403982839628,
+          "conditional": {
+            "fidelity": 0.8690403982839628,
+            "xx": 0.7714141299012581,
+            "yy": -0.7714141299012581,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690403982839627,
+            "negativity": 0.36904039828396246,
+            "bell_witness_certifies": true,
+            "purity": 0.7653176576834366
+          },
+          "mean_individual_negativity_diagnostic": 0.36904039828396207
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690638708913105,
+          "conditional": {
+            "fidelity": 0.8690638708913105,
+            "xx": 0.7714610751159535,
+            "yy": -0.7714610751159535,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690638708913103,
+            "negativity": 0.3690638708913101,
+            "bell_witness_certifies": true,
+            "purity": 0.7653538729873105
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": -0.12312360425293024,
+        "paired_sem": 0.0025695147566838165,
+        "mean_wall_s": 3541.1316,
+        "mean_completed_wall_s": 3601.1501443298976,
+        "mean_local_attempts": 14.905,
+        "mean_handoffs": 5.87,
+        "mean_reuses": 9.75,
+        "mean_control_messages": 17.7,
+        "timeouts": 0,
+        "postcommit_aborts": 6,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.734,
+          "conservative_lower_bound": 0.6302124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 8,
+        "attempts_b": 8,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 10,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.1520000000005,
+        "sites_visited": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.12100000000009459
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.12100000000009459,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_independent_static": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0001,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": true
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 1.0,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.5453820900478504,
+          "conditional": {
+            "fidelity": 0.5453820900478504,
+            "xx": 0.12409751342903301,
+            "yy": -0.12409751342903301,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.5453820900478501,
+            "negativity": 0.04561363069649199,
+            "bell_witness_certifies": true,
+            "purity": 0.475535448657066
+          },
+          "mean_individual_negativity_diagnostic": 0.3690415848818537
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.4693328093001262,
+          "conditional": {
+            "fidelity": 0.4693328093001262,
+            "xx": -0.02800104806641531,
+            "yy": 0.02800104806641531,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.469332809300126,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.4683273164883114
+          },
+          "mean_individual_negativity_diagnostic": 0.3690415848818537
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.46934903040247744,
+          "conditional": {
+            "fidelity": 0.46934903040247744,
+            "xx": -0.027968605861712872,
+            "yy": 0.027968605861712872,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.4693490304024772,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.468325546362498
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": 0.07604928074772416,
+        "paired_sem": 0.028820017497590996,
+        "mean_wall_s": 3601.092000000002,
+        "mean_completed_wall_s": 3601.092000000002,
+        "mean_local_attempts": 12.0,
+        "mean_handoffs": 6.0,
+        "mean_reuses": 8.0,
+        "mean_control_messages": 18.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.518,
+          "conservative_lower_bound": 0.4142124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": false,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 6,
+        "attempts_b": 6,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.092000000001,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_common_static": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0001,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": true
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 1.0,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.45687287093123274,
+          "conditional": {
+            "fidelity": 0.45687287093123274,
+            "xx": -0.052920924804202345,
+            "yy": 0.052920924804202345,
+            "zz": 0.9333333333333348,
+            "witness_fidelity": 0.4568728709312325,
+            "negativity": 0.011045284943871405,
+            "bell_witness_certifies": false,
+            "purity": 0.4693136823019087
+          },
+          "mean_individual_negativity_diagnostic": 0.3690415848818537
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.45687287093123274,
+          "conditional": {
+            "fidelity": 0.45687287093123274,
+            "xx": -0.052920924804202345,
+            "yy": 0.052920924804202345,
+            "zz": 0.9333333333333348,
+            "witness_fidelity": 0.4568728709312325,
+            "negativity": 0.011045284943871405,
+            "bell_witness_certifies": false,
+            "purity": 0.4693136823019087
+          },
+          "mean_individual_negativity_diagnostic": 0.3690415848818537
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.45683307135043866,
+          "conditional": {
+            "fidelity": 0.45683307135043866,
+            "xx": -0.05300052396579052,
+            "yy": 0.05300052396579052,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.45683307135043844,
+            "negativity": 0.01109144515333634,
+            "bell_witness_certifies": false,
+            "purity": 0.46931880332140263
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": 0.0,
+        "paired_sem": 0.0,
+        "mean_wall_s": 3601.092000000002,
+        "mean_completed_wall_s": 3601.092000000002,
+        "mean_local_attempts": 12.0,
+        "mean_handoffs": 6.0,
+        "mean_reuses": 8.0,
+        "mean_control_messages": 18.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.478,
+          "conservative_lower_bound": 0.3742124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": false,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 6,
+        "attempts_b": 6,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.092000000001,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "yb_markov_ideal_link": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": true
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 1.0,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690415848818552,
+          "conditional": {
+            "fidelity": 0.8690415848818552,
+            "xx": 0.7714165030970428,
+            "yy": -0.7714165030970428,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690415848818551,
+            "negativity": 0.3690415848818548,
+            "bell_witness_certifies": true,
+            "purity": 0.765319488403014
+          },
+          "mean_individual_negativity_diagnostic": 0.36904158488185346
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690415848818552,
+          "conditional": {
+            "fidelity": 0.8690415848818552,
+            "xx": 0.7714165030970428,
+            "yy": -0.7714165030970428,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690415848818551,
+            "negativity": 0.3690415848818548,
+            "bell_witness_certifies": true,
+            "purity": 0.765319488403014
+          },
+          "mean_individual_negativity_diagnostic": 0.36904158488185346
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690638708913105,
+          "conditional": {
+            "fidelity": 0.8690638708913105,
+            "xx": 0.7714610751159535,
+            "yy": -0.7714610751159535,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690638708913103,
+            "negativity": 0.3690638708913101,
+            "bell_witness_certifies": true,
+            "purity": 0.7653538729873105
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": 0.0,
+        "paired_sem": 0.0,
+        "mean_wall_s": 3601.092000000002,
+        "mean_completed_wall_s": 3601.092000000002,
+        "mean_local_attempts": 12.0,
+        "mean_handoffs": 6.0,
+        "mean_reuses": 8.0,
+        "mean_control_messages": 18.0,
+        "timeouts": 0,
+        "postcommit_aborts": 0,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.846,
+          "conservative_lower_bound": 0.7422124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 6,
+        "attempts_b": 6,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.092000000001,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "thorium_candidate": {
+      "config": {
+        "platform": "thorium_alternative",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0004951051289713895,
+        "tphi_rate_s_inv": 0.0003271600791924662,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "229Th3+ nuclear-ground/isomer alternative",
+        "effective_T2_s": 1740.0,
+        "local_herald_probability": 0.213930854096135,
+        "local_attempt_slot_s": 0.055,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": 0.47297607305187106,
+        "migrated": {
+          "delivery_probability": 0.965,
+          "unconditional_bell_overlap": 0.4121482228340436,
+          "conditional": {
+            "fidelity": 0.42709660397310223,
+            "xx": 0.008131688041724658,
+            "yy": -0.00793866004679269,
+            "zz": 0.6923160678038939,
+            "witness_fidelity": 0.4270966039731028,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.703842121474419
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.43706991381188326,
+          "conditional": {
+            "fidelity": 0.43706991381188326,
+            "xx": 0.014837549730177086,
+            "yy": -0.014837549730177086,
+            "zz": 0.7186045557871793,
+            "witness_fidelity": 0.4370699138118834,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.725343707573245
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.43700749287745494,
+          "conditional": {
+            "fidelity": 0.43700749287745494,
+            "xx": 0.014892107475980992,
+            "yy": -0.014892107475980992,
+            "zz": 0.718245756557857,
+            "witness_fidelity": 0.4370074928774547,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.7249945373109611
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "paired_fidelity_difference": -0.009973309838780697,
+        "paired_sem": 0.001226127024776854,
+        "mean_wall_s": 3552.1521949999983,
+        "mean_completed_wall_s": 3603.193373056992,
+        "mean_local_attempts": 55.2,
+        "mean_handoffs": 5.88,
+        "mean_reuses": 7.81,
+        "mean_control_messages": 17.73,
+        "timeouts": 1,
+        "postcommit_aborts": 6,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.412,
+          "conservative_lower_bound": 0.3082124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": false,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 22,
+        "attempts_b": 31,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3602.8419999999983,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.5409999999995989,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.2110000000002401
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.2110000000002401,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.21099999999978536,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.15599999999994907
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.055,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "short_coherence_sensitivity": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 0.000625,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.8,
+        "local_false_probability": 0.001,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 30,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 1600.0,
+        "local_herald_probability": 0.801,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": null,
+        "migrated": {
+          "delivery_probability": 0.97,
+          "unconditional_bell_overlap": 0.4291739902018228,
+          "conditional": {
+            "fidelity": 0.4424474125791988,
+            "xx": 0.008341351359130224,
+            "yy": -0.008143346428344108,
+            "zz": 0.7533049525293186,
+            "witness_fidelity": 0.4424474125791982,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.39190106093468813
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.48851008385770645,
+          "conditional": {
+            "fidelity": 0.48851008385770645,
+            "xx": 0.010353501048745118,
+            "yy": -0.010353501048745118,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.4885100838577063,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.46783137526976226
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.488517531717847,
+          "conditional": {
+            "fidelity": 0.488517531717847,
+            "xx": 0.010368396769026183,
+            "yy": -0.010368396769026183,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.4885175317178468,
+            "negativity": -0.0,
+            "bell_witness_certifies": false,
+            "purity": 0.467831529603559
+          },
+          "mean_individual_negativity_diagnostic": 0.0
+        },
+        "paired_fidelity_difference": -0.04606267127850793,
+        "paired_sem": 0.0009971361199908406,
+        "mean_wall_s": 3541.1316,
+        "mean_completed_wall_s": 3601.1501443298976,
+        "mean_local_attempts": 14.905,
+        "mean_handoffs": 5.87,
+        "mean_reuses": 7.78,
+        "mean_control_messages": 17.7,
+        "timeouts": 0,
+        "postcommit_aborts": 6,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.427,
+          "conservative_lower_bound": 0.3232124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": false,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 8,
+        "attempts_b": 8,
+        "true_heralds": 12,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 0,
+        "consumed": 12,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 6,
+        "reuses": 8,
+        "resets_started": 12,
+        "control_messages": 18,
+        "outcome": "complete",
+        "wall_s": 3601.1520000000005,
+        "sites_visited": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10099999999999909,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.12100000000009459
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 2,
+            "destination": 0,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.12100000000009459,
+              0.10100000000011278
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 1,
+        "long_distance_quantum_transmissions": 0
+      }
+    },
+    "weak_local_link": {
+      "config": {
+        "platform": "yb_reference",
+        "cycles": 6,
+        "hold_s": 600.0,
+        "roles": 3,
+        "reset_s": 0.1,
+        "distance_km": 10000.0,
+        "signal_speed_m_s": 200000000.0,
+        "processing_s": 0.001,
+        "initial_fidelity": 0.95,
+        "t1_rate_s_inv": 0.0,
+        "tphi_rate_s_inv": 2.6455026455026456e-05,
+        "common_static_hz": 0.0,
+        "site_static_hz": 0.0,
+        "local_attempt_s": 0.02,
+        "local_true_probability": 0.1,
+        "local_false_probability": 0.01,
+        "resource_fidelity": 0.99,
+        "local_commit_s": 0.01,
+        "local_depolarizing": 0.002,
+        "bit_error": 0.001,
+        "false_valid_fraction": 0.5,
+        "postcommit_erasure": 0.001,
+        "resource_hold_s": 0.005,
+        "max_resource_age_s": 1.0,
+        "deadline_slots": 10,
+        "ideal_interface": false
+      },
+      "platform": {
+        "platform": "171Yb+ two-ion DFS logical memory + 138Ba+ sympathetic-coolant concept",
+        "effective_T2_s": 37800.0,
+        "local_herald_probability": 0.11,
+        "local_attempt_slot_s": 0.02,
+        "local_commit_s": 0.01,
+        "eqcp_reserved_roles": 6,
+        "eqp_memory_roles": 3,
+        "local_interface_ancilla_roles": 2,
+        "logical_roles_per_endpoint": 11,
+        "one_way_classical_s": 0.05
+      },
+      "summary": {
+        "trials": 200,
+        "mean_timeout_retained_pair_fidelity": 0.86583379013158,
+        "migrated": {
+          "delivery_probability": 0.01,
+          "unconditional_bell_overlap": 0.007484708018380778,
+          "conditional": {
+            "fidelity": 0.7484708018380778,
+            "xx": 0.6257646836452728,
+            "yy": -0.6109104367086593,
+            "zz": 0.7572080869983795,
+            "witness_fidelity": 0.7484708018380779,
+            "negativity": 0.2484708018380778,
+            "bell_witness_certifies": true,
+            "purity": 0.5845392719982448
+          },
+          "mean_individual_negativity_diagnostic": 0.24847080183807782
+        },
+        "stationary_matched_completed": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.86902648337315,
+          "conditional": {
+            "fidelity": 0.86902648337315,
+            "xx": 0.7713863000796339,
+            "yy": -0.7713863000796339,
+            "zz": 0.9333333333333331,
+            "witness_fidelity": 0.8690264833731502,
+            "negativity": 0.3690264833731503,
+            "bell_witness_certifies": true,
+            "purity": 0.765296189753051
+          },
+          "mean_individual_negativity_diagnostic": 0.36902648337315025
+        },
+        "stationary_hold_only": {
+          "delivery_probability": 1.0,
+          "unconditional_bell_overlap": 0.8690638708913105,
+          "conditional": {
+            "fidelity": 0.8690638708913105,
+            "xx": 0.7714610751159535,
+            "yy": -0.7714610751159535,
+            "zz": 0.9333333333333347,
+            "witness_fidelity": 0.8690638708913103,
+            "negativity": 0.3690638708913101,
+            "bell_witness_certifies": true,
+            "purity": 0.7653538729873105
+          },
+          "mean_individual_negativity_diagnostic": 0.3690638708913109
+        },
+        "paired_fidelity_difference": -0.12055568153507218,
+        "paired_sem": 7.353036295953963e-07,
+        "mean_wall_s": 1074.4305099999997,
+        "mean_completed_wall_s": 3601.8320000000003,
+        "mean_local_attempts": 22.77,
+        "mean_handoffs": 0.8,
+        "mean_reuses": 0.31,
+        "mean_control_messages": 2.565,
+        "timeouts": 187,
+        "postcommit_aborts": 11,
+        "witness_sample": {
+          "shots_per_basis": 500,
+          "independent_sacrificial_pairs": 1500,
+          "empirical_fidelity": 0.736,
+          "conservative_lower_bound": 0.6322124457304268,
+          "confidence_at_least": 0.95,
+          "witness_certifies": true,
+          "note": "synthetic independent copies of pooled conditional state; not a nondestructive single-pair test"
+        }
+      },
+      "example_plan": {
+        "attempts_a": 20,
+        "attempts_b": 12,
+        "true_heralds": 5,
+        "false_heralds": 0,
+        "expired": 0,
+        "discarded_timeout": 1,
+        "consumed": 4,
+        "flags": 0,
+        "false_delivered": 0,
+        "handoffs": 2,
+        "reuses": 0,
+        "resets_started": 4,
+        "control_messages": 6,
+        "outcome": "precommit_timeout",
+        "wall_s": 1800.8839999999996,
+        "sites_visited": [
+          0,
+          1,
+          2
+        ],
+        "events": [
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 0,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 0,
+            "destination": 1,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.26099999999985357,
+              0.10099999999999909
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 1,
+            "duration_s": 0.101,
+            "reason": "eqcmp_precommit"
+          },
+          {
+            "kind": "handoff",
+            "site": 1,
+            "destination": 2,
+            "duration_s": 0.01,
+            "resource_ages_s": [
+              0.10100000000011278,
+              0.24099999999998545
+            ],
+            "true": [
+              true,
+              true
+            ],
+            "flags": [
+              false,
+              false
+            ]
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.051000000000000004,
+            "reason": "eqcmp_completion"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 600.0,
+            "reason": "hold"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          },
+          {
+            "kind": "idle",
+            "site": 2,
+            "duration_s": 0.02,
+            "reason": "prepare_wait"
+          }
+        ],
+        "remote_pairs_initial": 1,
+        "remote_pairs_final": 1,
+        "remote_pairs_at_requested_destination": 0,
+        "long_distance_quantum_transmissions": 0
+      }
+    }
+  }
+}

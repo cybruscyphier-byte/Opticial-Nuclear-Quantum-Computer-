@@ -1,0 +1,17 @@
+metric,unit,source,value
+Th intrinsic T1,s,EXP-046,2019.773057244549
+Th active Ramsey 1/e,s,EXP-046,0.16622097383830417
+Th active echo 1/e,s,EXP-046,0.42715044984368195
+Th X unconditional Favg,fraction,EXP-046,0.9731396448550479
+Th MS unconditional Favg,fraction,EXP-046,0.4548335177818359
+Th MS surviving population,fraction,EXP-046,0.5120848721168259
+Analogue unconditional target fidelity,fraction,EXP-041,0.003492696299130716
+Annealing unconditional ground probability,fraction,EXP-042,0.00031991493436743756
+Reference-network direct mean teleport fidelity,fraction,EXP-044,0.9515064702077285
+32-ion schedule speedup,ratio,EXP-048,1.6651374629562299
+32-ion nominal motional screen pass fraction,fraction,EXP-048,0.0
+EPC completed fraction,fraction,EXP-049,0.8333333333333334
+EPC unconditional fidelity,fraction,EXP-049,0.014816787744495241
+EPC retained population,fraction,EXP-049,0.027358668801185506
+Stationary unconditional fidelity,fraction,EXP-049,0.033291474212550305
+Passive nuclear reset to 99%,s,EXP-049,9301.398665684612

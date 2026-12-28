@@ -1,0 +1,273 @@
+operation_index,kind,qubits,fault,data_error,data_weight,true_syndrome,reported_syndrome,logical_class,uncorrectable_by_perfect_syndrome_min_weight
+0,prep,"(5,)",X,IIIII,0,0,1,0,False
+1,single,"(5,)",X,XZZXI,4,0,0,0,False
+1,single,"(5,)",Z,IIIII,0,0,1,0,False
+1,single,"(5,)",Y,XZZXI,4,0,1,0,False
+2,two,"(5, 0)",IX,XIIII,1,8,8,1,False
+2,two,"(5, 0)",IZ,ZIIII,1,5,4,2,False
+2,two,"(5, 0)",IY,YIIII,1,13,12,3,False
+2,two,"(5, 0)",XI,IZZXI,3,8,8,1,False
+2,two,"(5, 0)",XX,XZZXI,4,0,0,0,False
+2,two,"(5, 0)",XZ,ZZZXI,4,13,12,3,False
+2,two,"(5, 0)",XY,YZZXI,4,5,4,2,False
+2,two,"(5, 0)",ZI,IIIII,0,0,1,0,False
+2,two,"(5, 0)",ZX,XIIII,1,8,9,1,False
+2,two,"(5, 0)",ZZ,ZIIII,1,5,5,2,False
+2,two,"(5, 0)",ZY,YIIII,1,13,13,3,False
+2,two,"(5, 0)",YI,IZZXI,3,8,9,1,False
+2,two,"(5, 0)",YX,XZZXI,4,0,1,0,False
+2,two,"(5, 0)",YZ,ZZZXI,4,13,13,3,False
+2,two,"(5, 0)",YY,YZZXI,4,5,5,2,False
+3,two,"(5, 1)",IX,IXIII,1,1,0,1,False
+3,two,"(5, 1)",IZ,IZIII,1,10,10,2,False
+3,two,"(5, 1)",IY,IYIII,1,11,10,3,False
+3,two,"(5, 1)",XI,IIZXI,2,2,2,3,True
+3,two,"(5, 1)",XX,IXZXI,3,3,2,2,True
+3,two,"(5, 1)",XZ,IZZXI,3,8,8,1,False
+3,two,"(5, 1)",XY,IYZXI,3,9,8,0,True
+3,two,"(5, 1)",ZI,IIIII,0,0,1,0,False
+3,two,"(5, 1)",ZX,IXIII,1,1,1,1,False
+3,two,"(5, 1)",ZZ,IZIII,1,10,11,2,False
+3,two,"(5, 1)",ZY,IYIII,1,11,11,3,False
+3,two,"(5, 1)",YI,IIZXI,2,2,3,3,True
+3,two,"(5, 1)",YX,IXZXI,3,3,3,2,True
+3,two,"(5, 1)",YZ,IZZXI,3,8,9,1,False
+3,two,"(5, 1)",YY,IYZXI,3,9,9,0,True
+4,two,"(5, 2)",IX,IIXII,1,3,2,1,False
+4,two,"(5, 2)",IZ,IIZII,1,4,4,2,False
+4,two,"(5, 2)",IY,IIYII,1,7,6,3,False
+4,two,"(5, 2)",XI,IIIXI,1,6,6,1,False
+4,two,"(5, 2)",XX,IIXXI,2,5,4,0,True
+4,two,"(5, 2)",XZ,IIZXI,2,2,2,3,True
+4,two,"(5, 2)",XY,IIYXI,2,1,0,2,True
+4,two,"(5, 2)",ZI,IIIII,0,0,1,0,False
+4,two,"(5, 2)",ZX,IIXII,1,3,3,1,False
+4,two,"(5, 2)",ZZ,IIZII,1,4,5,2,False
+4,two,"(5, 2)",ZY,IIYII,1,7,7,3,False
+4,two,"(5, 2)",YI,IIIXI,1,6,7,1,False
+4,two,"(5, 2)",YX,IIXXI,2,5,5,0,True
+4,two,"(5, 2)",YZ,IIZXI,2,2,3,3,True
+4,two,"(5, 2)",YY,IIYXI,2,1,1,2,True
+5,two,"(5, 3)",IX,IIIXI,1,6,6,1,False
+5,two,"(5, 3)",IZ,IIIZI,1,9,8,2,False
+5,two,"(5, 3)",IY,IIIYI,1,15,14,3,False
+5,two,"(5, 3)",XI,IIIII,0,0,0,0,False
+5,two,"(5, 3)",XX,IIIXI,1,6,6,1,False
+5,two,"(5, 3)",XZ,IIIZI,1,9,8,2,False
+5,two,"(5, 3)",XY,IIIYI,1,15,14,3,False
+5,two,"(5, 3)",ZI,IIIII,0,0,1,0,False
+5,two,"(5, 3)",ZX,IIIXI,1,6,7,1,False
+5,two,"(5, 3)",ZZ,IIIZI,1,9,9,2,False
+5,two,"(5, 3)",ZY,IIIYI,1,15,15,3,False
+5,two,"(5, 3)",YI,IIIII,0,0,1,0,False
+5,two,"(5, 3)",YX,IIIXI,1,6,7,1,False
+5,two,"(5, 3)",YZ,IIIZI,1,9,9,2,False
+5,two,"(5, 3)",YY,IIIYI,1,15,15,3,False
+6,single,"(5,)",X,IIIII,0,0,1,0,False
+6,single,"(5,)",Z,IIIII,0,0,0,0,False
+6,single,"(5,)",Y,IIIII,0,0,1,0,False
+7,readout,"(5,)",X,IIIII,0,0,1,0,False
+8,prep,"(5,)",X,IIIII,0,0,2,0,False
+9,single,"(5,)",X,IXZZX,4,0,0,0,False
+9,single,"(5,)",Z,IIIII,0,0,2,0,False
+9,single,"(5,)",Y,IXZZX,4,0,2,0,False
+10,two,"(5, 1)",IX,IXIII,1,1,0,1,False
+10,two,"(5, 1)",IZ,IZIII,1,10,8,2,False
+10,two,"(5, 1)",IY,IYIII,1,11,8,3,False
+10,two,"(5, 1)",XI,IIZZX,3,1,0,1,False
+10,two,"(5, 1)",XX,IXZZX,4,0,0,0,False
+10,two,"(5, 1)",XZ,IZZZX,4,11,8,3,False
+10,two,"(5, 1)",XY,IYZZX,4,10,8,2,False
+10,two,"(5, 1)",ZI,IIIII,0,0,2,0,False
+10,two,"(5, 1)",ZX,IXIII,1,1,2,1,False
+10,two,"(5, 1)",ZZ,IZIII,1,10,10,2,False
+10,two,"(5, 1)",ZY,IYIII,1,11,10,3,False
+10,two,"(5, 1)",YI,IIZZX,3,1,2,1,False
+10,two,"(5, 1)",YX,IXZZX,4,0,2,0,False
+10,two,"(5, 1)",YZ,IZZZX,4,11,10,3,False
+10,two,"(5, 1)",YY,IYZZX,4,10,10,2,False
+11,two,"(5, 2)",IX,IIXII,1,3,0,1,False
+11,two,"(5, 2)",IZ,IIZII,1,4,4,2,False
+11,two,"(5, 2)",IY,IIYII,1,7,4,3,False
+11,two,"(5, 2)",XI,IIIZX,2,5,4,3,True
+11,two,"(5, 2)",XX,IIXZX,3,6,4,2,True
+11,two,"(5, 2)",XZ,IIZZX,3,1,0,1,False
+11,two,"(5, 2)",XY,IIYZX,3,2,0,0,True
+11,two,"(5, 2)",ZI,IIIII,0,0,2,0,False
+11,two,"(5, 2)",ZX,IIXII,1,3,2,1,False
+11,two,"(5, 2)",ZZ,IIZII,1,4,6,2,False
+11,two,"(5, 2)",ZY,IIYII,1,7,6,3,False
+11,two,"(5, 2)",YI,IIIZX,2,5,6,3,True
+11,two,"(5, 2)",YX,IIXZX,3,6,6,2,True
+11,two,"(5, 2)",YZ,IIZZX,3,1,2,1,False
+11,two,"(5, 2)",YY,IIYZX,3,2,2,0,True
+12,two,"(5, 3)",IX,IIIXI,1,6,4,1,False
+12,two,"(5, 3)",IZ,IIIZI,1,9,8,2,False
+12,two,"(5, 3)",IY,IIIYI,1,15,12,3,False
+12,two,"(5, 3)",XI,IIIIX,1,12,12,1,False
+12,two,"(5, 3)",XX,IIIXX,2,10,8,0,True
+12,two,"(5, 3)",XZ,IIIZX,2,5,4,3,True
+12,two,"(5, 3)",XY,IIIYX,2,3,0,2,True
+12,two,"(5, 3)",ZI,IIIII,0,0,2,0,False
+12,two,"(5, 3)",ZX,IIIXI,1,6,6,1,False
+12,two,"(5, 3)",ZZ,IIIZI,1,9,10,2,False
+12,two,"(5, 3)",ZY,IIIYI,1,15,14,3,False
+12,two,"(5, 3)",YI,IIIIX,1,12,14,1,False
+12,two,"(5, 3)",YX,IIIXX,2,10,10,0,True
+12,two,"(5, 3)",YZ,IIIZX,2,5,6,3,True
+12,two,"(5, 3)",YY,IIIYX,2,3,2,2,True
+13,two,"(5, 4)",IX,IIIIX,1,12,12,1,False
+13,two,"(5, 4)",IZ,IIIIZ,1,2,0,2,False
+13,two,"(5, 4)",IY,IIIIY,1,14,12,3,False
+13,two,"(5, 4)",XI,IIIII,0,0,0,0,False
+13,two,"(5, 4)",XX,IIIIX,1,12,12,1,False
+13,two,"(5, 4)",XZ,IIIIZ,1,2,0,2,False
+13,two,"(5, 4)",XY,IIIIY,1,14,12,3,False
+13,two,"(5, 4)",ZI,IIIII,0,0,2,0,False
+13,two,"(5, 4)",ZX,IIIIX,1,12,14,1,False
+13,two,"(5, 4)",ZZ,IIIIZ,1,2,2,2,False
+13,two,"(5, 4)",ZY,IIIIY,1,14,14,3,False
+13,two,"(5, 4)",YI,IIIII,0,0,2,0,False
+13,two,"(5, 4)",YX,IIIIX,1,12,14,1,False
+13,two,"(5, 4)",YZ,IIIIZ,1,2,2,2,False
+13,two,"(5, 4)",YY,IIIIY,1,14,14,3,False
+14,single,"(5,)",X,IIIII,0,0,2,0,False
+14,single,"(5,)",Z,IIIII,0,0,0,0,False
+14,single,"(5,)",Y,IIIII,0,0,2,0,False
+15,readout,"(5,)",X,IIIII,0,0,2,0,False
+16,prep,"(5,)",X,IIIII,0,0,4,0,False
+17,single,"(5,)",X,XIXZZ,4,0,0,0,False
+17,single,"(5,)",Z,IIIII,0,0,4,0,False
+17,single,"(5,)",Y,XIXZZ,4,0,4,0,False
+18,two,"(5, 0)",IX,XIIII,1,8,8,1,False
+18,two,"(5, 0)",IZ,ZIIII,1,5,0,2,False
+18,two,"(5, 0)",IY,YIIII,1,13,8,3,False
+18,two,"(5, 0)",XI,IIXZZ,3,8,8,1,False
+18,two,"(5, 0)",XX,XIXZZ,4,0,0,0,False
+18,two,"(5, 0)",XZ,ZIXZZ,4,13,8,3,False
+18,two,"(5, 0)",XY,YIXZZ,4,5,0,2,False
+18,two,"(5, 0)",ZI,IIIII,0,0,4,0,False
+18,two,"(5, 0)",ZX,XIIII,1,8,12,1,False
+18,two,"(5, 0)",ZZ,ZIIII,1,5,4,2,False
+18,two,"(5, 0)",ZY,YIIII,1,13,12,3,False
+18,two,"(5, 0)",YI,IIXZZ,3,8,12,1,False
+18,two,"(5, 0)",YX,XIXZZ,4,0,4,0,False
+18,two,"(5, 0)",YZ,ZIXZZ,4,13,12,3,False
+18,two,"(5, 0)",YY,YIXZZ,4,5,4,2,False
+19,two,"(5, 2)",IX,IIXII,1,3,0,1,False
+19,two,"(5, 2)",IZ,IIZII,1,4,0,2,False
+19,two,"(5, 2)",IY,IIYII,1,7,0,3,False
+19,two,"(5, 2)",XI,IIIZZ,2,11,8,0,True
+19,two,"(5, 2)",XX,IIXZZ,3,8,8,1,False
+19,two,"(5, 2)",XZ,IIZZZ,3,15,8,2,True
+19,two,"(5, 2)",XY,IIYZZ,3,12,8,3,True
+19,two,"(5, 2)",ZI,IIIII,0,0,4,0,False
+19,two,"(5, 2)",ZX,IIXII,1,3,4,1,False
+19,two,"(5, 2)",ZZ,IIZII,1,4,4,2,False
+19,two,"(5, 2)",ZY,IIYII,1,7,4,3,False
+19,two,"(5, 2)",YI,IIIZZ,2,11,12,0,True
+19,two,"(5, 2)",YX,IIXZZ,3,8,12,1,False
+19,two,"(5, 2)",YZ,IIZZZ,3,15,12,2,True
+19,two,"(5, 2)",YY,IIYZZ,3,12,12,3,True
+20,two,"(5, 3)",IX,IIIXI,1,6,0,1,False
+20,two,"(5, 3)",IZ,IIIZI,1,9,8,2,False
+20,two,"(5, 3)",IY,IIIYI,1,15,8,3,False
+20,two,"(5, 3)",XI,IIIIZ,1,2,0,2,False
+20,two,"(5, 3)",XX,IIIXZ,2,4,0,3,True
+20,two,"(5, 3)",XZ,IIIZZ,2,11,8,0,True
+20,two,"(5, 3)",XY,IIIYZ,2,13,8,1,True
+20,two,"(5, 3)",ZI,IIIII,0,0,4,0,False
+20,two,"(5, 3)",ZX,IIIXI,1,6,4,1,False
+20,two,"(5, 3)",ZZ,IIIZI,1,9,12,2,False
+20,two,"(5, 3)",ZY,IIIYI,1,15,12,3,False
+20,two,"(5, 3)",YI,IIIIZ,1,2,4,2,False
+20,two,"(5, 3)",YX,IIIXZ,2,4,4,3,True
+20,two,"(5, 3)",YZ,IIIZZ,2,11,12,0,True
+20,two,"(5, 3)",YY,IIIYZ,2,13,12,1,True
+21,two,"(5, 4)",IX,IIIIX,1,12,8,1,False
+21,two,"(5, 4)",IZ,IIIIZ,1,2,0,2,False
+21,two,"(5, 4)",IY,IIIIY,1,14,8,3,False
+21,two,"(5, 4)",XI,IIIII,0,0,0,0,False
+21,two,"(5, 4)",XX,IIIIX,1,12,8,1,False
+21,two,"(5, 4)",XZ,IIIIZ,1,2,0,2,False
+21,two,"(5, 4)",XY,IIIIY,1,14,8,3,False
+21,two,"(5, 4)",ZI,IIIII,0,0,4,0,False
+21,two,"(5, 4)",ZX,IIIIX,1,12,12,1,False
+21,two,"(5, 4)",ZZ,IIIIZ,1,2,4,2,False
+21,two,"(5, 4)",ZY,IIIIY,1,14,12,3,False
+21,two,"(5, 4)",YI,IIIII,0,0,4,0,False
+21,two,"(5, 4)",YX,IIIIX,1,12,12,1,False
+21,two,"(5, 4)",YZ,IIIIZ,1,2,4,2,False
+21,two,"(5, 4)",YY,IIIIY,1,14,12,3,False
+22,single,"(5,)",X,IIIII,0,0,4,0,False
+22,single,"(5,)",Z,IIIII,0,0,0,0,False
+22,single,"(5,)",Y,IIIII,0,0,4,0,False
+23,readout,"(5,)",X,IIIII,0,0,4,0,False
+24,prep,"(5,)",X,IIIII,0,0,8,0,False
+25,single,"(5,)",X,ZXIXZ,4,0,0,0,False
+25,single,"(5,)",Z,IIIII,0,0,8,0,False
+25,single,"(5,)",Y,ZXIXZ,4,0,8,0,False
+26,two,"(5, 0)",IX,XIIII,1,8,0,1,False
+26,two,"(5, 0)",IZ,ZIIII,1,5,0,2,False
+26,two,"(5, 0)",IY,YIIII,1,13,0,3,False
+26,two,"(5, 0)",XI,IXIXZ,3,5,0,2,False
+26,two,"(5, 0)",XX,XXIXZ,4,13,0,3,False
+26,two,"(5, 0)",XZ,ZXIXZ,4,0,0,0,False
+26,two,"(5, 0)",XY,YXIXZ,4,8,0,1,False
+26,two,"(5, 0)",ZI,IIIII,0,0,8,0,False
+26,two,"(5, 0)",ZX,XIIII,1,8,8,1,False
+26,two,"(5, 0)",ZZ,ZIIII,1,5,8,2,False
+26,two,"(5, 0)",ZY,YIIII,1,13,8,3,False
+26,two,"(5, 0)",YI,IXIXZ,3,5,8,2,False
+26,two,"(5, 0)",YX,XXIXZ,4,13,8,3,False
+26,two,"(5, 0)",YZ,ZXIXZ,4,0,8,0,False
+26,two,"(5, 0)",YY,YXIXZ,4,8,8,1,False
+27,two,"(5, 1)",IX,IXIII,1,1,0,1,False
+27,two,"(5, 1)",IZ,IZIII,1,10,0,2,False
+27,two,"(5, 1)",IY,IYIII,1,11,0,3,False
+27,two,"(5, 1)",XI,IIIXZ,2,4,0,3,True
+27,two,"(5, 1)",XX,IXIXZ,3,5,0,2,False
+27,two,"(5, 1)",XZ,IZIXZ,3,14,0,1,True
+27,two,"(5, 1)",XY,IYIXZ,3,15,0,0,True
+27,two,"(5, 1)",ZI,IIIII,0,0,8,0,False
+27,two,"(5, 1)",ZX,IXIII,1,1,8,1,False
+27,two,"(5, 1)",ZZ,IZIII,1,10,8,2,False
+27,two,"(5, 1)",ZY,IYIII,1,11,8,3,False
+27,two,"(5, 1)",YI,IIIXZ,2,4,8,3,True
+27,two,"(5, 1)",YX,IXIXZ,3,5,8,2,False
+27,two,"(5, 1)",YZ,IZIXZ,3,14,8,1,True
+27,two,"(5, 1)",YY,IYIXZ,3,15,8,0,True
+28,two,"(5, 3)",IX,IIIXI,1,6,0,1,False
+28,two,"(5, 3)",IZ,IIIZI,1,9,0,2,False
+28,two,"(5, 3)",IY,IIIYI,1,15,0,3,False
+28,two,"(5, 3)",XI,IIIIZ,1,2,0,2,False
+28,two,"(5, 3)",XX,IIIXZ,2,4,0,3,True
+28,two,"(5, 3)",XZ,IIIZZ,2,11,0,0,True
+28,two,"(5, 3)",XY,IIIYZ,2,13,0,1,True
+28,two,"(5, 3)",ZI,IIIII,0,0,8,0,False
+28,two,"(5, 3)",ZX,IIIXI,1,6,8,1,False
+28,two,"(5, 3)",ZZ,IIIZI,1,9,8,2,False
+28,two,"(5, 3)",ZY,IIIYI,1,15,8,3,False
+28,two,"(5, 3)",YI,IIIIZ,1,2,8,2,False
+28,two,"(5, 3)",YX,IIIXZ,2,4,8,3,True
+28,two,"(5, 3)",YZ,IIIZZ,2,11,8,0,True
+28,two,"(5, 3)",YY,IIIYZ,2,13,8,1,True
+29,two,"(5, 4)",IX,IIIIX,1,12,0,1,False
+29,two,"(5, 4)",IZ,IIIIZ,1,2,0,2,False
+29,two,"(5, 4)",IY,IIIIY,1,14,0,3,False
+29,two,"(5, 4)",XI,IIIII,0,0,0,0,False
+29,two,"(5, 4)",XX,IIIIX,1,12,0,1,False
+29,two,"(5, 4)",XZ,IIIIZ,1,2,0,2,False
+29,two,"(5, 4)",XY,IIIIY,1,14,0,3,False
+29,two,"(5, 4)",ZI,IIIII,0,0,8,0,False
+29,two,"(5, 4)",ZX,IIIIX,1,12,8,1,False
+29,two,"(5, 4)",ZZ,IIIIZ,1,2,8,2,False
+29,two,"(5, 4)",ZY,IIIIY,1,14,8,3,False
+29,two,"(5, 4)",YI,IIIII,0,0,8,0,False
+29,two,"(5, 4)",YX,IIIIX,1,12,8,1,False
+29,two,"(5, 4)",YZ,IIIIZ,1,2,8,2,False
+29,two,"(5, 4)",YY,IIIIY,1,14,8,3,False
+30,single,"(5,)",X,IIIII,0,0,8,0,False
+30,single,"(5,)",Z,IIIII,0,0,0,0,False
+30,single,"(5,)",Y,IIIII,0,0,8,0,False
+31,readout,"(5,)",X,IIIII,0,0,8,0,False

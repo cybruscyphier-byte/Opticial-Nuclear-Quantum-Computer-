@@ -1,0 +1,704 @@
+{
+  "species": "229Th3+",
+  "encoding": "|0>=229gTh3+; |1>=229mTh3+ (nuclear ground/isomer)",
+  "nuclear_T1_s": 2019.773057244549,
+  "electron_bridge_pi_benchmark_s": 0.004,
+  "MS_model_time_s": 0.02843838720029918,
+  "control_lifetime_s": 0.6,
+  "status": "ideal Clifford primitives with stochastic Pauli faults and assumed flagged aborts; no demonstrated nuclear syndrome extraction or circuit fault tolerance",
+  "cases": {
+    "five_active": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.13760326154397093,
+      "assumed_abort_probability": 0.862396738456029,
+      "minimum": {
+        "logical_error_given_survival": 0.20081226510097883,
+        "strict_success_given_survival": 0.7726556276164357,
+        "residual_syndrome_given_survival": 0.22228722645277443,
+        "average_fidelity_given_survival": 0.8661251565993474,
+        "unconditional_average_fidelity": 0.11918164645335277,
+        "unconditional_strict_success": 0.1063199344103254
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.16741991958720914,
+        "strict_success_given_survival": 0.8189808136819474,
+        "residual_syndrome_given_survival": 0.1781406878194322,
+        "average_fidelity_given_survival": 0.8883867202751938,
+        "unconditional_average_fidelity": 0.12224491022221805,
+        "unconditional_strict_success": 0.11269443110457114
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044266,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.2007,
+          "logical_error_mc_se": 0.0028321326769768394,
+          "strict_success": 0.77315,
+          "strict_mc_se": 0.002961326370902066
+        },
+        "circuit_aware": {
+          "logical_error": 0.1668,
+          "logical_error_mc_se": 0.0026360743540348023,
+          "strict_success": 0.81895,
+          "strict_mc_se": 0.0027227825610944404
+        }
+      }
+    },
+    "five_all_control": {
+      "config": {
+        "code": "five",
+        "layout": "all_control",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 3.6420851712287217,
+      "storage_ion_seconds": 0.0,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.002310845158116316,
+      "assumed_abort_probability": 0.9976891548418837,
+      "minimum": {
+        "logical_error_given_survival": 0.20081226510097883,
+        "strict_success_given_survival": 0.7726556276164357,
+        "residual_syndrome_given_survival": 0.22228722645277443,
+        "average_fidelity_given_survival": 0.8661251565993474,
+        "unconditional_average_fidelity": 0.002001481124450338,
+        "unconditional_strict_success": 0.0017854875159687635
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.16741991958720914,
+        "strict_success_given_survival": 0.8189808136819474,
+        "residual_syndrome_given_survival": 0.1781406878194322,
+        "average_fidelity_given_survival": 0.8883867202751938,
+        "unconditional_average_fidelity": 0.0020529241510827655,
+        "unconditional_strict_success": 0.0018925378478870888
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044266,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.2007,
+          "logical_error_mc_se": 0.0028321326769768394,
+          "strict_success": 0.77315,
+          "strict_mc_se": 0.002961326370902066
+        },
+        "circuit_aware": {
+          "logical_error": 0.1668,
+          "logical_error_mc_se": 0.0026360743540348023,
+          "strict_success": 0.81895,
+          "strict_mc_se": 0.0027227825610944404
+        }
+      }
+    },
+    "five_ideal_storage": {
+      "config": {
+        "code": "five",
+        "layout": "ideal_storage",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 0.0,
+      "storage_ion_seconds": 3.6420851712287217,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 1.0,
+      "assumed_abort_probability": 0.0,
+      "minimum": {
+        "logical_error_given_survival": 0.20081226510097883,
+        "strict_success_given_survival": 0.7726556276164357,
+        "residual_syndrome_given_survival": 0.22228722645277443,
+        "average_fidelity_given_survival": 0.8661251565993474,
+        "unconditional_average_fidelity": 0.8661251565993474,
+        "unconditional_strict_success": 0.7726556276164357
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.16741991958720914,
+        "strict_success_given_survival": 0.8189808136819474,
+        "residual_syndrome_given_survival": 0.1781406878194322,
+        "average_fidelity_given_survival": 0.8883867202751938,
+        "unconditional_average_fidelity": 0.8883867202751938,
+        "unconditional_strict_success": 0.8189808136819474
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044266,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.2007,
+          "logical_error_mc_se": 0.0028321326769768394,
+          "strict_success": 0.77315,
+          "strict_mc_se": 0.002961326370902066
+        },
+        "circuit_aware": {
+          "logical_error": 0.1668,
+          "logical_error_mc_se": 0.0026360743540348023,
+          "strict_success": 0.81895,
+          "strict_mc_se": 0.0027227825610944404
+        }
+      }
+    },
+    "bit3": {
+      "config": {
+        "code": "bit3",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.15775354880119674,
+      "control_ion_seconds": 0.30350709760239347,
+      "storage_ion_seconds": 0.3275070976023935,
+      "syndrome_checks": 2,
+      "two_ion_gates": 4,
+      "single_h_gates": 4,
+      "peak_ions": 4,
+      "assumed_survival_probability": 0.6029957305244452,
+      "assumed_abort_probability": 0.3970042694755548,
+      "minimum": {
+        "logical_error_given_survival": 0.05241065069623796,
+        "strict_success_given_survival": 0.9261860395726351,
+        "residual_syndrome_given_survival": 0.04743206872333073,
+        "average_fidelity_given_survival": 0.9650595662025081,
+        "unconditional_average_fidelity": 0.5819267981218855,
+        "unconditional_strict_success": 0.5584862275336439
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.03462861765000269,
+        "strict_success_given_survival": 0.9616554581136357,
+        "residual_syndrome_given_survival": 0.009826940715495464,
+        "average_fidelity_given_survival": 0.9769142548999982,
+        "unconditional_average_fidelity": 0.5890751247931685,
+        "unconditional_strict_success": 0.5798741354780518
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9667060208286685,
+      "single_fault_locations_and_types": 76,
+      "single_fault_multi_data_count": 16,
+      "single_fault_uncorrectable_count": 32,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.0533,
+          "logical_error_mc_se": 0.0015883814088561979,
+          "strict_success": 0.9259,
+          "strict_mc_se": 0.0018521499669303244
+        },
+        "circuit_aware": {
+          "logical_error": 0.03655,
+          "logical_error_mc_se": 0.0013269155493097517,
+          "strict_success": 0.95985,
+          "strict_mc_se": 0.0013881278309291261
+        }
+      }
+    },
+    "phase3": {
+      "config": {
+        "code": "phase3",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.15775354880119674,
+      "control_ion_seconds": 0.30350709760239347,
+      "storage_ion_seconds": 0.3275070976023935,
+      "syndrome_checks": 2,
+      "two_ion_gates": 4,
+      "single_h_gates": 4,
+      "peak_ions": 4,
+      "assumed_survival_probability": 0.6029957305244452,
+      "assumed_abort_probability": 0.3970042694755548,
+      "minimum": {
+        "logical_error_given_survival": 0.037419144565566276,
+        "strict_success_given_survival": 0.9335208408395933,
+        "residual_syndrome_given_survival": 0.06182761457672321,
+        "average_fidelity_given_survival": 0.9750539036229559,
+        "unconditional_average_fidelity": 0.5879533409158363,
+        "unconditional_strict_success": 0.5629090813818649
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.01976851652469447,
+        "strict_success_given_survival": 0.9632269699430381,
+        "residual_syndrome_given_survival": 0.03089246491725405,
+        "average_fidelity_given_survival": 0.986820988983537,
+        "unconditional_average_fidelity": 0.5950488431489834,
+        "unconditional_strict_success": 0.5808217504016501
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9890067284720646,
+      "single_fault_locations_and_types": 76,
+      "single_fault_multi_data_count": 16,
+      "single_fault_uncorrectable_count": 32,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.03665,
+          "logical_error_mc_se": 0.0013286605567262091,
+          "strict_success": 0.93425,
+          "strict_mc_se": 0.001752525855729381
+        },
+        "circuit_aware": {
+          "logical_error": 0.0202,
+          "logical_error_mc_se": 0.0009947854039942484,
+          "strict_success": 0.9622,
+          "strict_mc_se": 0.001348539209663552
+        }
+      }
+    },
+    "low_gate_error": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.001,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.13760326154397093,
+      "assumed_abort_probability": 0.862396738456029,
+      "minimum": {
+        "logical_error_given_survival": 0.1684705365107544,
+        "strict_success_given_survival": 0.8130673970185468,
+        "residual_syndrome_given_survival": 0.185012999277015,
+        "average_fidelity_given_survival": 0.8876863089928304,
+        "unconditional_average_fidelity": 0.12214853134534263,
+        "unconditional_strict_success": 0.11188072568481874
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.1309753341834058,
+        "strict_success_given_survival": 0.8599747060718642,
+        "residual_syndrome_given_survival": 0.13961478165037694,
+        "average_fidelity_given_survival": 0.9126831105443962,
+        "unconditional_average_fidelity": 0.12558817276700548,
+        "unconditional_strict_success": 0.11833532440080625
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9875350526472157,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.17015,
+          "logical_error_mc_se": 0.002657056430526081,
+          "strict_success": 0.81345,
+          "strict_mc_se": 0.0027545335131379323
+        },
+        "circuit_aware": {
+          "logical_error": 0.1304,
+          "logical_error_mc_se": 0.0023811325036629106,
+          "strict_success": 0.86085,
+          "strict_mc_se": 0.002447317689839225
+        }
+      }
+    },
+    "high_gate_error": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.02,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.13760326154397093,
+      "assumed_abort_probability": 0.862396738456029,
+      "minimum": {
+        "logical_error_given_survival": 0.30783660068157814,
+        "strict_success_given_survival": 0.6376108353827209,
+        "residual_syndrome_given_survival": 0.3463662231002988,
+        "average_fidelity_given_survival": 0.7947755995456145,
+        "unconditional_average_fidelity": 0.1093637146930415,
+        "unconditional_strict_success": 0.08773733054443833
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.2817294610531297,
+        "strict_success_given_survival": 0.6827276378010569,
+        "residual_syndrome_given_survival": 0.3080885212561395,
+        "average_fidelity_given_survival": 0.8121803592979134,
+        "unconditional_average_fidelity": 0.11175866640134707,
+        "unconditional_strict_success": 0.09394554970763629
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9040819890887561,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.3108,
+          "logical_error_mc_se": 0.003272639301847975,
+          "strict_success": 0.63495,
+          "strict_mc_se": 0.0034043244373884226
+        },
+        "circuit_aware": {
+          "logical_error": 0.2822,
+          "logical_error_mc_se": 0.0031824767084772197,
+          "strict_success": 0.68105,
+          "strict_mc_se": 0.003295609939753186
+        }
+      }
+    },
+    "high_readout_error": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.05,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.13760326154397093,
+      "assumed_abort_probability": 0.862396738456029,
+      "minimum": {
+        "logical_error_given_survival": 0.31054989773157093,
+        "strict_success_given_survival": 0.6596674596557176,
+        "residual_syndrome_given_survival": 0.33565082424256093,
+        "average_fidelity_given_survival": 0.7929667348456194,
+        "unconditional_average_fidelity": 0.10911480901063042,
+        "unconditional_strict_success": 0.0907723939830526
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.17322458801029272,
+        "strict_success_given_survival": 0.8108959203484442,
+        "residual_syndrome_given_survival": 0.18791735557685818,
+        "average_fidelity_given_survival": 0.8845169413264715,
+        "unconditional_average_fidelity": 0.12171241601741965,
+        "unconditional_strict_success": 0.11158192341264597
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044248,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.30915,
+          "logical_error_mc_se": 0.003267845448456827,
+          "strict_success": 0.66145,
+          "strict_mc_se": 0.0033461462722062826
+        },
+        "circuit_aware": {
+          "logical_error": 0.17305,
+          "logical_error_mc_se": 0.00267491773237982,
+          "strict_success": 0.8105,
+          "strict_mc_se": 0.002771188824313493
+        }
+      }
+    },
+    "slow_ms": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.05687677440059836,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 1.0620283904095738,
+      "control_ion_seconds": 2.1000567808191475,
+      "storage_ion_seconds": 4.272113561638295,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.03019452583725593,
+      "assumed_abort_probability": 0.9698054741627441,
+      "minimum": {
+        "logical_error_given_survival": 0.2632791462350308,
+        "strict_success_given_survival": 0.6985020073513396,
+        "residual_syndrome_given_survival": 0.29432424157821213,
+        "average_fidelity_given_survival": 0.8244805691766461,
+        "unconditional_average_fidelity": 0.02489479984831972,
+        "unconditional_strict_success": 0.021090936908345157
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.19562908794594192,
+        "strict_success_given_survival": 0.745705812590041,
+        "residual_syndrome_given_survival": 0.24966842902923933,
+        "average_fidelity_given_survival": 0.8695806080360388,
+        "unconditional_average_fidelity": 0.026256574136920896,
+        "unconditional_strict_success": 0.02251623342524192
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9534621870877665,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.26255,
+          "logical_error_mc_se": 0.003111410431781702,
+          "strict_success": 0.7004,
+          "strict_mc_se": 0.0032391344522881417
+        },
+        "circuit_aware": {
+          "logical_error": 0.1953,
+          "logical_error_mc_se": 0.002803193803503425,
+          "strict_success": 0.7485,
+          "strict_mc_se": 0.0030679614567331185
+        }
+      }
+    },
+    "storage_loss": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.1,
+        "gate_loss_probability": 0.0
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.10768054748109657,
+      "assumed_abort_probability": 0.8923194525189034,
+      "minimum": {
+        "logical_error_given_survival": 0.20081226510097883,
+        "strict_success_given_survival": 0.7726556276164357,
+        "residual_syndrome_given_survival": 0.22228722645277443,
+        "average_fidelity_given_survival": 0.8661251565993474,
+        "unconditional_average_fidelity": 0.09326483104976822,
+        "unconditional_strict_success": 0.08319998099608807
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.16741991958720914,
+        "strict_success_given_survival": 0.8189808136819474,
+        "residual_syndrome_given_survival": 0.1781406878194322,
+        "average_fidelity_given_survival": 0.8883867202751938,
+        "unconditional_average_fidelity": 0.09566196841416867,
+        "unconditional_strict_success": 0.08818830239378604
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044266,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.2007,
+          "logical_error_mc_se": 0.0028321326769768394,
+          "strict_success": 0.77315,
+          "strict_mc_se": 0.002961326370902066
+        },
+        "circuit_aware": {
+          "logical_error": 0.1668,
+          "logical_error_mc_se": 0.0026360743540348023,
+          "strict_success": 0.81895,
+          "strict_mc_se": 0.0027227825610944404
+        }
+      }
+    },
+    "extra_gate_loss": {
+      "config": {
+        "code": "five",
+        "layout": "active_only",
+        "h_s": 0.002,
+        "ms_s": 0.02843838720029918,
+        "local_overhead_s": 0.008,
+        "prep_s": 0.001,
+        "measure_s": 0.001,
+        "p_prep": 0.002,
+        "p_single": 0.002,
+        "p_two": 0.005,
+        "p_readout": 0.01,
+        "nuclear_decay_s_inv": 0.0004951051289713895,
+        "pure_dephasing_s_inv": 0.1,
+        "control_loss_s_inv": 1.6666666666666667,
+        "storage_loss_s_inv": 0.0,
+        "gate_loss_probability": 0.01
+      },
+      "elapsed_s": 0.6070141952047869,
+      "control_ion_seconds": 1.1900283904095739,
+      "storage_ion_seconds": 2.452056780819148,
+      "syndrome_checks": 4,
+      "two_ion_gates": 16,
+      "single_h_gates": 8,
+      "peak_ions": 6,
+      "assumed_survival_probability": 0.11716336636961469,
+      "assumed_abort_probability": 0.8828366336303853,
+      "minimum": {
+        "logical_error_given_survival": 0.20081226510097883,
+        "strict_success_given_survival": 0.7726556276164357,
+        "residual_syndrome_given_survival": 0.22228722645277443,
+        "average_fidelity_given_survival": 0.8661251565993474,
+        "unconditional_average_fidelity": 0.10147813904458923,
+        "unconditional_strict_success": 0.09052693437596904
+      },
+      "circuit_aware": {
+        "logical_error_given_survival": 0.16741991958720914,
+        "strict_success_given_survival": 0.8189808136819474,
+        "residual_syndrome_given_survival": 0.1781406878194322,
+        "average_fidelity_given_survival": 0.8883867202751938,
+        "unconditional_average_fidelity": 0.10408637878550293,
+        "unconditional_strict_success": 0.09595454912310315
+      },
+      "perfect_final_syndrome_min_weight_success": 0.9705548077044266,
+      "single_fault_locations_and_types": 272,
+      "single_fault_multi_data_count": 96,
+      "single_fault_uncorrectable_count": 48,
+      "monte_carlo": {
+        "minimum": {
+          "logical_error": 0.2007,
+          "logical_error_mc_se": 0.0028321326769768394,
+          "strict_success": 0.77315,
+          "strict_mc_se": 0.002961326370902066
+        },
+        "circuit_aware": {
+          "logical_error": 0.1668,
+          "logical_error_mc_se": 0.0026360743540348023,
+          "strict_success": 0.81895,
+          "strict_mc_se": 0.0027227825610944404
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1340 @@
+{
+  "events": [
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.0,
+      "end_s": 6.0599999999999996e-05,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 0,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.0,
+      "end_s": 0.0041212,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 0,
+      "zone": "C0"
+    },
+    {
+      "kind": "H",
+      "ions": [
+        0
+      ],
+      "start_s": 6.0599999999999996e-05,
+      "end_s": 0.0040606,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 0,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.0040606,
+      "end_s": 0.0041212,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 0,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.0041212,
+      "end_s": 0.0041818,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 0,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.0041212,
+      "end_s": 0.008242399999999999,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 0,
+      "zone": "C0"
+    },
+    {
+      "kind": "H",
+      "ions": [
+        1
+      ],
+      "start_s": 0.0041818,
+      "end_s": 0.0081818,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 0,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.0081818,
+      "end_s": 0.008242399999999999,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 0,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.008242399999999999,
+      "end_s": 0.008302999999999998,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 1,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.008242399999999999,
+      "end_s": 0.038245018491236286,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 1,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.008302999999999998,
+      "end_s": 0.008363599999999997,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 1,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "merge",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.008363599999999997,
+      "end_s": 0.008463599999999996,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 1,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.008463599999999996,
+      "end_s": 0.008524199999999996,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:K0",
+        "edge:C0-J0",
+        "edge:J0-K0"
+      ],
+      "layer": 1,
+      "origin": "C0",
+      "destination": "K0",
+      "route": [
+        "C0",
+        "J0",
+        "K0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "cool",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.008524199999999996,
+      "end_s": 0.009524199999999997,
+      "resources": [
+        "node:K0",
+        "cooler:K0"
+      ],
+      "layer": 1,
+      "zone": "K0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.009524199999999997,
+      "end_s": 0.009584799999999996,
+      "resources": [
+        "node:K0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-K0",
+        "edge:C0-J0"
+      ],
+      "layer": 1,
+      "origin": "K0",
+      "destination": "C0",
+      "route": [
+        "K0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "MS",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.009584799999999996,
+      "end_s": 0.03802381849123628,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 1,
+      "zone": "C0"
+    },
+    {
+      "kind": "split",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.03802381849123628,
+      "end_s": 0.038123818491236285,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 1,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.038123818491236285,
+      "end_s": 0.038184418491236286,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 1,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.038184418491236286,
+      "end_s": 0.038245018491236286,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 1,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.038245018491236286,
+      "end_s": 0.03830561849123629,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 2,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.038245018491236286,
+      "end_s": 0.06824763698247256,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 2,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.03830561849123629,
+      "end_s": 0.03836621849123629,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 2,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "merge",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.03836621849123629,
+      "end_s": 0.03846621849123629,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 2,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.03846621849123629,
+      "end_s": 0.03852681849123629,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:K0",
+        "edge:C0-J0",
+        "edge:J0-K0"
+      ],
+      "layer": 2,
+      "origin": "C0",
+      "destination": "K0",
+      "route": [
+        "C0",
+        "J0",
+        "K0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "cool",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.03852681849123629,
+      "end_s": 0.03952681849123629,
+      "resources": [
+        "node:K0",
+        "cooler:K0"
+      ],
+      "layer": 2,
+      "zone": "K0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.03952681849123629,
+      "end_s": 0.039587418491236294,
+      "resources": [
+        "node:K0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-K0",
+        "edge:C0-J0"
+      ],
+      "layer": 2,
+      "origin": "K0",
+      "destination": "C0",
+      "route": [
+        "K0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "MS",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.039587418491236294,
+      "end_s": 0.06802643698247257,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 2,
+      "zone": "C0"
+    },
+    {
+      "kind": "split",
+      "ions": [
+        1,
+        0
+      ],
+      "start_s": 0.06802643698247257,
+      "end_s": 0.06812643698247257,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 2,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.06812643698247257,
+      "end_s": 0.06818703698247257,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 2,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.06818703698247257,
+      "end_s": 0.06824763698247256,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 2,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.06824763698247256,
+      "end_s": 0.06830823698247256,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 3,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.06824763698247256,
+      "end_s": 0.09825025547370882,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 3,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.06830823698247256,
+      "end_s": 0.06836883698247255,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 3,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "merge",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.06836883698247255,
+      "end_s": 0.06846883698247255,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 3,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.06846883698247255,
+      "end_s": 0.06852943698247255,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:K0",
+        "edge:C0-J0",
+        "edge:J0-K0"
+      ],
+      "layer": 3,
+      "origin": "C0",
+      "destination": "K0",
+      "route": [
+        "C0",
+        "J0",
+        "K0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "cool",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.06852943698247255,
+      "end_s": 0.06952943698247255,
+      "resources": [
+        "node:K0",
+        "cooler:K0"
+      ],
+      "layer": 3,
+      "zone": "K0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.06952943698247255,
+      "end_s": 0.06959003698247254,
+      "resources": [
+        "node:K0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-K0",
+        "edge:C0-J0"
+      ],
+      "layer": 3,
+      "origin": "K0",
+      "destination": "C0",
+      "route": [
+        "K0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "MS",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.06959003698247254,
+      "end_s": 0.09802905547370883,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 3,
+      "zone": "C0"
+    },
+    {
+      "kind": "split",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.09802905547370883,
+      "end_s": 0.09812905547370883,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 3,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.09812905547370883,
+      "end_s": 0.09818965547370882,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 3,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.09818965547370882,
+      "end_s": 0.09825025547370882,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 3,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.09825025547370882,
+      "end_s": 0.09831085547370881,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 4,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.09825025547370882,
+      "end_s": 0.12825287396494506,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 4,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.09831085547370881,
+      "end_s": 0.0983714554737088,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 4,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "merge",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.0983714554737088,
+      "end_s": 0.09847145547370881,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 4,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.09847145547370881,
+      "end_s": 0.0985320554737088,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:K0",
+        "edge:C0-J0",
+        "edge:J0-K0"
+      ],
+      "layer": 4,
+      "origin": "C0",
+      "destination": "K0",
+      "route": [
+        "C0",
+        "J0",
+        "K0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "cool",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.0985320554737088,
+      "end_s": 0.0995320554737088,
+      "resources": [
+        "node:K0",
+        "cooler:K0"
+      ],
+      "layer": 4,
+      "zone": "K0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.0995320554737088,
+      "end_s": 0.0995926554737088,
+      "resources": [
+        "node:K0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-K0",
+        "edge:C0-J0"
+      ],
+      "layer": 4,
+      "origin": "K0",
+      "destination": "C0",
+      "route": [
+        "K0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "MS",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.0995926554737088,
+      "end_s": 0.12803167396494508,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 4,
+      "zone": "C0"
+    },
+    {
+      "kind": "split",
+      "ions": [
+        0,
+        1
+      ],
+      "start_s": 0.12803167396494508,
+      "end_s": 0.12813167396494507,
+      "resources": [
+        "node:C0"
+      ],
+      "layer": 4,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.12813167396494507,
+      "end_s": 0.12819227396494506,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 4,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.12819227396494506,
+      "end_s": 0.12825287396494506,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 4,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.12825287396494506,
+      "end_s": 0.12831347396494505,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 5,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.12825287396494506,
+      "end_s": 0.13237407396494505,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 5,
+      "zone": "C0"
+    },
+    {
+      "kind": "H",
+      "ions": [
+        0
+      ],
+      "start_s": 0.12831347396494505,
+      "end_s": 0.13231347396494506,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 5,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.13231347396494506,
+      "end_s": 0.13237407396494505,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 5,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13237407396494505,
+      "end_s": 0.13243467396494504,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:C0",
+        "edge:J0-S0",
+        "edge:C0-J0"
+      ],
+      "layer": 5,
+      "origin": "S0",
+      "destination": "C0",
+      "route": [
+        "S0",
+        "J0",
+        "C0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.13237407396494505,
+      "end_s": 0.13649527396494504,
+      "resources": [
+        "lease:C0"
+      ],
+      "layer": 5,
+      "zone": "C0"
+    },
+    {
+      "kind": "H",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13243467396494504,
+      "end_s": 0.13643467396494505,
+      "resources": [
+        "node:C0",
+        "laser:0"
+      ],
+      "layer": 5,
+      "zone": "C0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13643467396494505,
+      "end_s": 0.13649527396494504,
+      "resources": [
+        "node:C0",
+        "node:J0",
+        "node:S0",
+        "edge:C0-J0",
+        "edge:J0-S0"
+      ],
+      "layer": 5,
+      "origin": "C0",
+      "destination": "S0",
+      "route": [
+        "C0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.13649527396494504,
+      "end_s": 0.13655587396494503,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:M0",
+        "edge:J0-S0",
+        "edge:J0-M0"
+      ],
+      "layer": 6,
+      "origin": "S0",
+      "destination": "M0",
+      "route": [
+        "S0",
+        "J0",
+        "M0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.13649527396494504,
+      "end_s": 0.13761647396494503,
+      "resources": [
+        "lease:M0"
+      ],
+      "layer": 6,
+      "zone": "M0"
+    },
+    {
+      "kind": "readout",
+      "ions": [
+        0
+      ],
+      "start_s": 0.13655587396494503,
+      "end_s": 0.13755587396494504,
+      "resources": [
+        "node:M0",
+        "detector:0"
+      ],
+      "layer": 6,
+      "zone": "M0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        0
+      ],
+      "start_s": 0.13755587396494504,
+      "end_s": 0.13761647396494503,
+      "resources": [
+        "node:M0",
+        "node:J0",
+        "node:S0",
+        "edge:J0-M0",
+        "edge:J0-S0"
+      ],
+      "layer": 6,
+      "origin": "M0",
+      "destination": "S0",
+      "route": [
+        "M0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13761647396494503,
+      "end_s": 0.13767707396494502,
+      "resources": [
+        "node:S0",
+        "node:J0",
+        "node:M0",
+        "edge:J0-S0",
+        "edge:J0-M0"
+      ],
+      "layer": 6,
+      "origin": "S0",
+      "destination": "M0",
+      "route": [
+        "S0",
+        "J0",
+        "M0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    },
+    {
+      "kind": "lease",
+      "ions": [],
+      "start_s": 0.13761647396494503,
+      "end_s": 0.13873767396494502,
+      "resources": [
+        "lease:M0"
+      ],
+      "layer": 6,
+      "zone": "M0"
+    },
+    {
+      "kind": "readout",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13767707396494502,
+      "end_s": 0.13867707396494502,
+      "resources": [
+        "node:M0",
+        "detector:0"
+      ],
+      "layer": 6,
+      "zone": "M0"
+    },
+    {
+      "kind": "move",
+      "ions": [
+        1
+      ],
+      "start_s": 0.13867707396494502,
+      "end_s": 0.13873767396494502,
+      "resources": [
+        "node:M0",
+        "node:J0",
+        "node:S0",
+        "edge:J0-M0",
+        "edge:J0-S0"
+      ],
+      "layer": 6,
+      "origin": "M0",
+      "destination": "S0",
+      "route": [
+        "M0",
+        "J0",
+        "S0"
+      ],
+      "edges": 2,
+      "junctions": 1
+    }
+  ],
+  "gate_finish_s": 0.13649527396494504,
+  "makespan_s": 0.13873767396494502
+}
