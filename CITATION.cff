@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the Git commit, experiments, and configurations used."
+title: "Thorium-229 nuclear qubits in a QCCD"
+type: software
+authors:
+  - name: "Thorium-229 QCCD project contributors"
+version: "0.1.1"
