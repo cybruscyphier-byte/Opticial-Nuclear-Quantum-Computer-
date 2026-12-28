@@ -1,0 +1,725 @@
+panel,series,x_name,x,y_name,y
+1,Magnitude,beam_angle_deg,0.0,keff_Mrad_m,42.34554754311498
+1,Magnitude,beam_angle_deg,1.0,keff_Mrad_m,42.343951436587005
+1,Magnitude,beam_angle_deg,2.0,keff_Mrad_m,42.339163242235514
+1,Magnitude,beam_angle_deg,3.0,keff_Mrad_m,42.331183335751334
+1,Magnitude,beam_angle_deg,4.0,keff_Mrad_m,42.3200123432642
+1,Magnitude,beam_angle_deg,5.0,keff_Mrad_m,42.305651141310335
+1,Magnitude,beam_angle_deg,6.0,keff_Mrad_m,42.28810085678703
+1,Magnitude,beam_angle_deg,7.0,keff_Mrad_m,42.267362866894416
+1,Magnitude,beam_angle_deg,8.0,keff_Mrad_m,42.24343879906429
+1,Magnitude,beam_angle_deg,9.0,keff_Mrad_m,42.216330530876256
+1,Magnitude,beam_angle_deg,10.0,keff_Mrad_m,42.18604018996103
+1,Magnitude,beam_angle_deg,11.0,keff_Mrad_m,42.152570153891226
+1,Magnitude,beam_angle_deg,12.0,keff_Mrad_m,42.11592305005954
+1,Magnitude,beam_angle_deg,13.0,keff_Mrad_m,42.076101755544535
+1,Magnitude,beam_angle_deg,14.0,keff_Mrad_m,42.03310939696408
+1,Magnitude,beam_angle_deg,15.0,keff_Mrad_m,41.98694935031668
+1,Magnitude,beam_angle_deg,16.0,keff_Mrad_m,41.93762524081071
+1,Magnitude,beam_angle_deg,17.0,keff_Mrad_m,41.88514094268182
+1,Magnitude,beam_angle_deg,18.0,keff_Mrad_m,41.82950057899863
+1,Magnitude,beam_angle_deg,19.0,keff_Mrad_m,41.77070852145692
+1,Magnitude,beam_angle_deg,20.0,keff_Mrad_m,41.708769390162495
+1,Magnitude,beam_angle_deg,21.0,keff_Mrad_m,41.64368805340298
+1,Magnitude,beam_angle_deg,22.0,keff_Mrad_m,41.575469627408765
+1,Magnitude,beam_angle_deg,23.0,keff_Mrad_m,41.50411947610327
+1,Magnitude,beam_angle_deg,24.0,keff_Mrad_m,41.42964321084294
+1,Magnitude,beam_angle_deg,25.0,keff_Mrad_m,41.352046690147155
+1,Magnitude,beam_angle_deg,26.0,keff_Mrad_m,41.27133601941838
+1,Magnitude,beam_angle_deg,27.0,keff_Mrad_m,41.187517550652835
+1,Magnitude,beam_angle_deg,28.0,keff_Mrad_m,41.10059788214209
+1,Magnitude,beam_angle_deg,29.0,keff_Mrad_m,41.010583858165965
+1,Magnitude,beam_angle_deg,30.0,keff_Mrad_m,40.917482568677
+1,Magnitude,beam_angle_deg,31.0,keff_Mrad_m,40.82130134897701
+1,Magnitude,beam_angle_deg,32.0,keff_Mrad_m,40.72204777938608
+1,Magnitude,beam_angle_deg,33.0,keff_Mrad_m,40.61972968490462
+1,Magnitude,beam_angle_deg,34.0,keff_Mrad_m,40.51435513486864
+1,Magnitude,beam_angle_deg,35.0,keff_Mrad_m,40.40593244259913
+1,Magnitude,beam_angle_deg,36.0,keff_Mrad_m,40.29447016504584
+1,Magnitude,beam_angle_deg,37.0,keff_Mrad_m,40.17997710242603
+1,Magnitude,beam_angle_deg,38.0,keff_Mrad_m,40.06246229785904
+1,Magnitude,beam_angle_deg,39.0,keff_Mrad_m,39.94193503699696
+1,Magnitude,beam_angle_deg,40.0,keff_Mrad_m,39.818404847652374
+1,Magnitude,beam_angle_deg,41.0,keff_Mrad_m,39.691881499423765
+1,Magnitude,beam_angle_deg,42.0,keff_Mrad_m,39.562375003319296
+1,Magnitude,beam_angle_deg,43.0,keff_Mrad_m,39.42989561137992
+1,Magnitude,beam_angle_deg,44.0,keff_Mrad_m,39.2944538163025
+1,Magnitude,beam_angle_deg,45.0,keff_Mrad_m,39.15606035106394
+1,Magnitude,beam_angle_deg,46.0,keff_Mrad_m,39.01472618854727
+1,Magnitude,beam_angle_deg,47.0,keff_Mrad_m,38.87046254117059
+1,Magnitude,beam_angle_deg,48.0,keff_Mrad_m,38.723280860520134
+1,Magnitude,beam_angle_deg,49.0,keff_Mrad_m,38.57319283698835
+1,Magnitude,beam_angle_deg,50.0,keff_Mrad_m,38.42021039941839
+1,Magnitude,beam_angle_deg,51.0,keff_Mrad_m,38.26434571475615
+1,Magnitude,beam_angle_deg,52.0,keff_Mrad_m,38.105611187711325
+1,Magnitude,beam_angle_deg,53.0,keff_Mrad_m,37.944019460428706
+1,Magnitude,beam_angle_deg,54.0,keff_Mrad_m,37.77958341217144
+1,Magnitude,beam_angle_deg,55.0,keff_Mrad_m,37.61231615901783
+1,Magnitude,beam_angle_deg,56.0,keff_Mrad_m,37.44223105357324
+1,Magnitude,beam_angle_deg,57.0,keff_Mrad_m,37.26934168469903
+1,Magnitude,beam_angle_deg,58.0,keff_Mrad_m,37.09366187726052
+1,Magnitude,beam_angle_deg,59.0,keff_Mrad_m,36.91520569189585
+1,Magnitude,beam_angle_deg,60.0,keff_Mrad_m,36.73398742480806
+1,Magnitude,beam_angle_deg,61.0,keff_Mrad_m,36.55002160758268
+1,Magnitude,beam_angle_deg,62.0,keff_Mrad_m,36.36332300703331
+1,Magnitude,beam_angle_deg,63.0,keff_Mrad_m,36.17390662507781
+1,Magnitude,beam_angle_deg,64.0,keff_Mrad_m,35.98178769864795
+1,Magnitude,beam_angle_deg,65.0,keff_Mrad_m,35.786981699635426
+1,Magnitude,beam_angle_deg,66.0,keff_Mrad_m,35.58950433487764
+1,Magnitude,beam_angle_deg,67.0,keff_Mrad_m,35.3893715461865
+1,Magnitude,beam_angle_deg,68.0,keff_Mrad_m,35.18659951042387
+1,Magnitude,beam_angle_deg,69.0,keff_Mrad_m,34.98120463962782
+1,Magnitude,beam_angle_deg,70.0,keff_Mrad_m,34.77320358119356
+1,Magnitude,beam_angle_deg,71.0,keff_Mrad_m,34.5626132181138
+1,Magnitude,beam_angle_deg,72.0,keff_Mrad_m,34.349450669283115
+1,Magnitude,beam_angle_deg,73.0,keff_Mrad_m,34.13373328987168
+1,Magnitude,beam_angle_deg,74.0,keff_Mrad_m,33.915478671773684
+1,Magnitude,beam_angle_deg,75.0,keff_Mrad_m,33.69470464413657
+1,Magnitude,beam_angle_deg,76.0,keff_Mrad_m,33.471429273977165
+1,Magnitude,beam_angle_deg,77.0,keff_Mrad_m,33.245670866891906
+1,Magnitude,beam_angle_deg,78.0,keff_Mrad_m,33.01744796786822
+1,Magnitude,beam_angle_deg,79.0,keff_Mrad_m,32.78677936220508
+1,Magnitude,beam_angle_deg,80.0,keff_Mrad_m,32.55368407655133
+1,Magnitude,beam_angle_deg,81.0,keff_Mrad_m,32.318181380070804
+1,Magnitude,beam_angle_deg,82.0,keff_Mrad_m,32.08029078574435
+1,Magnitude,beam_angle_deg,83.0,keff_Mrad_m,31.84003205181924
+1,Magnitude,beam_angle_deg,84.0,keff_Mrad_m,31.59742518341767
+1,Magnitude,beam_angle_deg,85.0,keff_Mrad_m,31.35249043431681
+1,Magnitude,beam_angle_deg,86.0,keff_Mrad_m,31.105248308913822
+1,Magnitude,beam_angle_deg,87.0,keff_Mrad_m,30.855719564390583
+1,Magnitude,beam_angle_deg,88.0,keff_Mrad_m,30.603925213093856
+1,Magnitude,beam_angle_deg,89.0,keff_Mrad_m,30.349886525148218
+1,Magnitude,beam_angle_deg,90.0,keff_Mrad_m,30.093625031320204
+1,Magnitude,beam_angle_deg,91.0,keff_Mrad_m,29.835162526154114
+1,Magnitude,beam_angle_deg,92.0,keff_Mrad_m,29.574521071401346
+1,Magnitude,beam_angle_deg,93.0,keff_Mrad_m,29.31172299976732
+1,Magnitude,beam_angle_deg,94.0,keff_Mrad_m,29.04679091900201
+1,Magnitude,beam_angle_deg,95.0,keff_Mrad_m,28.77974771636257
+1,Magnitude,beam_angle_deg,96.0,keff_Mrad_m,28.51061656347906
+1,Magnitude,beam_angle_deg,97.0,keff_Mrad_m,28.239420921657153
+1,Magnitude,beam_angle_deg,98.0,keff_Mrad_m,27.966184547654876
+1,Magnitude,beam_angle_deg,99.0,keff_Mrad_m,27.69093149997394
+1,Magnitude,beam_angle_deg,100.0,keff_Mrad_m,27.413686145710006
+1,Magnitude,beam_angle_deg,101.0,keff_Mrad_m,27.134473168010597
+1,Magnitude,beam_angle_deg,102.0,keff_Mrad_m,26.853317574194044
+1,Magnitude,beam_angle_deg,103.0,keff_Mrad_m,26.570244704588223
+1,Magnitude,beam_angle_deg,104.0,keff_Mrad_m,26.285280242153558
+1,Magnitude,beam_angle_deg,105.0,keff_Mrad_m,25.99845022296147
+1,Magnitude,beam_angle_deg,106.0,keff_Mrad_m,25.70978104760653
+1,Magnitude,beam_angle_deg,107.0,keff_Mrad_m,25.41929949363889
+1,Magnitude,beam_angle_deg,108.0,keff_Mrad_m,25.127032729112482
+1,Magnitude,beam_angle_deg,109.0,keff_Mrad_m,24.83300832735473
+1,Magnitude,beam_angle_deg,110.0,keff_Mrad_m,24.53725428307477
+1,Magnitude,beam_angle_deg,111.0,keff_Mrad_m,24.239799029940098
+1,Magnitude,beam_angle_deg,112.0,keff_Mrad_m,23.940671459765756
+1,Magnitude,beam_angle_deg,113.0,keff_Mrad_m,23.639900943476253
+1,Magnitude,beam_angle_deg,114.0,keff_Mrad_m,23.337517354018814
+1,Magnitude,beam_angle_deg,115.0,keff_Mrad_m,23.033551091426688
+1,Magnitude,beam_angle_deg,116.0,keff_Mrad_m,22.728033110254643
+1,Magnitude,beam_angle_deg,117.0,keff_Mrad_m,22.420994949634938
+1,Magnitude,beam_angle_deg,118.0,keff_Mrad_m,22.112468766231547
+1,Magnitude,beam_angle_deg,119.0,keff_Mrad_m,21.8024873704044
+1,Magnitude,beam_angle_deg,120.0,keff_Mrad_m,21.49108426593334
+1,Magnitude,beam_angle_deg,121.0,keff_Mrad_m,21.17829369369553
+1,Magnitude,beam_angle_deg,122.0,keff_Mrad_m,20.864150679739478
+1,Magnitude,beam_angle_deg,123.0,keff_Mrad_m,20.548691088255705
+1,Magnitude,beam_angle_deg,124.0,keff_Mrad_m,20.23195168000953
+1,Magnitude,beam_angle_deg,125.0,keff_Mrad_m,19.913970176875583
+1,Magnitude,beam_angle_deg,126.0,keff_Mrad_m,19.594785333199866
+1,Magnitude,beam_angle_deg,127.0,keff_Mrad_m,19.274437014813472
+1,Magnitude,beam_angle_deg,128.0,keff_Mrad_m,18.952966286636318
+1,Magnitude,beam_angle_deg,129.0,keff_Mrad_m,18.63041550994036
+1,Magnitude,beam_angle_deg,130.0,keff_Mrad_m,18.306828450494304
+1,Magnitude,beam_angle_deg,131.0,keff_Mrad_m,17.982250398988313
+1,Magnitude,beam_angle_deg,132.0,keff_Mrad_m,17.656728305342394
+1,Magnitude,beam_angle_deg,133.0,keff_Mrad_m,17.330310928741525
+1,Magnitude,beam_angle_deg,134.0,keff_Mrad_m,17.003049005519212
+1,Magnitude,beam_angle_deg,135.0,keff_Mrad_m,16.674995437337973
+1,Magnitude,beam_angle_deg,136.0,keff_Mrad_m,16.34620550249733
+1,Magnitude,beam_angle_deg,137.0,keff_Mrad_m,16.01673709364946
+1,Magnitude,beam_angle_deg,138.0,keff_Mrad_m,15.686650985731172
+1,Magnitude,beam_angle_deg,139.0,keff_Mrad_m,15.356011138544586
+1,Magnitude,beam_angle_deg,140.0,keff_Mrad_m,15.024885039156128
+1,Magnitude,beam_angle_deg,141.0,keff_Mrad_m,14.693344090155877
+1,Magnitude,beam_angle_deg,142.0,keff_Mrad_m,14.361464050855922
+1,Magnitude,beam_angle_deg,143.0,keff_Mrad_m,14.02932553973725
+1,Magnitude,beam_angle_deg,144.0,keff_Mrad_m,13.697014607922245
+1,Magnitude,beam_angle_deg,145.0,keff_Mrad_m,13.364623395199684
+1,Magnitude,beam_angle_deg,146.0,keff_Mrad_m,13.032250882220898
+1,Magnitude,beam_angle_deg,147.0,keff_Mrad_m,12.700003754986955
+1,Magnitude,beam_angle_deg,148.0,keff_Mrad_m,12.367997400743622
+1,Magnitude,beam_angle_deg,149.0,keff_Mrad_m,12.036357057989441
+1,Magnitude,beam_angle_deg,150.0,keff_Mrad_m,11.70521914760324
+1,Magnitude,beam_angle_deg,151.0,keff_Mrad_m,11.374732817246345
+1,Magnitude,beam_angle_deg,152.0,keff_Mrad_m,11.045061737349467
+1,Magnitude,beam_angle_deg,153.0,keff_Mrad_m,10.716386194331989
+1,Magnitude,beam_angle_deg,154.0,keff_Mrad_m,10.388905535409542
+1,Magnitude,beam_angle_deg,155.0,keff_Mrad_m,10.062841029614535
+1,Magnitude,beam_angle_deg,156.0,keff_Mrad_m,9.738439221644304
+1,Magnitude,beam_angle_deg,157.0,keff_Mrad_m,9.415975868955359
+1,Magnitude,beam_angle_deg,158.0,keff_Mrad_m,9.095760568078695
+1,Magnitude,beam_angle_deg,159.0,keff_Mrad_m,8.778142193099026
+1,Magnitude,beam_angle_deg,160.0,keff_Mrad_m,8.463515286785281
+1,Magnitude,beam_angle_deg,161.0,keff_Mrad_m,8.152327561309738
+1,Magnitude,beam_angle_deg,162.0,keff_Mrad_m,7.845088677826227
+1,Magnitude,beam_angle_deg,163.0,keff_Mrad_m,7.542380477215607
+1,Magnitude,beam_angle_deg,164.0,keff_Mrad_m,7.244868819566051
+1,Magnitude,beam_angle_deg,165.0,keff_Mrad_m,6.953317144021676
+1,Magnitude,beam_angle_deg,166.0,keff_Mrad_m,6.668601763057511
+1,Magnitude,beam_angle_deg,167.0,keff_Mrad_m,6.391728726132411
+1,Magnitude,beam_angle_deg,168.0,keff_Mrad_m,6.1238517856711105
+1,Magnitude,beam_angle_deg,169.0,keff_Mrad_m,5.866290520651242
+1,Magnitude,beam_angle_deg,170.0,keff_Mrad_m,5.6205469611414935
+1,Magnitude,beam_angle_deg,171.0,keff_Mrad_m,5.388318064035311
+1,Magnitude,beam_angle_deg,172.0,keff_Mrad_m,5.171500119028653
+1,Magnitude,beam_angle_deg,173.0,keff_Mrad_m,4.9721797362604585
+1,Magnitude,beam_angle_deg,174.0,keff_Mrad_m,4.792604821765718
+1,Magnitude,beam_angle_deg,175.0,keff_Mrad_m,4.6351285377162545
+1,Magnitude,beam_angle_deg,176.0,keff_Mrad_m,4.502120646691915
+1,Magnitude,beam_angle_deg,177.0,keff_Mrad_m,4.3958449070017105
+1,Magnitude,beam_angle_deg,178.0,keff_Mrad_m,4.318308812340457
+1,Magnitude,beam_angle_deg,179.0,keff_Mrad_m,4.271101940643099
+1,Magnitude,beam_angle_deg,180.0,keff_Mrad_m,4.25524832708887
+2,Mode angle 0°,beam_angle_deg,0.0,eta,0.19891614139893524
+2,Mode angle 0°,beam_angle_deg,1.0,eta,0.19890864376647496
+2,Mode angle 0°,beam_angle_deg,2.0,eta,0.19888615145736743
+2,Mode angle 0°,beam_angle_deg,3.0,eta,0.19884866623640196
+2,Mode angle 0°,beam_angle_deg,4.0,eta,0.1987961910447924
+2,Mode angle 0°,beam_angle_deg,5.0,eta,0.19872873000002483
+2,Mode angle 0°,beam_angle_deg,6.0,eta,0.19864628839564424
+2,Mode angle 0°,beam_angle_deg,7.0,eta,0.19854887270098098
+2,Mode angle 0°,beam_angle_deg,8.0,eta,0.19843649056081644
+2,Mode angle 0°,beam_angle_deg,9.0,eta,0.19830915079498906
+2,Mode angle 0°,beam_angle_deg,10.0,eta,0.19816686339794026
+2,Mode angle 0°,beam_angle_deg,11.0,eta,0.19800963953820133
+2,Mode angle 0°,beam_angle_deg,12.0,eta,0.19783749155782102
+2,Mode angle 0°,beam_angle_deg,13.0,eta,0.19765043297173543
+2,Mode angle 0°,beam_angle_deg,14.0,eta,0.19744847846707927
+2,Mode angle 0°,beam_angle_deg,15.0,eta,0.19723164390244063
+2,Mode angle 0°,beam_angle_deg,16.0,eta,0.1969999463070588
+2,Mode angle 0°,beam_angle_deg,17.0,eta,0.19675340387996657
+2,Mode angle 0°,beam_angle_deg,18.0,eta,0.19649203598907736
+2,Mode angle 0°,beam_angle_deg,19.0,eta,0.19621586317021855
+2,Mode angle 0°,beam_angle_deg,20.0,eta,0.19592490712611157
+2,Mode angle 0°,beam_angle_deg,21.0,eta,0.19561919072529974
+2,Mode angle 0°,beam_angle_deg,22.0,eta,0.19529873800102543
+2,Mode angle 0°,beam_angle_deg,23.0,eta,0.19496357415005694
+2,Mode angle 0°,beam_angle_deg,24.0,eta,0.1946137255314671
+2,Mode angle 0°,beam_angle_deg,25.0,eta,0.1942492196653646
+2,Mode angle 0°,beam_angle_deg,26.0,eta,0.1938700852315793
+2,Mode angle 0°,beam_angle_deg,27.0,eta,0.1934763520683032
+2,Mode angle 0°,beam_angle_deg,28.0,eta,0.19306805117068868
+2,Mode angle 0°,beam_angle_deg,29.0,eta,0.19264521468940593
+2,Mode angle 0°,beam_angle_deg,30.0,eta,0.19220787592916075
+2,Mode angle 0°,beam_angle_deg,31.0,eta,0.19175606934717507
+2,Mode angle 0°,beam_angle_deg,32.0,eta,0.19128983055163237
+2,Mode angle 0°,beam_angle_deg,33.0,eta,0.19080919630008986
+2,Mode angle 0°,beam_angle_deg,34.0,eta,0.19031420449785927
+2,Mode angle 0°,beam_angle_deg,35.0,eta,0.18980489419636004
+2,Mode angle 0°,beam_angle_deg,36.0,eta,0.18928130559144557
+2,Mode angle 0°,beam_angle_deg,37.0,eta,0.18874348002170674
+2,Mode angle 0°,beam_angle_deg,38.0,eta,0.18819145996675493
+2,Mode angle 0°,beam_angle_deg,39.0,eta,0.18762528904548728
+2,Mode angle 0°,beam_angle_deg,40.0,eta,0.18704501201433812
+2,Mode angle 0°,beam_angle_deg,41.0,eta,0.18645067476551913
+2,Mode angle 0°,beam_angle_deg,42.0,eta,0.1858423243252522
+2,Mode angle 0°,beam_angle_deg,43.0,eta,0.18522000885199907
+2,Mode angle 0°,beam_angle_deg,44.0,eta,0.1845837776346907
+2,Mode angle 0°,beam_angle_deg,45.0,eta,0.18393368109096192
+2,Mode angle 0°,beam_angle_deg,46.0,eta,0.1832697707653948
+2,Mode angle 0°,beam_angle_deg,47.0,eta,0.18259209932777581
+2,Mode angle 0°,beam_angle_deg,48.0,eta,0.18190072057137197
+2,Mode angle 0°,beam_angle_deg,49.0,eta,0.1811956894112308
+2,Mode angle 0°,beam_angle_deg,50.0,eta,0.1804770618825104
+2,Mode angle 0°,beam_angle_deg,51.0,eta,0.17974489513884495
+2,Mode angle 0°,beam_angle_deg,52.0,eta,0.1789992474507523
+2,Mode angle 0°,beam_angle_deg,53.0,eta,0.17824017820409016
+2,Mode angle 0°,beam_angle_deg,54.0,eta,0.17746774789856815
+2,Mode angle 0°,beam_angle_deg,55.0,eta,0.17668201814632353
+2,Mode angle 0°,beam_angle_deg,56.0,eta,0.17588305167056778
+2,Mode angle 0°,beam_angle_deg,57.0,eta,0.17507091230431354
+2,Mode angle 0°,beam_angle_deg,58.0,eta,0.1742456649891904
+2,Mode angle 0°,beam_angle_deg,59.0,eta,0.17340737577435922
+2,Mode angle 0°,beam_angle_deg,60.0,eta,0.17255611181553562
+2,Mode angle 0°,beam_angle_deg,61.0,eta,0.17169194137413288
+2,Mode angle 0°,beam_angle_deg,62.0,eta,0.17081493381653667
+2,Mode angle 0°,beam_angle_deg,63.0,eta,0.16992515961352342
+2,Mode angle 0°,beam_angle_deg,64.0,eta,0.1690226903398359
+2,Mode angle 0°,beam_angle_deg,65.0,eta,0.1681075986739298
+2,Mode angle 0°,beam_angle_deg,66.0,eta,0.16717995839790661
+2,Mode angle 0°,beam_angle_deg,67.0,eta,0.16623984439764913
+2,Mode angle 0°,beam_angle_deg,68.0,eta,0.16528733266317597
+2,Mode angle 0°,beam_angle_deg,69.0,eta,0.1643225002892343
+2,Mode angle 0°,beam_angle_deg,70.0,eta,0.16334542547615014
+2,Mode angle 0°,beam_angle_deg,71.0,eta,0.16235618753095704
+2,Mode angle 0°,beam_angle_deg,72.0,eta,0.16135486686882625
+2,Mode angle 0°,beam_angle_deg,73.0,eta,0.16034154501482203
+2,Mode angle 0°,beam_angle_deg,74.0,eta,0.15931630460600815
+2,Mode angle 0°,beam_angle_deg,75.0,eta,0.15827922939393388
+2,Mode angle 0°,beam_angle_deg,76.0,eta,0.1572304042475284
+2,Mode angle 0°,beam_angle_deg,77.0,eta,0.1561699151564369
+2,Mode angle 0°,beam_angle_deg,78.0,eta,0.15509784923483208
+2,Mode angle 0°,beam_angle_deg,79.0,eta,0.15401429472573838
+2,Mode angle 0°,beam_angle_deg,80.0,eta,0.15291934100590943
+2,Mode angle 0°,beam_angle_deg,81.0,eta,0.15181307859130128
+2,Mode angle 0°,beam_angle_deg,82.0,eta,0.15069559914318842
+2,Mode angle 0°,beam_angle_deg,83.0,eta,0.14956699547497235
+2,Mode angle 0°,beam_angle_deg,84.0,eta,0.14842736155973763
+2,Mode angle 0°,beam_angle_deg,85.0,eta,0.1472767925386132
+2,Mode angle 0°,beam_angle_deg,86.0,eta,0.14611538473000332
+2,Mode angle 0°,beam_angle_deg,87.0,eta,0.14494323563975609
+2,Mode angle 0°,beam_angle_deg,88.0,eta,0.14376044397234414
+2,Mode angle 0°,beam_angle_deg,89.0,eta,0.14256710964313882
+2,Mode angle 0°,beam_angle_deg,90.0,eta,0.1413633337918644
+2,Mode angle 0°,beam_angle_deg,91.0,eta,0.14014921879732822
+2,Mode angle 0°,beam_angle_deg,92.0,eta,0.13892486829352996
+2,Mode angle 0°,beam_angle_deg,93.0,eta,0.1376903871872626
+2,Mode angle 0°,beam_angle_deg,94.0,eta,0.13644588167732746
+2,Mode angle 0°,beam_angle_deg,95.0,eta,0.13519145927549722
+2,Mode angle 0°,beam_angle_deg,96.0,eta,0.13392722882937233
+2,Mode angle 0°,beam_angle_deg,97.0,eta,0.13265330054729035
+2,Mode angle 0°,beam_angle_deg,98.0,eta,0.1313697860254618
+2,Mode angle 0°,beam_angle_deg,99.0,eta,0.13007679827752344
+2,Mode angle 0°,beam_angle_deg,100.0,eta,0.12877445176671704
+2,Mode angle 0°,beam_angle_deg,101.0,eta,0.12746286244092253
+2,Mode angle 0°,beam_angle_deg,102.0,eta,0.1261421477707964
+2,Mode angle 0°,beam_angle_deg,103.0,eta,0.12481242679129123
+2,Mode angle 0°,beam_angle_deg,104.0,eta,0.12347382014685922
+2,Mode angle 0°,beam_angle_deg,105.0,eta,0.12212645014067425
+2,Mode angle 0°,beam_angle_deg,106.0,eta,0.12077044078823991
+2,Mode angle 0°,beam_angle_deg,107.0,eta,0.11940591787579016
+2,Mode angle 0°,beam_angle_deg,108.0,eta,0.11803300902393153
+2,Mode angle 0°,beam_angle_deg,109.0,eta,0.1166518437570228
+2,Mode angle 0°,beam_angle_deg,110.0,eta,0.11526255357884291
+2,Mode angle 0°,beam_angle_deg,111.0,eta,0.11386527205515617
+2,Mode angle 0°,beam_angle_deg,112.0,eta,0.11246013490385268
+2,Mode angle 0°,beam_angle_deg,113.0,eta,0.1110472800934158
+2,Mode angle 0°,beam_angle_deg,114.0,eta,0.10962684795055612
+2,Mode angle 0°,beam_angle_deg,115.0,eta,0.10819898127794506
+2,Mode angle 0°,beam_angle_deg,116.0,eta,0.10676382548309178
+2,Mode angle 0°,beam_angle_deg,117.0,eta,0.10532152871952973
+2,Mode angle 0°,beam_angle_deg,118.0,eta,0.10387224204161732
+2,Mode angle 0°,beam_angle_deg,119.0,eta,0.10241611957441787
+2,Mode angle 0°,beam_angle_deg,120.0,eta,0.10095331870030085
+2,Mode angle 0°,beam_angle_deg,121.0,eta,0.09948400026411437
+2,Mode angle 0°,beam_angle_deg,122.0,eta,0.0980083287990106
+2,Mode angle 0°,beam_angle_deg,123.0,eta,0.09652647277527288
+2,Mode angle 0°,beam_angle_deg,124.0,eta,0.0950386048748009
+2,Mode angle 0°,beam_angle_deg,125.0,eta,0.09354490229425835
+2,Mode angle 0°,beam_angle_deg,126.0,eta,0.09204554708029279
+2,Mode angle 0°,beam_angle_deg,127.0,eta,0.0905407265006987
+2,Mode angle 0°,beam_angle_deg,128.0,eta,0.08903063345593178
+2,Mode angle 0°,beam_angle_deg,129.0,eta,0.08751546693599804
+2,Mode angle 0°,beam_angle_deg,130.0,eta,0.08599543252845848
+2,Mode angle 0°,beam_angle_deg,131.0,eta,0.0844707429841181
+2,Mode angle 0°,beam_angle_deg,132.0,eta,0.08294161884793302
+2,Mode angle 0°,beam_angle_deg,133.0,eta,0.08140828916379331
+2,Mode angle 0°,beam_angle_deg,134.0,eta,0.07987099226314757
+2,Mode angle 0°,beam_angle_deg,135.0,eta,0.07832997664897176
+2,Mode angle 0°,beam_angle_deg,136.0,eta,0.07678550198837804
+2,Mode angle 0°,beam_angle_deg,137.0,eta,0.07523784022927249
+2,Mode angle 0°,beam_angle_deg,138.0,eta,0.07368727685895247
+2,Mode angle 0°,beam_angle_deg,139.0,eta,0.07213411232546464
+2,Mode angle 0°,beam_angle_deg,140.0,eta,0.07057866364600739
+2,Mode angle 0°,beam_angle_deg,141.0,eta,0.06902126623076027
+2,Mode angle 0°,beam_angle_deg,142.0,eta,0.0674622759553917
+2,Mode angle 0°,beam_angle_deg,143.0,eta,0.06590207152127864
+2,Mode angle 0°,beam_angle_deg,144.0,eta,0.06434105714936568
+2,Mode angle 0°,beam_angle_deg,145.0,eta,0.06277966566181047
+2,Mode angle 0°,beam_angle_deg,146.0,eta,0.06121836201538832
+2,Mode angle 0°,beam_angle_deg,147.0,eta,0.059657647362378656
+2,Mode angle 0°,beam_angle_deg,148.0,eta,0.05809806372873287
+2,Mode angle 0°,beam_angle_deg,149.0,eta,0.056540199416181124
+2,Mode angle 0°,beam_angle_deg,150.0,eta,0.054984695255138834
+2,Mode angle 0°,beam_angle_deg,151.0,eta,0.05343225185946061
+2,Mode angle 0°,beam_angle_deg,152.0,eta,0.05188363806300093
+2,Mode angle 0°,beam_angle_deg,153.0,eta,0.05033970075240954
+2,Mode angle 0°,beam_angle_deg,154.0,eta,0.04880137635149563
+2,Mode angle 0°,beam_angle_deg,155.0,eta,0.04726970426073201
+2,Mode angle 0°,beam_angle_deg,156.0,eta,0.045745842611792986
+2,Mode angle 0°,beam_angle_deg,157.0,eta,0.04423108676186236
+2,Mode angle 0°,beam_angle_deg,158.0,eta,0.042726891025523565
+2,Mode angle 0°,beam_angle_deg,159.0,eta,0.041234894221750314
+2,Mode angle 0°,beam_angle_deg,160.0,eta,0.03975694969592991
+2,Mode angle 0°,beam_angle_deg,161.0,eta,0.038295160554125074
+2,Mode angle 0°,beam_angle_deg,162.0,eta,0.03685192090471372
+2,Mode angle 0°,beam_angle_deg,163.0,eta,0.03542996391681619
+2,Mode angle 0°,beam_angle_deg,164.0,eta,0.03403241743567562
+2,Mode angle 0°,beam_angle_deg,165.0,eta,0.032662867679384644
+2,Mode angle 0°,beam_angle_deg,166.0,eta,0.031325431082995
+2,Mode angle 0°,beam_angle_deg,167.0,eta,0.030024833514703538
+2,Mode angle 0°,beam_angle_deg,168.0,eta,0.02876649467017541
+2,Mode angle 0°,beam_angle_deg,169.0,eta,0.02755661320720893
+2,Mode angle 0°,beam_angle_deg,170.0,eta,0.026402244838691594
+2,Mode angle 0°,beam_angle_deg,171.0,eta,0.025311360936749867
+2,Mode angle 0°,beam_angle_deg,172.0,eta,0.024292869229614454
+2,Mode angle 0°,beam_angle_deg,173.0,eta,0.02335657146650159
+2,Mode angle 0°,beam_angle_deg,174.0,eta,0.0225130270762214
+2,Mode angle 0°,beam_angle_deg,175.0,eta,0.021773289923146026
+2,Mode angle 0°,beam_angle_deg,176.0,eta,0.021148491851253493
+2,Mode angle 0°,beam_angle_deg,177.0,eta,0.020649266754636925
+2,Mode angle 0°,beam_angle_deg,178.0,eta,0.020285044736880378
+2,Mode angle 0°,beam_angle_deg,179.0,eta,0.020063292762697207
+2,Mode angle 0°,beam_angle_deg,180.0,eta,0.0199888211873273
+2,Mode angle 45°,beam_angle_deg,0.0,eta,0.14065495247064924
+2,Mode angle 45°,beam_angle_deg,1.0,eta,0.14064965084389378
+2,Mode angle 45°,beam_angle_deg,2.0,eta,0.14063374637959927
+2,Mode angle 45°,beam_angle_deg,3.0,eta,0.14060724032566033
+2,Mode angle 45°,beam_angle_deg,4.0,eta,0.14057013476182914
+2,Mode angle 45°,beam_angle_deg,5.0,eta,0.14052243259960803
+2,Mode angle 45°,beam_angle_deg,6.0,eta,0.14046413758209864
+2,Mode angle 45°,beam_angle_deg,7.0,eta,0.14039525428380825
+2,Mode angle 45°,beam_angle_deg,8.0,eta,0.14031578811041362
+2,Mode angle 45°,beam_angle_deg,9.0,eta,0.14022574529848242
+2,Mode angle 45°,beam_angle_deg,10.0,eta,0.1401251329151518
+2,Mode angle 45°,beam_angle_deg,11.0,eta,0.1400139588577661
+2,Mode angle 45°,beam_angle_deg,12.0,eta,0.1398922318534716
+2,Mode angle 45°,beam_angle_deg,13.0,eta,0.13975996145877131
+2,Mode angle 45°,beam_angle_deg,14.0,eta,0.13961715805903777
+2,Mode angle 45°,beam_angle_deg,15.0,eta,0.13946383286798616
+2,Mode angle 45°,beam_angle_deg,16.0,eta,0.13929999792710704
+2,Mode angle 45°,beam_angle_deg,17.0,eta,0.13912566610505994
+2,Mode angle 45°,beam_angle_deg,18.0,eta,0.13894085109702775
+2,Mode angle 45°,beam_angle_deg,19.0,eta,0.13874556742403327
+2,Mode angle 45°,beam_angle_deg,20.0,eta,0.13853983043221801
+2,Mode angle 45°,beam_angle_deg,21.0,eta,0.13832365629208404
+2,Mode angle 45°,beam_angle_deg,22.0,eta,0.13809706199769997
+2,Mode angle 45°,beam_angle_deg,23.0,eta,0.13786006536587156
+2,Mode angle 45°,beam_angle_deg,24.0,eta,0.13761268503527793
+2,Mode angle 45°,beam_angle_deg,25.0,eta,0.1373549404655746
+2,Mode angle 45°,beam_angle_deg,26.0,eta,0.1370868519364637
+2,Mode angle 45°,beam_angle_deg,27.0,eta,0.1368084405467331
+2,Mode angle 45°,beam_angle_deg,28.0,eta,0.13651972821326533
+2,Mode angle 45°,beam_angle_deg,29.0,eta,0.13622073767001724
+2,Mode angle 45°,beam_angle_deg,30.0,eta,0.13591149246697215
+2,Mode angle 45°,beam_angle_deg,31.0,eta,0.13559201696906537
+2,Mode angle 45°,beam_angle_deg,32.0,eta,0.13526233635508486
+2,Mode angle 45°,beam_angle_deg,33.0,eta,0.13492247661654863
+2,Mode angle 45°,beam_angle_deg,34.0,eta,0.13457246455655966
+2,Mode angle 45°,beam_angle_deg,35.0,eta,0.1342123277886414
+2,Mode angle 45°,beam_angle_deg,36.0,eta,0.13384209473555433
+2,Mode angle 45°,beam_angle_deg,37.0,eta,0.13346179462809651
+2,Mode angle 45°,beam_angle_deg,38.0,eta,0.1330714575038891
+2,Mode angle 45°,beam_angle_deg,39.0,eta,0.13267111420615013
+2,Mode angle 45°,beam_angle_deg,40.0,eta,0.13226079638245775
+2,Mode angle 45°,beam_angle_deg,41.0,eta,0.13184053648350608
+2,Mode angle 45°,beam_angle_deg,42.0,eta,0.13141036776185552
+2,Mode angle 45°,beam_angle_deg,43.0,eta,0.1309703242706809
+2,Mode angle 45°,beam_angle_deg,44.0,eta,0.13052044086251957
+2,Mode angle 45°,beam_angle_deg,45.0,eta,0.13006075318802304
+2,Mode angle 45°,beam_angle_deg,46.0,eta,0.12959129769471475
+2,Mode angle 45°,beam_angle_deg,47.0,eta,0.12911211162575792
+2,Mode angle 45°,beam_angle_deg,48.0,eta,0.12862323301873643
+2,Mode angle 45°,beam_angle_deg,49.0,eta,0.1281247007044528
+2,Mode angle 45°,beam_angle_deg,50.0,eta,0.12761655430574728
+2,Mode angle 45°,beam_angle_deg,51.0,eta,0.1270988342363422
+2,Mode angle 45°,beam_angle_deg,52.0,eta,0.1265715816997158
+2,Mode angle 45°,beam_angle_deg,53.0,eta,0.12603483868801083
+2,Mode angle 45°,beam_angle_deg,54.0,eta,0.12548864798098222
+2,Mode angle 45°,beam_angle_deg,55.0,eta,0.12493305314499002
+2,Mode angle 45°,beam_angle_deg,56.0,eta,0.12436809853204242
+2,Mode angle 45°,beam_angle_deg,57.0,eta,0.1237938292788955
+2,Mode angle 45°,beam_angle_deg,58.0,eta,0.12321029130621593
+2,Mode angle 45°,beam_angle_deg,59.0,eta,0.12261753131781325
+2,Mode angle 45°,beam_angle_deg,60.0,eta,0.12201559679994939
+2,Mode angle 45°,beam_angle_deg,61.0,eta,0.12140453602073253
+2,Mode angle 45°,beam_angle_deg,62.0,eta,0.1207843980296044
+2,Mode angle 45°,beam_angle_deg,63.0,eta,0.12015523265692889
+2,Mode angle 45°,beam_angle_deg,64.0,eta,0.11951709051369193
+2,Mode angle 45°,beam_angle_deg,65.0,eta,0.11887002299132243
+2,Mode angle 45°,beam_angle_deg,66.0,eta,0.11821408226164466
+2,Mode angle 45°,beam_angle_deg,67.0,eta,0.1175493212769742
+2,Mode angle 45°,beam_angle_deg,68.0,eta,0.11687579377036846
+2,Mode angle 45°,beam_angle_deg,69.0,eta,0.11619355425604601
+2,Mode angle 45°,beam_angle_deg,70.0,eta,0.11550265802998759
+2,Mode angle 45°,beam_angle_deg,71.0,eta,0.11480316117073451
+2,Mode angle 45°,beam_angle_deg,72.0,eta,0.11409512054039965
+2,Mode angle 45°,beam_angle_deg,73.0,eta,0.11337859378590873
+2,Mode angle 45°,beam_angle_deg,74.0,eta,0.11265363934048997
+2,Mode angle 45°,beam_angle_deg,75.0,eta,0.11192031642543178
+2,Mode angle 45°,beam_angle_deg,76.0,eta,0.1111786850521295
+2,Mode angle 45°,beam_angle_deg,77.0,eta,0.11042880602444434
+2,Mode angle 45°,beam_angle_deg,78.0,eta,0.10967074094139855
+2,Mode angle 45°,beam_angle_deg,79.0,eta,0.10890455220023315
+2,Mode angle 45°,beam_angle_deg,80.0,eta,0.10813030299985664
+2,Mode angle 45°,beam_angle_deg,81.0,eta,0.10734805734471542
+2,Mode angle 45°,beam_angle_deg,82.0,eta,0.1065578800491182
+2,Mode angle 45°,beam_angle_deg,83.0,eta,0.10575983674205063
+2,Mode angle 45°,beam_angle_deg,84.0,eta,0.10495399387251797
+2,Mode angle 45°,beam_angle_deg,85.0,eta,0.10414041871545773
+2,Mode angle 45°,beam_angle_deg,86.0,eta,0.10331917937826668
+2,Mode angle 45°,beam_angle_deg,87.0,eta,0.1024903448079912
+2,Mode angle 45°,beam_angle_deg,88.0,eta,0.10165398479923328
+2,Mode angle 45°,beam_angle_deg,89.0,eta,0.1008101700028295
+2,Mode angle 45°,beam_angle_deg,90.0,eta,0.09995897193536474
+2,Mode angle 45°,beam_angle_deg,91.0,eta,0.09910046298958793
+2,Mode angle 45°,beam_angle_deg,92.0,eta,0.09823471644580302
+2,Mode angle 45°,beam_angle_deg,93.0,eta,0.09736180648431471
+2,Mode angle 45°,beam_angle_deg,94.0,eta,0.09648180819901556
+2,Mode angle 45°,beam_angle_deg,95.0,eta,0.09559479761220907
+2,Mode angle 45°,beam_angle_deg,96.0,eta,0.09470085169077168
+2,Mode angle 45°,beam_angle_deg,97.0,eta,0.09380004836376617
+2,Mode angle 45°,beam_angle_deg,98.0,eta,0.09289246654162979
+2,Mode angle 45°,beam_angle_deg,99.0,eta,0.09197818613707144
+2,Mode angle 45°,beam_angle_deg,100.0,eta,0.09105728808782561
+2,Mode angle 45°,beam_angle_deg,101.0,eta,0.09012985438142442
+2,Mode angle 45°,beam_angle_deg,102.0,eta,0.08919596808216569
+2,Mode angle 45°,beam_angle_deg,103.0,eta,0.08825571336047157
+2,Mode angle 45°,beam_angle_deg,104.0,eta,0.08730917552485232
+2,Mode angle 45°,beam_angle_deg,105.0,eta,0.08635644105671156
+2,Mode angle 45°,beam_angle_deg,106.0,eta,0.08539759764825286
+2,Mode angle 45°,beam_angle_deg,107.0,eta,0.08443273424377523
+2,Mode angle 45°,beam_angle_deg,108.0,eta,0.08346194108467495
+2,Mode angle 45°,beam_angle_deg,109.0,eta,0.08248530975850446
+2,Mode angle 45°,beam_angle_deg,110.0,eta,0.0815029332524776
+2,Mode angle 45°,beam_angle_deg,111.0,eta,0.08051490601185203
+2,Mode angle 45°,beam_angle_deg,112.0,eta,0.07952132400366817
+2,Mode angle 45°,beam_angle_deg,113.0,eta,0.07852228478637623
+2,Mode angle 45°,beam_angle_deg,114.0,eta,0.0775178875859448
+2,Mode angle 45°,beam_angle_deg,115.0,eta,0.07650823337911125
+2,Mode angle 45°,beam_angle_deg,116.0,eta,0.07549342498451132
+2,Mode angle 45°,beam_angle_deg,117.0,eta,0.0744735671625132
+2,Mode angle 45°,beam_angle_deg,118.0,eta,0.07344876672467801
+2,Mode angle 45°,beam_angle_deg,119.0,eta,0.0724191326538832
+2,Mode angle 45°,beam_angle_deg,120.0,eta,0.07138477623626943
+2,Mode angle 45°,beam_angle_deg,121.0,eta,0.07034581120631957
+2,Mode angle 45°,beam_angle_deg,122.0,eta,0.0693023539065412
+2,Mode angle 45°,beam_angle_deg,123.0,eta,0.06825452346341412
+2,Mode angle 45°,beam_angle_deg,124.0,eta,0.06720244198148059
+2,Mode angle 45°,beam_angle_deg,125.0,eta,0.0661462347577031
+2,Mode angle 45°,beam_angle_deg,126.0,eta,0.06508603051850065
+2,Mode angle 45°,beam_angle_deg,127.0,eta,0.0640219616822006
+2,Mode angle 45°,beam_angle_deg,128.0,eta,0.06295416465002328
+2,Mode angle 45°,beam_angle_deg,129.0,eta,0.061882780129151306
+2,Mode angle 45°,beam_angle_deg,130.0,eta,0.060807953491943206
+2,Mode angle 45°,beam_angle_deg,131.0,eta,0.059729835175935886
+2,Mode angle 45°,beam_angle_deg,132.0,eta,0.05864858112996341
+2,Mode angle 45°,beam_angle_deg,133.0,eta,0.05756435331251359
+2,Mode angle 45°,beam_angle_deg,134.0,eta,0.056477320249369925
+2,Mode angle 45°,beam_angle_deg,135.0,eta,0.05538765765867185
+2,Mode angle 45°,beam_angle_deg,136.0,eta,0.05429554915279524
+2,Mode angle 45°,beam_angle_deg,137.0,eta,0.053201187027948606
+2,Mode angle 45°,beam_angle_deg,138.0,eta,0.05210477315413585
+2,Mode angle 45°,beam_angle_deg,139.0,eta,0.051006519980208165
+2,Mode angle 45°,beam_angle_deg,140.0,eta,0.049906651671176284
+2,Mode angle 45°,beam_angle_deg,141.0,eta,0.04880540539785265
+2,Mode angle 45°,beam_angle_deg,142.0,eta,0.04770303280233565
+2,Mode angle 45°,beam_angle_deg,143.0,eta,0.04659980166693698
+2,Mode angle 45°,beam_angle_deg,144.0,eta,0.045495997819027675
+2,Mode angle 45°,beam_angle_deg,145.0,eta,0.04439192731009043
+2,Mode angle 45°,beam_angle_deg,146.0,eta,0.043287918914214046
+2,Mode angle 45°,beam_angle_deg,147.0,eta,0.0421843269995737
+2,Mode angle 45°,beam_angle_deg,148.0,eta,0.041081534836395206
+2,Mode angle 45°,beam_angle_deg,149.0,eta,0.03997995841682135
+2,Mode angle 45°,beam_angle_deg,150.0,eta,0.03888005087638445
+2,Mode angle 45°,beam_angle_deg,151.0,eta,0.03778230762389211
+2,Mode angle 45°,beam_angle_deg,152.0,eta,0.03668727230697643
+2,Mode angle 45°,beam_angle_deg,153.0,eta,0.035595543764930335
+2,Mode angle 45°,beam_angle_deg,154.0,eta,0.03450778414937938
+2,Mode angle 45°,beam_angle_deg,155.0,eta,0.033424728427446246
+2,Mode angle 45°,beam_angle_deg,156.0,eta,0.03234719552189135
+2,Mode angle 45°,beam_angle_deg,157.0,eta,0.031276101388563404
+2,Mode angle 45°,beam_angle_deg,158.0,eta,0.030212474383166356
+2,Mode angle 45°,beam_angle_deg,159.0,eta,0.029157473325709633
+2,Mode angle 45°,beam_angle_deg,160.0,eta,0.028112408729284485
+2,Mode angle 45°,beam_angle_deg,161.0,eta,0.027078767714449427
+2,Mode angle 45°,beam_angle_deg,162.0,eta,0.02605824317147336
+2,Mode angle 45°,beam_angle_deg,163.0,eta,0.02505276774277542
+2,Mode angle 45°,beam_angle_deg,164.0,eta,0.024064553148937528
+2,Mode angle 45°,beam_angle_deg,165.0,eta,0.023096135229091794
+2,Mode angle 45°,beam_angle_deg,166.0,eta,0.02215042474237762
+2,Mode angle 45°,beam_angle_deg,167.0,eta,0.021230763382243993
+2,Mode angle 45°,beam_angle_deg,168.0,eta,0.02034098345224771
+2,Mode angle 45°,beam_angle_deg,169.0,eta,0.019485468065352212
+2,Mode angle 45°,beam_angle_deg,170.0,eta,0.01866920636398635
+2,Mode angle 45°,beam_angle_deg,171.0,eta,0.01789783495943612
+2,Mode angle 45°,beam_angle_deg,172.0,eta,0.0171776525667384
+2,Mode angle 45°,beam_angle_deg,173.0,eta,0.016515590069231503
+2,Mode angle 45°,beam_angle_deg,174.0,eta,0.015919114110632505
+2,Mode angle 45°,beam_angle_deg,175.0,eta,0.015396040953397278
+2,Mode angle 45°,beam_angle_deg,176.0,eta,0.014954241999889789
+2,Mode angle 45°,beam_angle_deg,177.0,eta,0.014601236548733704
+2,Mode angle 45°,beam_angle_deg,178.0,eta,0.014343692690120601
+2,Mode angle 45°,beam_angle_deg,179.0,eta,0.01418689036543418
+2,Mode angle 45°,beam_angle_deg,180.0,eta,0.014134231009484471
+2,Mode angle 90°,beam_angle_deg,0.0,eta,1.2180100793147416e-17
+2,Mode angle 90°,beam_angle_deg,1.0,eta,1.2179641695567735e-17
+2,Mode angle 90°,beam_angle_deg,2.0,eta,1.2178264438850036e-17
+2,Mode angle 90°,beam_angle_deg,3.0,eta,1.2175969131056502e-17
+2,Mode angle 90°,beam_angle_deg,4.0,eta,1.2172755952284537e-17
+2,Mode angle 90°,beam_angle_deg,5.0,eta,1.2168625154657449e-17
+2,Mode angle 90°,beam_angle_deg,6.0,eta,1.2163577062311387e-17
+2,Mode angle 90°,beam_angle_deg,7.0,eta,1.2157612071378582e-17
+2,Mode angle 90°,beam_angle_deg,8.0,eta,1.2150730649966892e-17
+2,Mode angle 90°,beam_angle_deg,9.0,eta,1.2142933338135659e-17
+2,Mode angle 90°,beam_angle_deg,10.0,eta,1.2134220747867917e-17
+2,Mode angle 90°,beam_angle_deg,11.0,eta,1.2124593563038972e-17
+2,Mode angle 90°,beam_angle_deg,12.0,eta,1.2114052539381353e-17
+2,Mode angle 90°,beam_angle_deg,13.0,eta,1.2102598504446213e-17
+2,Mode angle 90°,beam_angle_deg,14.0,eta,1.2090232357561185e-17
+2,Mode angle 90°,beam_angle_deg,15.0,eta,1.2076955069784727e-17
+2,Mode angle 90°,beam_angle_deg,16.0,eta,1.2062767683857001e-17
+2,Mode angle 90°,beam_angle_deg,17.0,eta,1.2047671314147374e-17
+2,Mode angle 90°,beam_angle_deg,18.0,eta,1.2031667146598507e-17
+2,Mode angle 90°,beam_angle_deg,19.0,eta,1.2014756438667158e-17
+2,Mode angle 90°,beam_angle_deg,20.0,eta,1.199694051926175e-17
+2,Mode angle 90°,beam_angle_deg,21.0,eta,1.1978220788676696e-17
+2,Mode angle 90°,beam_angle_deg,22.0,eta,1.1958598718523666e-17
+2,Mode angle 90°,beam_angle_deg,23.0,eta,1.1938075851659744e-17
+2,Mode angle 90°,beam_angle_deg,24.0,eta,1.1916653802112638e-17
+2,Mode angle 90°,beam_angle_deg,25.0,eta,1.1894334255002993e-17
+2,Mode angle 90°,beam_angle_deg,26.0,eta,1.1871118966463908e-17
+2,Mode angle 90°,beam_angle_deg,27.0,eta,1.1847009763557694e-17
+2,Mode angle 90°,beam_angle_deg,28.0,eta,1.1822008544190065e-17
+2,Mode angle 90°,beam_angle_deg,29.0,eta,1.1796117277021783e-17
+2,Mode angle 90°,beam_angle_deg,30.0,eta,1.1769338001377916e-17
+2,Mode angle 90°,beam_angle_deg,31.0,eta,1.1741672827154794e-17
+2,Mode angle 90°,beam_angle_deg,32.0,eta,1.1713123934724808e-17
+2,Mode angle 90°,beam_angle_deg,33.0,eta,1.1683693574839202e-17
+2,Mode angle 90°,beam_angle_deg,34.0,eta,1.165338406852891e-17
+2,Mode angle 90°,beam_angle_deg,35.0,eta,1.162219780700372e-17
+2,Mode angle 90°,beam_angle_deg,36.0,eta,1.1590137251549792e-17
+2,Mode angle 90°,beam_angle_deg,37.0,eta,1.155720493342578e-17
+2,Mode angle 90°,beam_angle_deg,38.0,eta,1.1523403453757684e-17
+2,Mode angle 90°,beam_angle_deg,39.0,eta,1.1488735483432648e-17
+2,Mode angle 90°,beam_angle_deg,40.0,eta,1.145320376299187e-17
+2,Mode angle 90°,beam_angle_deg,41.0,eta,1.1416811102522858e-17
+2,Mode angle 90°,beam_angle_deg,42.0,eta,1.1379560381551222e-17
+2,Mode angle 90°,beam_angle_deg,43.0,eta,1.1341454548932254e-17
+2,Mode angle 90°,beam_angle_deg,44.0,eta,1.1302496622742537e-17
+2,Mode angle 90°,beam_angle_deg,45.0,eta,1.1262689690171827e-17
+2,Mode angle 90°,beam_angle_deg,46.0,eta,1.1222036907415495e-17
+2,Mode angle 90°,beam_angle_deg,47.0,eta,1.1180541499567813e-17
+2,Mode angle 90°,beam_angle_deg,48.0,eta,1.1138206760516389e-17
+2,Mode angle 90°,beam_angle_deg,49.0,eta,1.1095036052838088e-17
+2,Mode angle 90°,beam_angle_deg,50.0,eta,1.1051032807696758e-17
+2,Mode angle 90°,beam_angle_deg,51.0,eta,1.1006200524743157e-17
+2,Mode angle 90°,beam_angle_deg,52.0,eta,1.096054277201744e-17
+2,Mode angle 90°,beam_angle_deg,53.0,eta,1.0914063185854642e-17
+2,Mode angle 90°,beam_angle_deg,54.0,eta,1.0866765470793546e-17
+2,Mode angle 90°,beam_angle_deg,55.0,eta,1.0818653399489486e-17
+2,Mode angle 90°,beam_angle_deg,56.0,eta,1.0769730812631469e-17
+2,Mode angle 90°,beam_angle_deg,57.0,eta,1.0720001618864227e-17
+2,Mode angle 90°,beam_angle_deg,58.0,eta,1.0669469794715701e-17
+2,Mode angle 90°,beam_angle_deg,59.0,eta,1.0618139384530566e-17
+2,Mode angle 90°,beam_angle_deg,60.0,eta,1.0566014500410424e-17
+2,Mode angle 90°,beam_angle_deg,61.0,eta,1.0513099322161342e-17
+2,Mode angle 90°,beam_angle_deg,62.0,eta,1.0459398097249431e-17
+2,Mode angle 90°,beam_angle_deg,63.0,eta,1.0404915140765229e-17
+2,Mode angle 90°,beam_angle_deg,64.0,eta,1.0349654835397715e-17
+2,Mode angle 90°,beam_angle_deg,65.0,eta,1.0293621631418799e-17
+2,Mode angle 90°,beam_angle_deg,66.0,eta,1.0236820046679199e-17
+2,Mode angle 90°,beam_angle_deg,67.0,eta,1.0179254666616755e-17
+2,Mode angle 90°,beam_angle_deg,68.0,eta,1.012093014427811e-17
+2,Mode angle 90°,beam_angle_deg,69.0,eta,1.006185120035504e-17
+2,Mode angle 90°,beam_angle_deg,70.0,eta,1.0002022623236489e-17
+2,Mode angle 90°,beam_angle_deg,71.0,eta,9.941449269077698e-18
+2,Mode angle 90°,beam_angle_deg,72.0,eta,9.880136061887768e-18
+2,Mode angle 90°,beam_angle_deg,73.0,eta,9.818087993637153e-18
+2,Mode angle 90°,beam_angle_deg,74.0,eta,9.755310124386631e-18
+2,Mode angle 90°,beam_angle_deg,75.0,eta,9.69180758243954e-18
+2,Mode angle 90°,beam_angle_deg,76.0,eta,9.627585564519004e-18
+2,Mode angle 90°,beam_angle_deg,77.0,eta,9.56264933597221e-18
+2,Mode angle 90°,beam_angle_deg,78.0,eta,9.497004231003793e-18
+2,Mode angle 90°,beam_angle_deg,79.0,eta,9.43065565294063e-18
+2,Mode angle 90°,beam_angle_deg,80.0,eta,9.363609074530478e-18
+2,Mode angle 90°,beam_angle_deg,81.0,eta,9.295870038277134e-18
+2,Mode angle 90°,beam_angle_deg,82.0,eta,9.227444156814915e-18
+2,Mode angle 90°,beam_angle_deg,83.0,eta,9.158337113325578e-18
+2,Mode angle 90°,beam_angle_deg,84.0,eta,9.088554662000979e-18
+2,Mode angle 90°,beam_angle_deg,85.0,eta,9.018102628555071e-18
+2,Mode angle 90°,beam_angle_deg,86.0,eta,8.946986910789132e-18
+2,Mode angle 90°,beam_angle_deg,87.0,eta,8.875213479214391e-18
+2,Mode angle 90°,beam_angle_deg,88.0,eta,8.802788377736683e-18
+2,Mode angle 90°,beam_angle_deg,89.0,eta,8.729717724407985e-18
+2,Mode angle 90°,beam_angle_deg,90.0,eta,8.65600771225028e-18
+2,Mode angle 90°,beam_angle_deg,91.0,eta,8.581664610157504e-18
+2,Mode angle 90°,beam_angle_deg,92.0,eta,8.506694763881954e-18
+2,Mode angle 90°,beam_angle_deg,93.0,eta,8.431104597112042e-18
+2,Mode angle 90°,beam_angle_deg,94.0,eta,8.354900612648879e-18
+2,Mode angle 90°,beam_angle_deg,95.0,eta,8.278089393689872e-18
+2,Mode angle 90°,beam_angle_deg,96.0,eta,8.200677605228299e-18
+2,Mode angle 90°,beam_angle_deg,97.0,eta,8.122671995578548e-18
+2,Mode angle 90°,beam_angle_deg,98.0,eta,8.044079398037724e-18
+2,Mode angle 90°,beam_angle_deg,99.0,eta,7.96490673269525e-18
+2,Mode angle 90°,beam_angle_deg,100.0,eta,7.885161008403261e-18
+2,Mode angle 90°,beam_angle_deg,101.0,eta,7.804849324921758e-18
+2,Mode angle 90°,beam_angle_deg,102.0,eta,7.723978875253913e-18
+2,Mode angle 90°,beam_angle_deg,103.0,eta,7.642556948188408e-18
+2,Mode angle 90°,beam_angle_deg,104.0,eta,7.560590931067355e-18
+2,Mode angle 90°,beam_angle_deg,105.0,eta,7.478088312800277e-18
+2,Mode angle 90°,beam_angle_deg,106.0,eta,7.395056687146648e-18
+2,Mode angle 90°,beam_angle_deg,107.0,eta,7.311503756291908e-18
+2,Mode angle 90°,beam_angle_deg,108.0,eta,7.22743733474442e-18
+2,Mode angle 90°,beam_angle_deg,109.0,eta,7.142865353583755e-18
+2,Mode angle 90°,beam_angle_deg,110.0,eta,7.057795865094012e-18
+2,Mode angle 90°,beam_angle_deg,111.0,eta,6.972237047819478e-18
+2,Mode angle 90°,beam_angle_deg,112.0,eta,6.886197212084135e-18
+2,Mode angle 90°,beam_angle_deg,113.0,eta,6.799684806021063e-18
+2,Mode angle 90°,beam_angle_deg,114.0,eta,6.712708422163106e-18
+2,Mode angle 90°,beam_angle_deg,115.0,eta,6.625276804651991e-18
+2,Mode angle 90°,beam_angle_deg,116.0,eta,6.537398857129749e-18
+2,Mode angle 90°,beam_angle_deg,117.0,eta,6.449083651383906e-18
+2,Mode angle 90°,beam_angle_deg,118.0,eta,6.3603404368262895e-18
+2,Mode angle 90°,beam_angle_deg,119.0,eta,6.271178650895171e-18
+2,Mode angle 90°,beam_angle_deg,120.0,eta,6.1816079304813025e-18
+2,Mode angle 90°,beam_angle_deg,121.0,eta,6.0916381244911054e-18
+2,Mode angle 90°,beam_angle_deg,122.0,eta,6.001279307674484e-18
+2,Mode angle 90°,beam_angle_deg,123.0,eta,5.910541795861103e-18
+2,Mode angle 90°,beam_angle_deg,124.0,eta,5.819436162767748e-18
+2,Mode angle 90°,beam_angle_deg,125.0,eta,5.727973258560769e-18
+2,Mode angle 90°,beam_angle_deg,126.0,eta,5.6361642303823784e-18
+2,Mode angle 90°,beam_angle_deg,127.0,eta,5.54402054507783e-18
+2,Mode angle 90°,beam_angle_deg,128.0,eta,5.4515540143934055e-18
+2,Mode angle 90°,beam_angle_deg,129.0,eta,5.3587768229528016e-18
+2,Mode angle 90°,beam_angle_deg,130.0,eta,5.265701559363443e-18
+2,Mode angle 90°,beam_angle_deg,131.0,eta,5.172341250854948e-18
+2,Mode angle 90°,beam_angle_deg,132.0,eta,5.078709401911049e-18
+2,Mode angle 90°,beam_angle_deg,133.0,eta,4.9848200374250814e-18
+2,Mode angle 90°,beam_angle_deg,134.0,eta,4.890687750989335e-18
+2,Mode angle 90°,beam_angle_deg,135.0,eta,4.79632775902251e-18
+2,Mode angle 90°,beam_angle_deg,136.0,eta,4.701755961549495e-18
+2,Mode angle 90°,beam_angle_deg,137.0,eta,4.6069890105769255e-18
+2,Mode angle 90°,beam_angle_deg,138.0,eta,4.512044387160049e-18
+2,Mode angle 90°,beam_angle_deg,139.0,eta,4.416940488435795e-18
+2,Mode angle 90°,beam_angle_deg,140.0,eta,4.3216967261090304e-18
+2,Mode angle 90°,beam_angle_deg,141.0,eta,4.226333638129893e-18
+2,Mode angle 90°,beam_angle_deg,142.0,eta,4.130873015598294e-18
+2,Mode angle 90°,beam_angle_deg,143.0,eta,4.035338047285691e-18
+2,Mode angle 90°,beam_angle_deg,144.0,eta,3.9397534845863805e-18
+2,Mode angle 90°,beam_angle_deg,145.0,eta,3.8441458302138596e-18
+2,Mode angle 90°,beam_angle_deg,146.0,eta,3.748543554559461e-18
+2,Mode angle 90°,beam_angle_deg,147.0,eta,3.652977344349928e-18
+2,Mode angle 90°,beam_angle_deg,148.0,eta,3.557480389102582e-18
+2,Mode angle 90°,beam_angle_deg,149.0,eta,3.4620887119089633e-18
+2,Mode angle 90°,beam_angle_deg,150.0,eta,3.3668415523149216e-18
+2,Mode angle 90°,beam_angle_deg,151.0,eta,3.271781810546182e-18
+2,Mode angle 90°,beam_angle_deg,152.0,eta,3.176956564098693e-18
+2,Mode angle 90°,beam_angle_deg,153.0,eta,3.0824176698236975e-18
+2,Mode angle 90°,beam_angle_deg,154.0,eta,2.988222467142223e-18
+2,Mode angle 90°,beam_angle_deg,155.0,eta,2.8944346009773728e-18
+2,Mode angle 90°,beam_angle_deg,156.0,eta,2.801124986441544e-18
+2,Mode angle 90°,beam_angle_deg,157.0,eta,2.70837294128618e-18
+2,Mode angle 90°,beam_angle_deg,158.0,eta,2.6162675165962604e-18
+2,Mode angle 90°,beam_angle_deg,159.0,eta,2.5249090610923107e-18
+2,Mode angle 90°,beam_angle_deg,160.0,eta,2.4344110594491448e-18
+2,Mode angle 90°,beam_angle_deg,161.0,eta,2.3449022897721622e-18
+2,Mode angle 90°,beam_angle_deg,162.0,eta,2.2565293489194546e-18
+2,Mode angle 90°,beam_angle_deg,163.0,eta,2.169459595231758e-18
+2,Mode angle 90°,beam_angle_deg,164.0,eta,2.0838845539923367e-18
+2,Mode angle 90°,beam_angle_deg,165.0,eta,2.000023817726597e-18
+2,Mode angle 90°,beam_angle_deg,166.0,eta,1.918129445385042e-18
+2,Mode angle 90°,beam_angle_deg,167.0,eta,1.838490812935693e-18
+2,Mode angle 90°,beam_angle_deg,168.0,eta,1.7614397810259857e-18
+2,Mode angle 90°,beam_angle_deg,169.0,eta,1.6873559079775048e-18
+2,Mode angle 90°,beam_angle_deg,170.0,eta,1.6166712316004193e-18
+2,Mode angle 90°,beam_angle_deg,171.0,eta,1.5498738576627039e-18
+2,Mode angle 90°,beam_angle_deg,172.0,eta,1.4875092272076286e-18
+2,Mode angle 90°,beam_angle_deg,173.0,eta,1.4301775242753785e-18
+2,Mode angle 90°,beam_angle_deg,174.0,eta,1.3785253274006117e-18
+2,Mode angle 90°,beam_angle_deg,175.0,eta,1.333229490564405e-18
+2,Mode angle 90°,beam_angle_deg,176.0,eta,1.2949716426215738e-18
+2,Mode angle 90°,beam_angle_deg,177.0,eta,1.2644029217902983e-18
+2,Mode angle 90°,beam_angle_deg,178.0,eta,1.2421007553790709e-18
+2,Mode angle 90°,beam_angle_deg,179.0,eta,1.2285223631096697e-18
+2,Mode angle 90°,beam_angle_deg,180.0,eta,1.2239622942894588e-18

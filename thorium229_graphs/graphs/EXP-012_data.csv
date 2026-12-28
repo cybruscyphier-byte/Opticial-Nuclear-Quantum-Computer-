@@ -1,0 +1,13 @@
+panel,series,x_name,x,y_name,y,y_error
+1,Positive M,q,-1,squared_3j,0.05952380952380953,
+1,Positive M,q,0,squared_3j,0.04761904761904761,
+1,Positive M,q,1,squared_3j,0.035714285714285705,
+1,Negative M,q,-1,squared_3j,0.035714285714285705,
+1,Negative M,q,0,squared_3j,0.04761904761904761,
+1,Negative M,q,1,squared_3j,0.05952380952380953,
+2,Positive M,q,-1,squared_3j,0.14285714285714282,
+2,Positive M,q,0,squared_3j,0.0,
+2,Positive M,q,1,squared_3j,0.0,
+2,Negative M,q,-1,squared_3j,0.0,
+2,Negative M,q,0,squared_3j,0.0,
+2,Negative M,q,1,squared_3j,0.14285714285714282,

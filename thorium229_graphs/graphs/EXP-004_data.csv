@@ -1,0 +1,308 @@
+panel,series,x_name,x,y_name,y
+1,Positive branch,field_mT,-0.1,shift_kHz,-0.4
+1,Positive branch,field_mT,-0.098,shift_kHz,-0.392
+1,Positive branch,field_mT,-0.096,shift_kHz,-0.384
+1,Positive branch,field_mT,-0.094,shift_kHz,-0.376
+1,Positive branch,field_mT,-0.092,shift_kHz,-0.368
+1,Positive branch,field_mT,-0.09000000000000001,shift_kHz,-0.36000000000000004
+1,Positive branch,field_mT,-0.08800000000000001,shift_kHz,-0.35200000000000004
+1,Positive branch,field_mT,-0.08600000000000001,shift_kHz,-0.344
+1,Positive branch,field_mT,-0.084,shift_kHz,-0.336
+1,Positive branch,field_mT,-0.082,shift_kHz,-0.328
+1,Positive branch,field_mT,-0.08,shift_kHz,-0.32
+1,Positive branch,field_mT,-0.07800000000000001,shift_kHz,-0.31200000000000006
+1,Positive branch,field_mT,-0.07600000000000001,shift_kHz,-0.30400000000000005
+1,Positive branch,field_mT,-0.07400000000000001,shift_kHz,-0.29600000000000004
+1,Positive branch,field_mT,-0.07200000000000001,shift_kHz,-0.28800000000000003
+1,Positive branch,field_mT,-0.07,shift_kHz,-0.28
+1,Positive branch,field_mT,-0.068,shift_kHz,-0.272
+1,Positive branch,field_mT,-0.066,shift_kHz,-0.264
+1,Positive branch,field_mT,-0.064,shift_kHz,-0.256
+1,Positive branch,field_mT,-0.062000000000000006,shift_kHz,-0.24800000000000003
+1,Positive branch,field_mT,-0.060000000000000005,shift_kHz,-0.24000000000000002
+1,Positive branch,field_mT,-0.058,shift_kHz,-0.232
+1,Positive branch,field_mT,-0.05600000000000001,shift_kHz,-0.22400000000000003
+1,Positive branch,field_mT,-0.054000000000000006,shift_kHz,-0.21600000000000003
+1,Positive branch,field_mT,-0.052000000000000005,shift_kHz,-0.20800000000000002
+1,Positive branch,field_mT,-0.05,shift_kHz,-0.2
+1,Positive branch,field_mT,-0.048,shift_kHz,-0.192
+1,Positive branch,field_mT,-0.046000000000000006,shift_kHz,-0.18400000000000002
+1,Positive branch,field_mT,-0.044000000000000004,shift_kHz,-0.17600000000000002
+1,Positive branch,field_mT,-0.042,shift_kHz,-0.168
+1,Positive branch,field_mT,-0.04000000000000001,shift_kHz,-0.16000000000000003
+1,Positive branch,field_mT,-0.038000000000000006,shift_kHz,-0.15200000000000002
+1,Positive branch,field_mT,-0.036000000000000004,shift_kHz,-0.14400000000000002
+1,Positive branch,field_mT,-0.034,shift_kHz,-0.136
+1,Positive branch,field_mT,-0.032,shift_kHz,-0.128
+1,Positive branch,field_mT,-0.03,shift_kHz,-0.12
+1,Positive branch,field_mT,-0.027999999999999997,shift_kHz,-0.11199999999999999
+1,Positive branch,field_mT,-0.02600000000000001,shift_kHz,-0.10400000000000004
+1,Positive branch,field_mT,-0.024000000000000007,shift_kHz,-0.09600000000000003
+1,Positive branch,field_mT,-0.022000000000000006,shift_kHz,-0.08800000000000002
+1,Positive branch,field_mT,-0.020000000000000004,shift_kHz,-0.08000000000000002
+1,Positive branch,field_mT,-0.018000000000000002,shift_kHz,-0.07200000000000001
+1,Positive branch,field_mT,-0.016,shift_kHz,-0.064
+1,Positive branch,field_mT,-0.013999999999999999,shift_kHz,-0.055999999999999994
+1,Positive branch,field_mT,-0.01200000000000001,shift_kHz,-0.04800000000000004
+1,Positive branch,field_mT,-0.010000000000000009,shift_kHz,-0.040000000000000036
+1,Positive branch,field_mT,-0.008000000000000007,shift_kHz,-0.03200000000000003
+1,Positive branch,field_mT,-0.006000000000000005,shift_kHz,-0.02400000000000002
+1,Positive branch,field_mT,-0.0040000000000000036,shift_kHz,-0.016000000000000014
+1,Positive branch,field_mT,-0.0020000000000000018,shift_kHz,-0.008000000000000007
+1,Positive branch,field_mT,0.0,shift_kHz,0.0
+1,Positive branch,field_mT,0.0020000000000000018,shift_kHz,0.008000000000000007
+1,Positive branch,field_mT,0.0040000000000000036,shift_kHz,0.016000000000000014
+1,Positive branch,field_mT,0.0059999999999999915,shift_kHz,0.023999999999999966
+1,Positive branch,field_mT,0.007999999999999993,shift_kHz,0.03199999999999997
+1,Positive branch,field_mT,0.009999999999999995,shift_kHz,0.03999999999999998
+1,Positive branch,field_mT,0.011999999999999997,shift_kHz,0.04799999999999999
+1,Positive branch,field_mT,0.013999999999999999,shift_kHz,0.055999999999999994
+1,Positive branch,field_mT,0.016,shift_kHz,0.064
+1,Positive branch,field_mT,0.018000000000000002,shift_kHz,0.07200000000000001
+1,Positive branch,field_mT,0.01999999999999999,shift_kHz,0.07999999999999996
+1,Positive branch,field_mT,0.021999999999999992,shift_kHz,0.08799999999999997
+1,Positive branch,field_mT,0.023999999999999994,shift_kHz,0.09599999999999997
+1,Positive branch,field_mT,0.025999999999999995,shift_kHz,0.10399999999999998
+1,Positive branch,field_mT,0.027999999999999997,shift_kHz,0.11199999999999999
+1,Positive branch,field_mT,0.03,shift_kHz,0.12
+1,Positive branch,field_mT,0.032,shift_kHz,0.128
+1,Positive branch,field_mT,0.034,shift_kHz,0.136
+1,Positive branch,field_mT,0.036000000000000004,shift_kHz,0.14400000000000002
+1,Positive branch,field_mT,0.038000000000000006,shift_kHz,0.15200000000000002
+1,Positive branch,field_mT,0.04000000000000001,shift_kHz,0.16000000000000003
+1,Positive branch,field_mT,0.04200000000000001,shift_kHz,0.16800000000000004
+1,Positive branch,field_mT,0.04400000000000001,shift_kHz,0.17600000000000005
+1,Positive branch,field_mT,0.045999999999999985,shift_kHz,0.18399999999999994
+1,Positive branch,field_mT,0.04799999999999999,shift_kHz,0.19199999999999995
+1,Positive branch,field_mT,0.04999999999999999,shift_kHz,0.19999999999999996
+1,Positive branch,field_mT,0.05199999999999999,shift_kHz,0.20799999999999996
+1,Positive branch,field_mT,0.05399999999999999,shift_kHz,0.21599999999999997
+1,Positive branch,field_mT,0.055999999999999994,shift_kHz,0.22399999999999998
+1,Positive branch,field_mT,0.057999999999999996,shift_kHz,0.23199999999999998
+1,Positive branch,field_mT,0.06,shift_kHz,0.24
+1,Positive branch,field_mT,0.062,shift_kHz,0.248
+1,Positive branch,field_mT,0.064,shift_kHz,0.256
+1,Positive branch,field_mT,0.066,shift_kHz,0.264
+1,Positive branch,field_mT,0.068,shift_kHz,0.272
+1,Positive branch,field_mT,0.07,shift_kHz,0.28
+1,Positive branch,field_mT,0.07200000000000001,shift_kHz,0.28800000000000003
+1,Positive branch,field_mT,0.07400000000000001,shift_kHz,0.29600000000000004
+1,Positive branch,field_mT,0.07599999999999998,shift_kHz,0.30399999999999994
+1,Positive branch,field_mT,0.07799999999999999,shift_kHz,0.31199999999999994
+1,Positive branch,field_mT,0.07999999999999999,shift_kHz,0.31999999999999995
+1,Positive branch,field_mT,0.08199999999999999,shift_kHz,0.32799999999999996
+1,Positive branch,field_mT,0.08399999999999999,shift_kHz,0.33599999999999997
+1,Positive branch,field_mT,0.086,shift_kHz,0.344
+1,Positive branch,field_mT,0.088,shift_kHz,0.352
+1,Positive branch,field_mT,0.09,shift_kHz,0.36
+1,Positive branch,field_mT,0.092,shift_kHz,0.368
+1,Positive branch,field_mT,0.094,shift_kHz,0.376
+1,Positive branch,field_mT,0.096,shift_kHz,0.384
+1,Positive branch,field_mT,0.098,shift_kHz,0.392
+1,Positive branch,field_mT,0.1,shift_kHz,0.4
+1,Negative branch,field_mT,-0.1,shift_kHz,0.4
+1,Negative branch,field_mT,-0.098,shift_kHz,0.392
+1,Negative branch,field_mT,-0.096,shift_kHz,0.384
+1,Negative branch,field_mT,-0.094,shift_kHz,0.376
+1,Negative branch,field_mT,-0.092,shift_kHz,0.368
+1,Negative branch,field_mT,-0.09000000000000001,shift_kHz,0.36000000000000004
+1,Negative branch,field_mT,-0.08800000000000001,shift_kHz,0.35200000000000004
+1,Negative branch,field_mT,-0.08600000000000001,shift_kHz,0.344
+1,Negative branch,field_mT,-0.084,shift_kHz,0.336
+1,Negative branch,field_mT,-0.082,shift_kHz,0.328
+1,Negative branch,field_mT,-0.08,shift_kHz,0.32
+1,Negative branch,field_mT,-0.07800000000000001,shift_kHz,0.31200000000000006
+1,Negative branch,field_mT,-0.07600000000000001,shift_kHz,0.30400000000000005
+1,Negative branch,field_mT,-0.07400000000000001,shift_kHz,0.29600000000000004
+1,Negative branch,field_mT,-0.07200000000000001,shift_kHz,0.28800000000000003
+1,Negative branch,field_mT,-0.07,shift_kHz,0.28
+1,Negative branch,field_mT,-0.068,shift_kHz,0.272
+1,Negative branch,field_mT,-0.066,shift_kHz,0.264
+1,Negative branch,field_mT,-0.064,shift_kHz,0.256
+1,Negative branch,field_mT,-0.062000000000000006,shift_kHz,0.24800000000000003
+1,Negative branch,field_mT,-0.060000000000000005,shift_kHz,0.24000000000000002
+1,Negative branch,field_mT,-0.058,shift_kHz,0.232
+1,Negative branch,field_mT,-0.05600000000000001,shift_kHz,0.22400000000000003
+1,Negative branch,field_mT,-0.054000000000000006,shift_kHz,0.21600000000000003
+1,Negative branch,field_mT,-0.052000000000000005,shift_kHz,0.20800000000000002
+1,Negative branch,field_mT,-0.05,shift_kHz,0.2
+1,Negative branch,field_mT,-0.048,shift_kHz,0.192
+1,Negative branch,field_mT,-0.046000000000000006,shift_kHz,0.18400000000000002
+1,Negative branch,field_mT,-0.044000000000000004,shift_kHz,0.17600000000000002
+1,Negative branch,field_mT,-0.042,shift_kHz,0.168
+1,Negative branch,field_mT,-0.04000000000000001,shift_kHz,0.16000000000000003
+1,Negative branch,field_mT,-0.038000000000000006,shift_kHz,0.15200000000000002
+1,Negative branch,field_mT,-0.036000000000000004,shift_kHz,0.14400000000000002
+1,Negative branch,field_mT,-0.034,shift_kHz,0.136
+1,Negative branch,field_mT,-0.032,shift_kHz,0.128
+1,Negative branch,field_mT,-0.03,shift_kHz,0.12
+1,Negative branch,field_mT,-0.027999999999999997,shift_kHz,0.11199999999999999
+1,Negative branch,field_mT,-0.02600000000000001,shift_kHz,0.10400000000000004
+1,Negative branch,field_mT,-0.024000000000000007,shift_kHz,0.09600000000000003
+1,Negative branch,field_mT,-0.022000000000000006,shift_kHz,0.08800000000000002
+1,Negative branch,field_mT,-0.020000000000000004,shift_kHz,0.08000000000000002
+1,Negative branch,field_mT,-0.018000000000000002,shift_kHz,0.07200000000000001
+1,Negative branch,field_mT,-0.016,shift_kHz,0.064
+1,Negative branch,field_mT,-0.013999999999999999,shift_kHz,0.055999999999999994
+1,Negative branch,field_mT,-0.01200000000000001,shift_kHz,0.04800000000000004
+1,Negative branch,field_mT,-0.010000000000000009,shift_kHz,0.040000000000000036
+1,Negative branch,field_mT,-0.008000000000000007,shift_kHz,0.03200000000000003
+1,Negative branch,field_mT,-0.006000000000000005,shift_kHz,0.02400000000000002
+1,Negative branch,field_mT,-0.0040000000000000036,shift_kHz,0.016000000000000014
+1,Negative branch,field_mT,-0.0020000000000000018,shift_kHz,0.008000000000000007
+1,Negative branch,field_mT,0.0,shift_kHz,-0.0
+1,Negative branch,field_mT,0.0020000000000000018,shift_kHz,-0.008000000000000007
+1,Negative branch,field_mT,0.0040000000000000036,shift_kHz,-0.016000000000000014
+1,Negative branch,field_mT,0.0059999999999999915,shift_kHz,-0.023999999999999966
+1,Negative branch,field_mT,0.007999999999999993,shift_kHz,-0.03199999999999997
+1,Negative branch,field_mT,0.009999999999999995,shift_kHz,-0.03999999999999998
+1,Negative branch,field_mT,0.011999999999999997,shift_kHz,-0.04799999999999999
+1,Negative branch,field_mT,0.013999999999999999,shift_kHz,-0.055999999999999994
+1,Negative branch,field_mT,0.016,shift_kHz,-0.064
+1,Negative branch,field_mT,0.018000000000000002,shift_kHz,-0.07200000000000001
+1,Negative branch,field_mT,0.01999999999999999,shift_kHz,-0.07999999999999996
+1,Negative branch,field_mT,0.021999999999999992,shift_kHz,-0.08799999999999997
+1,Negative branch,field_mT,0.023999999999999994,shift_kHz,-0.09599999999999997
+1,Negative branch,field_mT,0.025999999999999995,shift_kHz,-0.10399999999999998
+1,Negative branch,field_mT,0.027999999999999997,shift_kHz,-0.11199999999999999
+1,Negative branch,field_mT,0.03,shift_kHz,-0.12
+1,Negative branch,field_mT,0.032,shift_kHz,-0.128
+1,Negative branch,field_mT,0.034,shift_kHz,-0.136
+1,Negative branch,field_mT,0.036000000000000004,shift_kHz,-0.14400000000000002
+1,Negative branch,field_mT,0.038000000000000006,shift_kHz,-0.15200000000000002
+1,Negative branch,field_mT,0.04000000000000001,shift_kHz,-0.16000000000000003
+1,Negative branch,field_mT,0.04200000000000001,shift_kHz,-0.16800000000000004
+1,Negative branch,field_mT,0.04400000000000001,shift_kHz,-0.17600000000000005
+1,Negative branch,field_mT,0.045999999999999985,shift_kHz,-0.18399999999999994
+1,Negative branch,field_mT,0.04799999999999999,shift_kHz,-0.19199999999999995
+1,Negative branch,field_mT,0.04999999999999999,shift_kHz,-0.19999999999999996
+1,Negative branch,field_mT,0.05199999999999999,shift_kHz,-0.20799999999999996
+1,Negative branch,field_mT,0.05399999999999999,shift_kHz,-0.21599999999999997
+1,Negative branch,field_mT,0.055999999999999994,shift_kHz,-0.22399999999999998
+1,Negative branch,field_mT,0.057999999999999996,shift_kHz,-0.23199999999999998
+1,Negative branch,field_mT,0.06,shift_kHz,-0.24
+1,Negative branch,field_mT,0.062,shift_kHz,-0.248
+1,Negative branch,field_mT,0.064,shift_kHz,-0.256
+1,Negative branch,field_mT,0.066,shift_kHz,-0.264
+1,Negative branch,field_mT,0.068,shift_kHz,-0.272
+1,Negative branch,field_mT,0.07,shift_kHz,-0.28
+1,Negative branch,field_mT,0.07200000000000001,shift_kHz,-0.28800000000000003
+1,Negative branch,field_mT,0.07400000000000001,shift_kHz,-0.29600000000000004
+1,Negative branch,field_mT,0.07599999999999998,shift_kHz,-0.30399999999999994
+1,Negative branch,field_mT,0.07799999999999999,shift_kHz,-0.31199999999999994
+1,Negative branch,field_mT,0.07999999999999999,shift_kHz,-0.31999999999999995
+1,Negative branch,field_mT,0.08199999999999999,shift_kHz,-0.32799999999999996
+1,Negative branch,field_mT,0.08399999999999999,shift_kHz,-0.33599999999999997
+1,Negative branch,field_mT,0.086,shift_kHz,-0.344
+1,Negative branch,field_mT,0.088,shift_kHz,-0.352
+1,Negative branch,field_mT,0.09,shift_kHz,-0.36
+1,Negative branch,field_mT,0.092,shift_kHz,-0.368
+1,Negative branch,field_mT,0.094,shift_kHz,-0.376
+1,Negative branch,field_mT,0.096,shift_kHz,-0.384
+1,Negative branch,field_mT,0.098,shift_kHz,-0.392
+1,Negative branch,field_mT,0.1,shift_kHz,-0.4
+1,Average,field_mT,-0.1,shift_kHz,0.0
+1,Average,field_mT,-0.098,shift_kHz,0.0
+1,Average,field_mT,-0.096,shift_kHz,0.0
+1,Average,field_mT,-0.094,shift_kHz,0.0
+1,Average,field_mT,-0.092,shift_kHz,0.0
+1,Average,field_mT,-0.09000000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.08800000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.08600000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.084,shift_kHz,0.0
+1,Average,field_mT,-0.082,shift_kHz,0.0
+1,Average,field_mT,-0.08,shift_kHz,0.0
+1,Average,field_mT,-0.07800000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.07600000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.07400000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.07200000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.07,shift_kHz,0.0
+1,Average,field_mT,-0.068,shift_kHz,0.0
+1,Average,field_mT,-0.066,shift_kHz,0.0
+1,Average,field_mT,-0.064,shift_kHz,0.0
+1,Average,field_mT,-0.062000000000000006,shift_kHz,0.0
+1,Average,field_mT,-0.060000000000000005,shift_kHz,0.0
+1,Average,field_mT,-0.058,shift_kHz,0.0
+1,Average,field_mT,-0.05600000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.054000000000000006,shift_kHz,0.0
+1,Average,field_mT,-0.052000000000000005,shift_kHz,0.0
+1,Average,field_mT,-0.05,shift_kHz,0.0
+1,Average,field_mT,-0.048,shift_kHz,0.0
+1,Average,field_mT,-0.046000000000000006,shift_kHz,0.0
+1,Average,field_mT,-0.044000000000000004,shift_kHz,0.0
+1,Average,field_mT,-0.042,shift_kHz,0.0
+1,Average,field_mT,-0.04000000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.038000000000000006,shift_kHz,0.0
+1,Average,field_mT,-0.036000000000000004,shift_kHz,0.0
+1,Average,field_mT,-0.034,shift_kHz,0.0
+1,Average,field_mT,-0.032,shift_kHz,0.0
+1,Average,field_mT,-0.03,shift_kHz,0.0
+1,Average,field_mT,-0.027999999999999997,shift_kHz,0.0
+1,Average,field_mT,-0.02600000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.024000000000000007,shift_kHz,0.0
+1,Average,field_mT,-0.022000000000000006,shift_kHz,0.0
+1,Average,field_mT,-0.020000000000000004,shift_kHz,0.0
+1,Average,field_mT,-0.018000000000000002,shift_kHz,0.0
+1,Average,field_mT,-0.016,shift_kHz,0.0
+1,Average,field_mT,-0.013999999999999999,shift_kHz,0.0
+1,Average,field_mT,-0.01200000000000001,shift_kHz,0.0
+1,Average,field_mT,-0.010000000000000009,shift_kHz,0.0
+1,Average,field_mT,-0.008000000000000007,shift_kHz,0.0
+1,Average,field_mT,-0.006000000000000005,shift_kHz,0.0
+1,Average,field_mT,-0.0040000000000000036,shift_kHz,0.0
+1,Average,field_mT,-0.0020000000000000018,shift_kHz,0.0
+1,Average,field_mT,0.0,shift_kHz,0.0
+1,Average,field_mT,0.0020000000000000018,shift_kHz,0.0
+1,Average,field_mT,0.0040000000000000036,shift_kHz,0.0
+1,Average,field_mT,0.0059999999999999915,shift_kHz,0.0
+1,Average,field_mT,0.007999999999999993,shift_kHz,0.0
+1,Average,field_mT,0.009999999999999995,shift_kHz,0.0
+1,Average,field_mT,0.011999999999999997,shift_kHz,0.0
+1,Average,field_mT,0.013999999999999999,shift_kHz,0.0
+1,Average,field_mT,0.016,shift_kHz,0.0
+1,Average,field_mT,0.018000000000000002,shift_kHz,0.0
+1,Average,field_mT,0.01999999999999999,shift_kHz,0.0
+1,Average,field_mT,0.021999999999999992,shift_kHz,0.0
+1,Average,field_mT,0.023999999999999994,shift_kHz,0.0
+1,Average,field_mT,0.025999999999999995,shift_kHz,0.0
+1,Average,field_mT,0.027999999999999997,shift_kHz,0.0
+1,Average,field_mT,0.03,shift_kHz,0.0
+1,Average,field_mT,0.032,shift_kHz,0.0
+1,Average,field_mT,0.034,shift_kHz,0.0
+1,Average,field_mT,0.036000000000000004,shift_kHz,0.0
+1,Average,field_mT,0.038000000000000006,shift_kHz,0.0
+1,Average,field_mT,0.04000000000000001,shift_kHz,0.0
+1,Average,field_mT,0.04200000000000001,shift_kHz,0.0
+1,Average,field_mT,0.04400000000000001,shift_kHz,0.0
+1,Average,field_mT,0.045999999999999985,shift_kHz,0.0
+1,Average,field_mT,0.04799999999999999,shift_kHz,0.0
+1,Average,field_mT,0.04999999999999999,shift_kHz,0.0
+1,Average,field_mT,0.05199999999999999,shift_kHz,0.0
+1,Average,field_mT,0.05399999999999999,shift_kHz,0.0
+1,Average,field_mT,0.055999999999999994,shift_kHz,0.0
+1,Average,field_mT,0.057999999999999996,shift_kHz,0.0
+1,Average,field_mT,0.06,shift_kHz,0.0
+1,Average,field_mT,0.062,shift_kHz,0.0
+1,Average,field_mT,0.064,shift_kHz,0.0
+1,Average,field_mT,0.066,shift_kHz,0.0
+1,Average,field_mT,0.068,shift_kHz,0.0
+1,Average,field_mT,0.07,shift_kHz,0.0
+1,Average,field_mT,0.07200000000000001,shift_kHz,0.0
+1,Average,field_mT,0.07400000000000001,shift_kHz,0.0
+1,Average,field_mT,0.07599999999999998,shift_kHz,0.0
+1,Average,field_mT,0.07799999999999999,shift_kHz,0.0
+1,Average,field_mT,0.07999999999999999,shift_kHz,0.0
+1,Average,field_mT,0.08199999999999999,shift_kHz,0.0
+1,Average,field_mT,0.08399999999999999,shift_kHz,0.0
+1,Average,field_mT,0.086,shift_kHz,0.0
+1,Average,field_mT,0.088,shift_kHz,0.0
+1,Average,field_mT,0.09,shift_kHz,0.0
+1,Average,field_mT,0.092,shift_kHz,0.0
+1,Average,field_mT,0.094,shift_kHz,0.0
+1,Average,field_mT,0.096,shift_kHz,0.0
+1,Average,field_mT,0.098,shift_kHz,0.0
+1,Average,field_mT,0.1,shift_kHz,0.0
+2,Differential field,mismatch_pT,0.0,residual_uHz,0.0
+2,Differential field,mismatch_pT,1.0,residual_uHz,2.0000000000000004
+2,Differential field,mismatch_pT,10.0,residual_uHz,20.0
+2,Differential field,mismatch_pT,100.0,residual_uHz,200.0

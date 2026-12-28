@@ -1,0 +1,190 @@
+{
+  "003": {
+    "experiment": "EXP-003",
+    "model": "effective_two_level_nuclear_clock_transition",
+    "initial_state": "|+> = (|0> + |1>)/sqrt(2)",
+    "basis_convention": {
+      "ket_0": "selected 229gTh3+ nuclear-ground-state component",
+      "ket_1": "selected 229mTh3+ nuclear-isomer component",
+      "hyperfine_pair": "not yet selected; unresolved effective model"
+    },
+    "measured_input": {
+      "isomer_half_life_central_s": 1400.0,
+      "isomer_half_life_lower_s": 1100.0,
+      "isomer_half_life_upper_s": 2000.0,
+      "source": "Yamaguchi et al., Nature 629 (2024), DOI 10.1038/s41586-024-07296-1"
+    },
+    "derived_T1_s": {
+      "central": 2019.773057244549,
+      "lower": 1586.9645449778598,
+      "upper": 2885.3900817779268,
+      "equation": "T1 = t_half / ln(2)"
+    },
+    "equations": {
+      "population": "P_1(t) = 0.5*exp(-t/T1) for initial |+>",
+      "coherence": "C(t) = exp(-t/T2), normalized to C(0)=1",
+      "relation": "1/T2 = 1/(2*T1) + 1/Tphi",
+      "ideal_no_pure_dephasing_limit": "T2 = 2*T1"
+    },
+    "pure_dephasing_scenarios": [
+      {
+        "Tphi_s": 100.0,
+        "T1_s": 2019.773057244549,
+        "T2_s": 97.58427621690254,
+        "coherence_at_1000s": 3.5444142034796246e-05,
+        "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+        "Tphi_status": "illustrative_assumption_not_measured"
+      },
+      {
+        "Tphi_s": 1000.0,
+        "T1_s": 2019.773057244549,
+        "T2_s": 801.5694315952542,
+        "coherence_at_1000s": 0.28720685764885645,
+        "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+        "Tphi_status": "illustrative_assumption_not_measured"
+      },
+      {
+        "Tphi_s": 10000.0,
+        "T1_s": 2019.773057244549,
+        "T2_s": 2877.2626134403336,
+        "coherence_at_1000s": 0.7064148806187384,
+        "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+        "Tphi_status": "illustrative_assumption_not_measured"
+      },
+      {
+        "Tphi_s": null,
+        "T1_s": 2019.773057244549,
+        "T2_s": 4039.546114489098,
+        "coherence_at_1000s": 0.7807091821557101,
+        "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+        "Tphi_status": "ideal_no_pure_dephasing_limit"
+      }
+    ],
+    "limitations": [
+      "Finite Tphi values are illustrative assumptions, not measured Th-229 values.",
+      "No specific hyperfine (F,mF) pair has been selected.",
+      "No Zeeman, magnetic-field, electric-field, laser, motional or transport noise is included.",
+      "This is not a gate-fidelity or QCCD-performance result.",
+      "The measured isomer half-life is a population-decay input, not a direct measurement of T2."
+    ]
+  },
+  "004": {
+    "experiment": "EXP-004",
+    "candidate": "stretched-state 5f 2F5/2 nuclear clock pair",
+    "ground_state": {
+      "I": 2.5,
+      "J": 2.5,
+      "F": 5,
+      "mF_branches": [
+        5,
+        -5
+      ],
+      "description": "229gTh3+ |5f 2F5/2, I=5/2; F=5, mF=+/-5>",
+      "hyperfine_shift_MHz": 1080.075,
+      "hyperfine_shift_uncertainty_MHz": 1.3285330255586423,
+      "constants_status": "measured_in_5f_2F5/2"
+    },
+    "isomer_state": {
+      "I": 1.5,
+      "J": 2.5,
+      "F": 4,
+      "mF_branches": [
+        4,
+        -4
+      ],
+      "description": "229mTh3+ |5f 2F5/2, I=3/2; F=4, mF=+/-4>",
+      "hyperfine_shift_MHz": -205.91702500000008,
+      "hyperfine_shift_uncertainty_MHz": 7.850249442692888,
+      "constants_status": "derived_by_ratio_transfer_not_direct_5f_measurement"
+    },
+    "hyperfine_transition_offset": {
+      "value_MHz": -1285.992025,
+      "uncertainty_MHz": 7.961872663670276,
+      "meaning": "isomer F=4 shift minus ground F=5 shift, relative to nuclear hyperfine centres"
+    },
+    "first_order_zeeman_model": {
+      "slope_kHz_per_mT": 4.0,
+      "status": "theoretical_estimate_from_Campbell_2012",
+      "plus_branch": "+slope * B",
+      "minus_branch": "-slope * B",
+      "averaging": "common static first-order shift cancels when both branches experience the same field"
+    },
+    "candidate_pair_status": "literature_proposed_clock_transition_candidate_not_validated_computational_qubit",
+    "mismatch_sensitivity": [
+      {
+        "field_difference_between_branches_pT": 0.0,
+        "averaged_residual_shift_Hz": 0.0,
+        "status": "illustrative_sensitivity_calculation"
+      },
+      {
+        "field_difference_between_branches_pT": 1.0,
+        "averaged_residual_shift_Hz": 2.0000000000000003e-06,
+        "status": "illustrative_sensitivity_calculation"
+      },
+      {
+        "field_difference_between_branches_pT": 10.0,
+        "averaged_residual_shift_Hz": 2e-05,
+        "status": "illustrative_sensitivity_calculation"
+      },
+      {
+        "field_difference_between_branches_pT": 100.0,
+        "averaged_residual_shift_Hz": 0.0002,
+        "status": "illustrative_sensitivity_calculation"
+      }
+    ],
+    "limitations": [
+      "The isomer 5f hyperfine constants are ratio-transferred estimates, not direct measurements in this level.",
+      "The approximately 4 kHz/mT first-order differential Zeeman slope is a theoretical estimate from the 2012 proposal.",
+      "The virtual clock transition averages two opposite stretched-state branches; neither branch alone is first-order field-insensitive.",
+      "This does not calculate the nuclear M1 matrix element, Rabi frequency, gate fidelity, or QCCD operation.",
+      "A computational-qubit control protocol must establish state preparation, branch selection, polarization coupling, and readout."
+    ]
+  },
+  "005": {
+    "pi_pulse_s_at_reference": 0.5
+  },
+  "006": {
+    "eta_1MHz_aligned": 0.19891172605725324
+  },
+  "007": {
+    "final_nbar": {
+      "0.5": 1.687595722546781,
+      "2.0": 0.05090572859876157,
+      "5.0": 0.050000000277064485
+    }
+  },
+  "008": {
+    "eta_copropagating": 0.19891614139893524,
+    "eta_counterpropagating": 0.0199888211873273
+  },
+  "009": {
+    "final_isomer": 0.9933555062550344,
+    "rabi_Hz": 124.99999999999999
+  },
+  "010": {
+    "recommended_residual_GHz": 0.149500000057742,
+    "independent_optical_sum_uncertainty_GHz": 16.970562748477143
+  },
+  "011": {
+    "recommended_matching_ratio": 57600000000.0,
+    "uncertainty": 16600000000.0
+  },
+  "012": {
+    "selected_first_leg": 0.03571428571428571,
+    "selected_second_leg": 0.14285714285714285
+  },
+  "013": {
+    "999999999.9999999": {
+      "final_isomer_no_jump": 0.9689823530634296,
+      "final_spontaneous_event_probability": 0.024303363020436453,
+      "final_electronic_leakage_probability": 0.006562899726875158,
+      "average_intermediate_population": 6.075840755109114e-09
+    },
+    "300000000.0": {
+      "final_isomer_no_jump": 0.9859471030672936,
+      "final_spontaneous_event_probability": 0.007419297553137029,
+      "final_electronic_leakage_probability": 0.00661972854967645,
+      "average_intermediate_population": 6.182747960947524e-09
+    }
+  }
+}
