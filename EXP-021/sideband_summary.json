@@ -1,0 +1,681 @@
+{
+  "status": "effective theoretical model; not a demonstrated nuclear sideband",
+  "mode": {
+    "frequency_hz": 1000000.0,
+    "beam_angle_deg": 0.0,
+    "mode_angle_deg": 0.0,
+    "mass_kg": 3.803135075e-25,
+    "wavelength1_nm": 269.66,
+    "wavelength2_nm": 329.91
+  },
+  "noise": {
+    "heating_quanta_s": 0.0,
+    "electronic_loss_s": 1.6666666666666667,
+    "scattering_loss_s": 5.05,
+    "nuclear_decay_s": 0.0004951051289713895,
+    "pure_dephasing_s": 0.0
+  },
+  "nominal_pi_s": 0.004,
+  "geometry": {
+    "co": {
+      "eta": 0.1989161413989352,
+      "zero_point_m": 4.6974511593315615e-09,
+      "k_eff_rad_m": 42345547.543114975
+    },
+    "counter": {
+      "eta": 0.019988821187327317,
+      "zero_point_m": 4.6974511593315615e-09,
+      "k_eff_rad_m": 4255248.327088874
+    }
+  },
+  "rates": [
+    {
+      "geometry": "co",
+      "n": 0,
+      "sideband": -1,
+      "rabi_hz": 0.0,
+      "pi_s": null
+    },
+    {
+      "geometry": "co",
+      "n": 0,
+      "sideband": 0,
+      "rabi_hz": 122.55132497776951,
+      "pi_s": 0.004079923249223937
+    },
+    {
+      "geometry": "co",
+      "n": 0,
+      "sideband": 1,
+      "rabi_hz": 24.37743668790486,
+      "pi_s": 0.020510770119160256
+    },
+    {
+      "geometry": "co",
+      "n": 1,
+      "sideband": -1,
+      "rabi_hz": 24.37743668790486,
+      "pi_s": 0.020510770119160256
+    },
+    {
+      "geometry": "co",
+      "n": 1,
+      "sideband": 0,
+      "rabi_hz": 117.70225933461462,
+      "pi_s": 0.004248006816747287
+    },
+    {
+      "geometry": "co",
+      "n": 1,
+      "sideband": 1,
+      "rabi_hz": 33.79285648236151,
+      "pi_s": 0.014796026499298147
+    },
+    {
+      "geometry": "co",
+      "n": 2,
+      "sideband": -1,
+      "rabi_hz": 33.79285648236151,
+      "pi_s": 0.014796026499298147
+    },
+    {
+      "geometry": "co",
+      "n": 2,
+      "sideband": 0,
+      "rabi_hz": 112.94912671224061,
+      "pi_s": 0.00442677172063353
+    },
+    {
+      "geometry": "co",
+      "n": 2,
+      "sideband": 1,
+      "rabi_hz": 40.56331379059019,
+      "pi_s": 0.012326409094219249
+    },
+    {
+      "geometry": "co",
+      "n": 3,
+      "sideband": -1,
+      "rabi_hz": 40.56331379059019,
+      "pi_s": 0.012326409094219249
+    },
+    {
+      "geometry": "co",
+      "n": 3,
+      "sideband": 0,
+      "rabi_hz": 108.29066182984856,
+      "pi_s": 0.00461720328928845
+    },
+    {
+      "geometry": "co",
+      "n": 3,
+      "sideband": 1,
+      "rabi_hz": 45.89924050469597,
+      "pi_s": 0.010893426438044107
+    },
+    {
+      "geometry": "co",
+      "n": 4,
+      "sideband": -1,
+      "rabi_hz": 45.89924050469597,
+      "pi_s": 0.010893426438044107
+    },
+    {
+      "geometry": "co",
+      "n": 4,
+      "sideband": 0,
+      "rabi_hz": 103.72561192268063,
+      "pi_s": 0.004820410222045362
+    },
+    {
+      "geometry": "co",
+      "n": 4,
+      "sideband": 1,
+      "rabi_hz": 50.28075202928643,
+      "pi_s": 0.009944163120487357
+    },
+    {
+      "geometry": "co",
+      "n": 5,
+      "sideband": -1,
+      "rabi_hz": 50.28075202928643,
+      "pi_s": 0.009944163120487357
+    },
+    {
+      "geometry": "co",
+      "n": 5,
+      "sideband": 0,
+      "rabi_hz": 99.25273664297403,
+      "pi_s": 0.005037644471190451
+    },
+    {
+      "geometry": "co",
+      "n": 5,
+      "sideband": 1,
+      "rabi_hz": 53.95987114582487,
+      "pi_s": 0.009266145181273054
+    },
+    {
+      "geometry": "counter",
+      "n": 0,
+      "sideband": -1,
+      "rabi_hz": 0.0,
+      "pi_s": null
+    },
+    {
+      "geometry": "counter",
+      "n": 0,
+      "sideband": 0,
+      "rabi_hz": 124.9750304334705,
+      "pi_s": 0.0040007991857715225
+    },
+    {
+      "geometry": "counter",
+      "n": 0,
+      "sideband": 1,
+      "rabi_hz": 2.498103536215431,
+      "pi_s": 0.20015183228053404
+    },
+    {
+      "geometry": "counter",
+      "n": 1,
+      "sideband": -1,
+      "rabi_hz": 2.498103536215431,
+      "pi_s": 0.20015183228053404
+    },
+    {
+      "geometry": "counter",
+      "n": 1,
+      "sideband": 0,
+      "rabi_hz": 124.92509628857765,
+      "pi_s": 0.0040023983559316
+    },
+    {
+      "geometry": "counter",
+      "n": 1,
+      "sideband": 1,
+      "rabi_hz": 3.532146120388875,
+      "pi_s": 0.14155699763206625
+    },
+    {
+      "geometry": "counter",
+      "n": 2,
+      "sideband": -1,
+      "rabi_hz": 3.532146120388875,
+      "pi_s": 0.14155699763206625
+    },
+    {
+      "geometry": "counter",
+      "n": 2,
+      "sideband": 0,
+      "rabi_hz": 124.87517211935283,
+      "pi_s": 0.004003998485160136
+    },
+    {
+      "geometry": "counter",
+      "n": 2,
+      "sideband": 1,
+      "rabi_hz": 4.325113559736048,
+      "pi_s": 0.11560390105237235
+    },
+    {
+      "geometry": "counter",
+      "n": 3,
+      "sideband": -1,
+      "rabi_hz": 4.325113559736048,
+      "pi_s": 0.11560390105237235
+    },
+    {
+      "geometry": "counter",
+      "n": 3,
+      "sideband": 0,
+      "rabi_hz": 124.8252579244674,
+      "pi_s": 0.004005599574266879
+    },
+    {
+      "geometry": "counter",
+      "n": 3,
+      "sideband": 1,
+      "rabi_hz": 4.993213097141056,
+      "pi_s": 0.10013592255581541
+    },
+    {
+      "geometry": "counter",
+      "n": 4,
+      "sideband": -1,
+      "rabi_hz": 4.993213097141056,
+      "pi_s": 0.10013592255581541
+    },
+    {
+      "geometry": "counter",
+      "n": 4,
+      "sideband": 0,
+      "rabi_hz": 124.77535370259291,
+      "pi_s": 0.004007201624062475
+    },
+    {
+      "geometry": "counter",
+      "n": 4,
+      "sideband": 1,
+      "rabi_hz": 5.581466464174136,
+      "pi_s": 0.08958219192202611
+    },
+    {
+      "geometry": "counter",
+      "n": 5,
+      "sideband": -1,
+      "rabi_hz": 5.581466464174136,
+      "pi_s": 0.08958219192202611
+    },
+    {
+      "geometry": "counter",
+      "n": 5,
+      "sideband": 0,
+      "rabi_hz": 124.72545945240101,
+      "pi_s": 0.004008804635358469
+    },
+    {
+      "geometry": "counter",
+      "n": 5,
+      "sideband": 1,
+      "rabi_hz": 6.112968375820413,
+      "pi_s": 0.0817933235149275
+    }
+  ],
+  "thermal": [
+    {
+      "nbar": 0.0,
+      "eta_rms": 0.1989161413989352,
+      "-1": 0.0,
+      "thermal_tail": 0.0,
+      "0": 1.0,
+      "1": 1.0
+    },
+    {
+      "nbar": 0.05,
+      "eta_rms": 0.20862500914306825,
+      "-1": 0.04683528527033179,
+      "thermal_tail": 5.9988848634665935e-133,
+      "0": 0.999788787740974,
+      "1": 0.9835409906769679
+    },
+    {
+      "nbar": 0.5,
+      "eta_rms": 0.2813099049412985,
+      "-1": 0.27903596883491544,
+      "thermal_tail": 1.940325217482622e-48,
+      "0": 0.9963103687958784,
+      "1": 0.8371079065047464
+    },
+    {
+      "nbar": 2.0,
+      "eta_rms": 0.44479001398997925,
+      "-1": 0.3828487825293896,
+      "thermal_tail": 2.4596544265798157e-18,
+      "0": 0.9681143539544209,
+      "1": 0.5742731737940842
+    },
+    {
+      "nbar": 5.0,
+      "eta_rms": 0.6597302057655485,
+      "-1": 0.44046352841930214,
+      "thermal_tail": 1.2074673472413721e-08,
+      "0": 0.8736642804667566,
+      "1": 0.5285562345887682
+    }
+  ],
+  "open_cases": {
+    "carrier_cooled": {
+      "sideband": 0,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "initial_nbar": 0.05,
+      "fock": null,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.004079923249223937,
+      "ground": 0.00020624111927876896,
+      "isomer": 0.9727623434611518,
+      "outside": 0.027031415419569115,
+      "survival": 0.9729685845804305,
+      "nbar_active": 0.050000000000000024,
+      "top_active_probability": 9.508486234112913e-42,
+      "trace": 0.9999999999999997
+    },
+    "blue_n0_ideal": {
+      "sideband": 1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0,
+        "electronic_loss_s": 0,
+        "scattering_loss_s": 0,
+        "nuclear_decay_s": 0,
+        "pure_dephasing_s": 0
+      },
+      "initial_nbar": 0.0,
+      "fock": 0,
+      "thermal_tail": 0.0,
+      "time_s": 0.020510770119160256,
+      "ground": -3.207724341014011e-17,
+      "isomer": 1.0000000000000002,
+      "outside": 0.0,
+      "survival": 1.0000000000000002,
+      "nbar_active": 1.0,
+      "top_active_probability": 0.0,
+      "trace": 1.0000000000000002
+    },
+    "red_n1_ideal": {
+      "sideband": -1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0,
+        "electronic_loss_s": 0,
+        "scattering_loss_s": 0,
+        "nuclear_decay_s": 0,
+        "pure_dephasing_s": 0
+      },
+      "initial_nbar": 0.0,
+      "fock": 1,
+      "thermal_tail": 0.0,
+      "time_s": 0.020510770119160256,
+      "ground": -3.207724341014011e-17,
+      "isomer": 1.0000000000000002,
+      "outside": 0.0,
+      "survival": 1.0000000000000002,
+      "nbar_active": -3.20772434101401e-17,
+      "top_active_probability": 0.0,
+      "trace": 1.0000000000000002
+    },
+    "red_n0_dark": {
+      "sideband": -1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0,
+        "electronic_loss_s": 0,
+        "scattering_loss_s": 0,
+        "nuclear_decay_s": 0,
+        "pure_dephasing_s": 0
+      },
+      "initial_nbar": 0.0,
+      "fock": 0,
+      "thermal_tail": 0.0,
+      "time_s": 0.020510770119160256,
+      "ground": 1.0,
+      "isomer": 0.0,
+      "outside": 0.0,
+      "survival": 1.0,
+      "nbar_active": 0.0,
+      "top_active_probability": 0.0,
+      "trace": 1.0
+    },
+    "blue_cooled_nominal": {
+      "sideband": 1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "initial_nbar": 0.05,
+      "fock": null,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.020510770119160256,
+      "ground": 0.01434340096843725,
+      "isomer": 0.8569608891297821,
+      "outside": 0.12869570990178053,
+      "survival": 0.8713042900982192,
+      "nbar_active": 1.0335431406400846,
+      "top_active_probability": 1.7625490904697272e-40,
+      "trace": 0.9999999999999998
+    },
+    "blue_heating_10": {
+      "sideband": 1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 10.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "initial_nbar": 0.05,
+      "fock": null,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.020510770119160256,
+      "ground": 0.05408405345605852,
+      "isomer": 0.8172202366421606,
+      "outside": 0.1286957099017805,
+      "survival": 0.8713042900982191,
+      "nbar_active": 1.1930402688726442,
+      "top_active_probability": 2.534934282863691e-21,
+      "trace": 0.9999999999999996
+    },
+    "blue_heating_100": {
+      "sideband": 1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 100.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "initial_nbar": 0.05,
+      "fock": null,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.020510770119160256,
+      "ground": 0.2821172877629289,
+      "isomer": 0.5891870023352899,
+      "outside": 0.12869570990178036,
+      "survival": 0.8713042900982186,
+      "nbar_active": 2.777260856368249,
+      "top_active_probability": 5.141217366672088e-06,
+      "trace": 0.9999999999999991
+    },
+    "blue_counter_nominal": {
+      "sideband": 1,
+      "mode": {
+        "frequency_hz": 1000000.0,
+        "beam_angle_deg": 180.0,
+        "mode_angle_deg": 0.0,
+        "mass_kg": 3.803135075e-25,
+        "wavelength1_nm": 269.66,
+        "wavelength2_nm": 329.91
+      },
+      "noise": {
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "initial_nbar": 0.05,
+      "fock": null,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.20015183228053404,
+      "ground": 0.004836633948692862,
+      "isomer": 0.25587166110765397,
+      "outside": 0.7392917049436528,
+      "survival": 0.26070829505634685,
+      "nbar_active": 1.0314981499841147,
+      "top_active_probability": 2.6625254016497194e-41,
+      "trace": 0.9999999999999998
+    }
+  },
+  "cutoff_checks": [
+    {
+      "cutoff": 16,
+      "thermal_tail": 6.990227081167601e-22,
+      "time_s": 0.020510770119160256,
+      "ground": 0.2822558850828748,
+      "isomer": 0.5890484050153436,
+      "outside": 0.12869570990178034,
+      "survival": 0.8713042900982184,
+      "nbar_active": 2.7625768357487934,
+      "top_active_probability": 0.002068756787550427,
+      "trace": 0.9999999999999988
+    },
+    {
+      "cutoff": 24,
+      "thermal_tail": 1.8481487648645037e-32,
+      "time_s": 0.020510770119160256,
+      "ground": 0.2821517941344501,
+      "isomer": 0.5891524959637682,
+      "outside": 0.1286957099017804,
+      "survival": 0.8713042900982183,
+      "nbar_active": 2.7765651237637266,
+      "top_active_probability": 0.00010497562515000682,
+      "trace": 0.9999999999999987
+    },
+    {
+      "cutoff": 32,
+      "thermal_tail": 4.886327464628892e-43,
+      "time_s": 0.020510770119160256,
+      "ground": 0.28211728776292894,
+      "isomer": 0.5891870023352895,
+      "outside": 0.1286957099017804,
+      "survival": 0.8713042900982185,
+      "nbar_active": 2.777260856368249,
+      "top_active_probability": 5.141217366672089e-06,
+      "trace": 0.9999999999999989
+    },
+    {
+      "cutoff": 48,
+      "thermal_tail": 3.4156538570701906e-64,
+      "time_s": 0.020510770119160256,
+      "ground": 0.2821152808268365,
+      "isomer": 0.5891890092713928,
+      "outside": 0.12869570990178192,
+      "survival": 0.8713042900982294,
+      "nbar_active": 2.7772967315025903,
+      "top_active_probability": 1.1060048257275223e-08,
+      "trace": 1.0000000000000113
+    }
+  ],
+  "weak_sideband_thermometry": [
+    {
+      "nbar": 0.0,
+      "red_blue_ratio": 0.0,
+      "expected": 0.0
+    },
+    {
+      "nbar": 0.05,
+      "red_blue_ratio": 0.047619047619047596,
+      "expected": 0.047619047619047616
+    },
+    {
+      "nbar": 0.5,
+      "red_blue_ratio": 0.33333333333333337,
+      "expected": 0.3333333333333333
+    },
+    {
+      "nbar": 2.0,
+      "red_blue_ratio": 0.6666666666666659,
+      "expected": 0.6666666666666666
+    },
+    {
+      "nbar": 5.0,
+      "red_blue_ratio": 0.833333333290678,
+      "expected": 0.8333333333333334
+    }
+  ],
+  "spin_motion_half_blue": {
+    "ideal": {
+      "survival": 0.9999999999999998,
+      "negativity": 0.5000000000000002,
+      "spin_purity": 0.5
+    },
+    "nominal": {
+      "survival": 0.9334368163396061,
+      "negativity": 0.4999991295143003,
+      "spin_purity": 0.5000000000027159
+    },
+    "heating_100": {
+      "survival": 0.9334368163396053,
+      "negativity": 0.14041188050250297,
+      "spin_purity": 0.5073951008688744
+    }
+  },
+  "spectral_centers": [
+    {
+      "sideband": -1,
+      "offset_hz": 0.0,
+      "absolute_detuning_hz": -1000000.0,
+      "pulse_s": 0.020510770119160256,
+      "full_coherent": 0.04683528428005633,
+      "resolved_coherent": 0.04683528527033179
+    },
+    {
+      "sideband": 0,
+      "offset_hz": 0.0,
+      "absolute_detuning_hz": 0.0,
+      "pulse_s": 0.004079923249223937,
+      "full_coherent": 0.9997887871191117,
+      "resolved_coherent": 0.999788787740974
+    },
+    {
+      "sideband": 1,
+      "offset_hz": 0.0,
+      "absolute_detuning_hz": 1000000.0,
+      "pulse_s": 0.020510770119160256,
+      "full_coherent": 0.9835408970135737,
+      "resolved_coherent": 0.9835409906769679
+    }
+  ]
+}

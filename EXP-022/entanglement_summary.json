@@ -1,0 +1,1203 @@
+{
+  "status": "effective MS sensitivity model; no demonstrated nuclear two-ion gate",
+  "collective_modes": {
+    "com": {
+      "frequency_hz": 1000000.0,
+      "participation": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "eta1": 0.1406549524706492,
+      "eta2": 0.1406549524706492
+    },
+    "stretch": {
+      "frequency_hz": 1732050.8075688772,
+      "participation": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "eta1": 0.10687465225082791,
+      "eta2": -0.10687465225082791
+    }
+  },
+  "target": "(|gg> + i|mm>)/sqrt(2); convert to Phi+ with local -pi/2 phase",
+  "analytic_cases": {
+    "ideal_com": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.0,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 0.0,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.9999999999999989,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.9999999999999988,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.9999999999999989,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 35.163738117662305,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 7.498798913309288e-33,
+      "eta_rms": 0.1406549524706492
+    },
+    "thermal_nbar_5": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 5.0,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 0.0,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.9999999999999989,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.9999999999999988,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.9999999999999989,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 35.163738117662305,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 5.0,
+      "eta_rms": 0.46649970225041565
+    },
+    "nominal_two_tone_loss": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.5120924799008173,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.5120924799008172,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.5120924799008173,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.14752015869016902
+    },
+    "electronic_loss_only": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.9095597170227833,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 0.9095597170227843,
+      "outside_probability": 0.09044028297721574,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.9095597170227832,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.9095597170227833,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 31.98351969176422,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.14752015869016902
+    },
+    "single_tone_loss_proxy": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 5.05,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.6824798100369582,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 0.682479810036959,
+      "outside_probability": 0.317520189963041,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.6824798100369581,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.6824798100369582,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 23.998541310731543,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.14752015869016902
+    },
+    "heating_1": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 1.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9860295201782245,
+      "unconditional_bell_fidelity": 0.5049383022434806,
+      "conditional_concurrence": 0.972155930252917,
+      "conditional_negativity": 0.4860779663790293,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.4930888093386026,
+      "Pmm_conditional": 0.49308880933860255,
+      "coherence_gg_mm_abs": 0.49298915704042634,
+      "coherence_gg_mm_imag": -0.49294071083962215,
+      "conditional_entanglement_fidelity": 0.9860295201782244,
+      "unconditional_entanglement_fidelity": 0.5049383022434805,
+      "conditional_average_gate_fidelity": 0.9888236161425794,
+      "unconditional_average_gate_fidelity": 0.5063691377749479,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.07843838720029918,
+      "eta_rms": 0.14752015869016902
+    },
+    "heating_10": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.8795052148994686,
+      "unconditional_bell_fidelity": 0.45038800658357064,
+      "conditional_concurrence": 0.7657626942923423,
+      "conditional_negativity": 0.3828813496102196,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.4457778425437468,
+      "Pmm_conditional": 0.4457778425437468,
+      "coherence_gg_mm_abs": 0.4371035070664725,
+      "coherence_gg_mm_imag": -0.43372737235572195,
+      "conditional_entanglement_fidelity": 0.8795052148994685,
+      "unconditional_entanglement_fidelity": 0.4503880065835706,
+      "conditional_average_gate_fidelity": 0.9036041719195748,
+      "unconditional_average_gate_fidelity": 0.46272890124702,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.3343838720029918,
+      "eta_rms": 0.14752015869016902
+    },
+    "heating_100": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 100.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.496048694236639,
+      "unconditional_bell_fidelity": 0.254022805983203,
+      "conditional_concurrence": 0.09765963923701854,
+      "conditional_negativity": 0.048829819618509324,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.3754234314248654,
+      "Pmm_conditional": 0.3754234314248654,
+      "coherence_gg_mm_abs": 0.17340638819364346,
+      "coherence_gg_mm_imag": -0.12062526281177366,
+      "conditional_entanglement_fidelity": 0.49604869423663894,
+      "unconditional_entanglement_fidelity": 0.254022805983203,
+      "conditional_average_gate_fidelity": 0.5968389553893111,
+      "unconditional_average_gate_fidelity": 0.3056367407667259,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 2.8938387200299176,
+      "eta_rms": 0.14752015869016902
+    },
+    "amplitude2_minus_5pct": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 0.95,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 52.47331713802155,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.1412240126469215e-05,
+        "XX_phase_estimate_rad": -2.069107513053756e-05
+      },
+      "conditional_bell_fidelity": 0.9984586668665629,
+      "unconditional_bell_fidelity": 0.5113031747941628,
+      "conditional_concurrence": 0.9969173337331269,
+      "conditional_negativity": 0.498458666866564,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.539229547863922,
+      "Pmm_conditional": 0.4607704521360772,
+      "coherence_gg_mm_abs": 0.49845866686656354,
+      "coherence_gg_mm_imag": -0.49845866686656354,
+      "conditional_entanglement_fidelity": 0.9984586668665629,
+      "unconditional_entanglement_fidelity": 0.5113031747941628,
+      "conditional_average_gate_fidelity": 0.9987669334932503,
+      "unconditional_average_gate_fidelity": 0.5114610358154937,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7461282552275758,
+      "max_residual_displacement": 1.1940306291686693e-16,
+      "mean_coherent_excess_phonons": 7.133232466285461e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.14752015869016902
+    },
+    "phase2_0p1rad": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.1,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.2217682180994074e-05,
+        "XX_phase_estimate_rad": -2.178007908477638e-05
+      },
+      "conditional_bell_fidelity": 0.9975020826390117,
+      "unconditional_bell_fidelity": 0.5108133152048421,
+      "conditional_concurrence": 0.9999999863425526,
+      "conditional_negativity": 0.49999999999999956,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.4999999999999996,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49750208263901247,
+      "conditional_entanglement_fidelity": 0.9950104048691673,
+      "unconditional_entanglement_fidelity": 0.5095373457565686,
+      "conditional_average_gate_fidelity": 0.9960083238953338,
+      "unconditional_average_gate_fidelity": 0.5100483725854185,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.498798913309288e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.14752015869016902
+    },
+    "detuning_plus_1hz": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 1.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 36.163738117662305,
+        "delta_rad_s": 227.22346799358613,
+        "gate_time_s": 0.02843838720029918
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732086.9713069949,
+        "max_residual_displacement_bound": 3.361906065583635e-05,
+        "XX_phase_estimate_rad": -2.1780068061454565e-05
+      },
+      "conditional_bell_fidelity": 0.9940651013827917,
+      "unconditional_bell_fidelity": 0.5090532629499717,
+      "conditional_concurrence": 0.9881386913012482,
+      "conditional_negativity": 0.49406934818406145,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.5404419299911523,
+      "Pmm_conditional": 0.455452539101337,
+      "coherence_gg_mm_abs": 0.4961221136378163,
+      "coherence_gg_mm_imag": -0.4961178668365474,
+      "conditional_entanglement_fidelity": 0.9940651013827919,
+      "unconditional_entanglement_fidelity": 0.5090532629499719,
+      "conditional_average_gate_fidelity": 0.9952520811062335,
+      "unconditional_average_gate_fidelity": 0.5096611063401411,
+      "gate_time_s": 0.02843838720029918,
+      "attempt_rate_upper_bound_hz": 35.163738117662305,
+      "surviving_attempt_rate_upper_bound_hz": 18.007085855256605,
+      "ideal_loop_phase_rad": 0.7426752239429372,
+      "max_residual_displacement": 0.08675582610830693,
+      "mean_coherent_excess_phonons": 0.0037632866818673935,
+      "mean_phonons_gg": 0.053763286681867396,
+      "eta_rms": 0.14752015869016902
+    },
+    "duration_plus_5pct": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.05
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.1406549524706492,
+          "eta2": 0.1406549524706492
+        },
+        "g1_rad_s": 55.23507067160163,
+        "g2_rad_s": 55.23507067160163,
+        "nominal_detuning_hz": 35.1637381176623,
+        "actual_detuning_hz": 35.1637381176623,
+        "delta_rad_s": 220.94028268640653,
+        "gate_time_s": 0.02986030656031414
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732085.971306995,
+        "max_residual_displacement_bound": 3.0284010731229948e-05,
+        "XX_phase_estimate_rad": -2.2869073843642305e-05
+      },
+      "conditional_bell_fidelity": 0.9867631703455125,
+      "unconditional_bell_fidelity": 0.4886847086472639,
+      "conditional_concurrence": 0.9736133518893123,
+      "conditional_negativity": 0.4868066759447769,
+      "logical_survival": 0.49524011772364,
+      "outside_probability": 0.5047598822763599,
+      "Pgg_conditional": 0.49281403011953795,
+      "Pmm_conditional": 0.49408241039519596,
+      "coherence_gg_mm_abs": 0.49335845568740955,
+      "coherence_gg_mm_imag": -0.4933149500881457,
+      "conditional_entanglement_fidelity": 0.9867631703455123,
+      "unconditional_entanglement_fidelity": 0.48868470864726377,
+      "conditional_average_gate_fidelity": 0.9894105362764097,
+      "unconditional_average_gate_fidelity": 0.48999579046253894,
+      "gate_time_s": 0.02986030656031414,
+      "attempt_rate_upper_bound_hz": 33.48927439777362,
+      "surviving_attempt_rate_upper_bound_hz": 16.58523219523269,
+      "ideal_loop_phase_rad": 0.7860409472704524,
+      "max_residual_displacement": 0.15643446504023073,
+      "mean_coherent_excess_phonons": 0.012235870926211586,
+      "mean_phonons_gg": 0.06223587092621159,
+      "eta_rms": 0.14752015869016902
+    },
+    "counter_propagating": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 180.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1000000.0,
+          "participation": [
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "eta1": 0.014134231009484481,
+          "eta2": 0.014134231009484481
+        },
+        "g1_rad_s": 5.550499537942186,
+        "g2_rad_s": 5.550499537942186,
+        "nominal_detuning_hz": 3.53355775237112,
+        "actual_detuning_hz": 3.53355775237112,
+        "delta_rad_s": 22.201998151768745,
+        "gate_time_s": 0.2830008931731683
+      },
+      "spectator_indicator": {
+        "mode": "stretch",
+        "detuning_hz": 732054.3411266297,
+        "max_residual_displacement_bound": 3.7256444517921663e-07,
+        "XX_phase_estimate_rad": -2.1887595802448616e-06
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.0012812048526234297,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 0.0012812048526234313,
+      "outside_probability": 0.9987187951473766,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.0012812048526234297,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.0012812048526234297,
+      "gate_time_s": 0.2830008931731683,
+      "attempt_rate_upper_bound_hz": 3.53355775237112,
+      "surviving_attempt_rate_upper_bound_hz": 0.0045272113393630235,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473535e-16,
+      "mean_coherent_excess_phonons": 7.49879891330929e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.014824106544828259
+    },
+    "stretch_compensated": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "stretch",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 0.0
+      },
+      "parameters": {
+        "mode": {
+          "frequency_hz": 1732050.8075688772,
+          "participation": [
+            0.7071067811865475,
+            -0.7071067811865475
+          ],
+          "eta1": 0.10687465225082791,
+          "eta2": -0.10687465225082791
+        },
+        "g1_rad_s": 41.9695777957706,
+        "g2_rad_s": 41.9695777957706,
+        "nominal_detuning_hz": 26.718663062706973,
+        "actual_detuning_hz": 26.718663062706973,
+        "delta_rad_s": 167.8783111830824,
+        "gate_time_s": 0.03742702236459454
+      },
+      "spectator_indicator": {
+        "mode": "com",
+        "detuning_hz": -732024.0889058146,
+        "max_residual_displacement_bound": 4.7959075597787036e-05,
+        "XX_phase_estimate_rad": 4.965232320817815e-05
+      },
+      "conditional_bell_fidelity": 0.9999999999999989,
+      "unconditional_bell_fidelity": 0.41445843247076014,
+      "conditional_concurrence": 0.9999999925494184,
+      "conditional_negativity": 0.4999999999999996,
+      "logical_survival": 0.4144584324707606,
+      "outside_probability": 0.5855415675292395,
+      "Pgg_conditional": 0.4999999999999996,
+      "Pmm_conditional": 0.49999999999999956,
+      "coherence_gg_mm_abs": 0.49999999999999956,
+      "coherence_gg_mm_imag": -0.49999999999999956,
+      "conditional_entanglement_fidelity": 0.9999999999999988,
+      "unconditional_entanglement_fidelity": 0.4144584324707601,
+      "conditional_average_gate_fidelity": 0.9999999999999989,
+      "unconditional_average_gate_fidelity": 0.41445843247076014,
+      "gate_time_s": 0.03742702236459454,
+      "attempt_rate_upper_bound_hz": 26.718663062706977,
+      "surviving_attempt_rate_upper_bound_hz": 11.073775210683944,
+      "ideal_loop_phase_rad": 0.7853981633974483,
+      "max_residual_displacement": 1.2246467991473532e-16,
+      "mean_coherent_excess_phonons": 7.49879891330929e-33,
+      "mean_phonons_gg": 0.05,
+      "eta_rms": 0.11209108092577633
+    }
+  },
+  "numerical_checks": {
+    "ideal": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.0,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 0.0,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "pure_dephasing_s": 0.0
+      },
+      "thermal_tail": 0.0,
+      "cutoff": 16,
+      "analytic_excluding_nuclear_and_dephasing": 0.9999999999999989,
+      "conditional_bell_fidelity": 1.0000000000000004,
+      "unconditional_bell_fidelity": 1.0000000000000004,
+      "conditional_concurrence": 1.0,
+      "conditional_negativity": 0.49999999999999994,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.50000000000006,
+      "Pmm_conditional": 0.4999999999999409,
+      "coherence_gg_mm_abs": 0.5000000000000001,
+      "coherence_gg_mm_imag": -0.5000000000000001,
+      "time_s": 0.02843838720029918,
+      "trace_active": 1.000000000000001,
+      "nbar": 2.8417470073800086e-15,
+      "top_probability": 8.927684015304488e-20,
+      "spin_motion_product_distance": 1.380950475171543e-08
+    },
+    "diffusion_10": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "electronic_loss_s": 0.0,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "pure_dephasing_s": 0.0
+      },
+      "thermal_tail": 1.8481487648645037e-32,
+      "cutoff": 24,
+      "analytic_excluding_nuclear_and_dephasing": 0.8795052148994686,
+      "conditional_bell_fidelity": 0.8795052149009737,
+      "unconditional_bell_fidelity": 0.8795052149009737,
+      "conditional_concurrence": 0.7657626992233227,
+      "conditional_negativity": 0.38288134961166154,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.44577784254544245,
+      "Pmm_conditional": 0.4457778425429185,
+      "coherence_gg_mm_abs": 0.43710350706748197,
+      "coherence_gg_mm_imag": -0.4337273723567933,
+      "time_s": 0.02843838720029918,
+      "trace_active": 1.0000000000000022,
+      "nbar": 0.3343838720068873,
+      "top_probability": 1.3714501909368668e-13,
+      "spin_motion_product_distance": 0.1034062601679889
+    },
+    "detuned": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 1.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 0.0,
+        "electronic_loss_s": 0.0,
+        "scattering_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "pure_dephasing_s": 0.0
+      },
+      "thermal_tail": 6.990227081167601e-22,
+      "cutoff": 16,
+      "analytic_excluding_nuclear_and_dephasing": 0.9940651013827917,
+      "conditional_bell_fidelity": 0.9940651013534024,
+      "unconditional_bell_fidelity": 0.9940651013534024,
+      "conditional_concurrence": 0.9881386957932138,
+      "conditional_negativity": 0.4940693481547178,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.5404419299915453,
+      "Pmm_conditional": 0.4554525390787849,
+      "coherence_gg_mm_abs": 0.49612211361955255,
+      "coherence_gg_mm_imag": -0.49611786681823766,
+      "time_s": 0.02843838720029918,
+      "trace_active": 1.0,
+      "nbar": 0.05376328672707485,
+      "top_probability": 5.311394419740192e-14,
+      "spin_motion_product_distance": 0.06507700670667968
+    },
+    "nominal_plus_nuclear_dephasing": {
+      "gate": {
+        "axial_hz": 1000000.0,
+        "selected_mode": "com",
+        "beam_angle_deg": 0.0,
+        "mode_angle_deg": 0.0,
+        "carrier_pi_s": 0.004,
+        "amplitude1": 1.0,
+        "amplitude2": 1.0,
+        "phase1_rad": 0.0,
+        "phase2_rad": 0.0,
+        "detuning_error_hz": 0.0,
+        "duration_scale": 1.0
+      },
+      "noise": {
+        "nbar": 0.05,
+        "heating_quanta_s": 10.0,
+        "electronic_loss_s": 1.6666666666666667,
+        "scattering_loss_s": 10.1,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "pure_dephasing_s": 1.0
+      },
+      "thermal_tail": 1.8481487648645037e-32,
+      "cutoff": 24,
+      "analytic_excluding_nuclear_and_dephasing": 0.8795052148994686,
+      "conditional_bell_fidelity": 0.8641843311778555,
+      "unconditional_bell_fidelity": 0.4425422972442977,
+      "conditional_concurrence": 0.7349717928079827,
+      "conditional_negativity": 0.36748589640399354,
+      "logical_survival": 0.5120924799008179,
+      "outside_probability": 0.48790752009918215,
+      "Pgg_conditional": 0.44525861989694165,
+      "Pmm_conditional": 0.439796293874368,
+      "coherence_gg_mm_abs": 0.42495843951833795,
+      "coherence_gg_mm_imag": -0.4216568742922009,
+      "time_s": 0.02843838720029918,
+      "trace_active": 0.9999999999999983,
+      "nbar": 0.34850581814753806,
+      "top_probability": 1.7691530680633783e-11,
+      "spin_motion_product_distance": 0.10609783574384732
+    }
+  },
+  "cutoff_checks": [
+    {
+      "cutoff": 12,
+      "thermal_tail": 1.3594663529725564e-16,
+      "conditional_bell_fidelity": 0.500845696985045,
+      "unconditional_bell_fidelity": 0.500845696985045,
+      "conditional_concurrence": 0.10447863209747871,
+      "conditional_negativity": 0.052239318423155434,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.3778906713436919,
+      "Pmm_conditional": 0.3727678567663974,
+      "coherence_gg_mm_abs": 0.17691005436811205,
+      "coherence_gg_mm_imag": -0.1255164329300004,
+      "time_s": 0.02843838720029918,
+      "trace_active": 1.0000000000000024,
+      "nbar": 2.726967770494757,
+      "top_probability": 0.018116339737425564,
+      "spin_motion_product_distance": 0.1670431784215909
+    },
+    {
+      "cutoff": 20,
+      "thermal_tail": 3.594298199396136e-27,
+      "conditional_bell_fidelity": 0.49648375585306304,
+      "unconditional_bell_fidelity": 0.49648375585306304,
+      "conditional_concurrence": 0.09826909216539803,
+      "conditional_negativity": 0.049134547555249417,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.3753615765379955,
+      "Pmm_conditional": 0.37547655147979003,
+      "coherence_gg_mm_abs": 0.1737154835463542,
+      "coherence_gg_mm_imag": -0.12106469184417033,
+      "time_s": 0.02843838720029918,
+      "trace_active": 0.9999999999999953,
+      "nbar": 2.8775467633418153,
+      "top_probability": 0.0016383371599317613,
+      "spin_motion_product_distance": 0.1756033511874145
+    },
+    {
+      "cutoff": 28,
+      "thermal_tail": 9.502978516484917e-38,
+      "conditional_bell_fidelity": 0.4960701049513956,
+      "unconditional_bell_fidelity": 0.4960701049513956,
+      "conditional_concurrence": 0.09768873391817612,
+      "conditional_negativity": 0.048844366959088156,
+      "logical_survival": 1.0,
+      "outside_probability": 0.0,
+      "Pgg_conditional": 0.3754057449841551,
+      "Pmm_conditional": 0.3754427945542032,
+      "coherence_gg_mm_abs": 0.17342009718990203,
+      "coherence_gg_mm_imag": -0.12064583518221658,
+      "time_s": 0.02843838720029918,
+      "trace_active": 0.9999999999999858,
+      "nbar": 2.8922855603739386,
+      "top_probability": 0.00015065332497089446,
+      "spin_motion_product_distance": 0.1764095331316185
+    }
+  ]
+}

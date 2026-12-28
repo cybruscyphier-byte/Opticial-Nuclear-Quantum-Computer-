@@ -1,0 +1,31 @@
+EXP-011: Electron-bridge Rabi-frequency matching
+Source: Yu, Li & She, Chinese Physics B 35, 023701 (2026), Table VIII
+Relative-intensity model; not an experimental laser-power prescription.
+
+Equal-Rabi matching ratios, I330/I269:
+Initial hyperfine state | I330/I269 | relative uncertainty
+F=2, |MF|=2              | 2.880e+11 | 28.82%
+F=3, |MF|=3              | 1.730e+11 | 28.90%
+F=3, |MF|=2              | 5.760e+10 | 28.82%
+
+Recommended pathway:
+|g, 7S1/2, F=3, MF=+/-2> -> |g, 7P1/2, F=3, MF=+/-3>
+-> |m, 7S1/2, F=2, MF=+/-2>
+Required equal-Rabi intensity ratio: I330/I269 = 5.760e+10 +/- 1.66e+10
+Effective |D_EB/D_269| implied by matching: 4.166667e-06
+Reported EB matrix element: 2.39e-06 +/- 3.40e-07 a.u.
+Ordinary 7s-7p reduced E1 matrix element: 2.4375 a.u.
+Published maximum excitation-efficiency benchmark: 27.9%
+This benchmark is cited from prior modelling; it is not computed here.
+
+Relative Omega330/Omega269 for selected fractions of matching intensity:
+Actual I330/I269 as fraction of match | Relative Rabi frequency
+                               0.01 | 0.100000
+                               0.10 | 0.316228
+                               1.00 | 1.000000
+                              10.00 | 3.162278
+                             100.00 | 10.000000
+
+Interpretation: q=1 means equal Rabi frequencies; q<1 means the
+330-nm EB drive is weaker, and q>1 means it is stronger.
+All quantities are theoretical relative comparisons.

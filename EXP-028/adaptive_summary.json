@@ -1,0 +1,4085 @@
+{
+  "status": "theoretical one-slot predictive scheduler; independent optical resources assumed",
+  "runs_per_case": 150,
+  "seed_start": 2801,
+  "cases": {
+    "fifo": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "fifo",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.98,
+      "postcommit_failure_fraction": 0.02,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9428533167296139,
+      "full_delivery_wilson95_high": 0.9931752486770326,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333334,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.3703333333333333,
+      "mean_attempts": 31.686666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.8529980299903215,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8434473414961416,
+      "mean_actual_objective": 0.8444098933583417,
+      "mean_ghz_fidelity": 0.8444098933583417,
+      "mean_normalized_ghz_coherence": 0.7076294219060677,
+      "mean_reference_entanglement_fidelity": 0.8360089653718893,
+      "mean_average_register_fidelity": 0.8456554968206017,
+      "mean_unconditional_destination_ghz_fidelity": 0.8275216954911748,
+      "mean_unconditional_objective": 0.8275216954911748,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0007333333333333333,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.010733333333333334,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.5607333333333335,
+          "standard_error": 0.0007333333333333332,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.3703333333333333,
+          "standard_error": 0.005994074099493287,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 31.686666666666667,
+          "standard_error": 0.4440142959452191,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.8529980299903215,
+          "standard_error": 0.001772319199882194,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8434473414961416,
+          "standard_error": 0.0017524752283896443,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.8444098933583417,
+          "standard_error": 0.007325176265479711,
+          "defined": 147
+        },
+        "ghz_fidelity": {
+          "mean": 0.8444098933583417,
+          "standard_error": 0.007325176265479711,
+          "defined": 147
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.7076294219060677,
+          "standard_error": 0.009123894254254677,
+          "defined": 147
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8360089653718893,
+          "standard_error": 0.007539562695330795,
+          "defined": 147
+        },
+        "average_register_fidelity": {
+          "mean": 0.8456554968206017,
+          "standard_error": 0.007096059007370161,
+          "defined": 147
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8275216954911748,
+          "standard_error": 0.012054898593886362,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8275216954911748,
+          "standard_error": 0.012054898593886362,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "freshest": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "freshest",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333334,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.20331666666666667,
+      "mean_attempts": 31.686666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.904649415099857,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8945204060561213,
+      "mean_actual_objective": 0.9000788978702732,
+      "mean_ghz_fidelity": 0.9000788978702732,
+      "mean_normalized_ghz_coherence": 0.8152319547773642,
+      "mean_reference_entanglement_fidelity": 0.8970455450296665,
+      "mean_average_register_fidelity": 0.903101689439686,
+      "mean_unconditional_destination_ghz_fidelity": 0.8880778458986694,
+      "mean_unconditional_objective": 0.8880778458986694,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0007333333333333333,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.010733333333333334,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.5607333333333335,
+          "standard_error": 0.0007333333333333332,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.20331666666666667,
+          "standard_error": 0.006047352142415499,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 31.686666666666667,
+          "standard_error": 0.4440142959452191,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.904649415099857,
+          "standard_error": 0.00199554222228215,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8945204060561213,
+          "standard_error": 0.0019731989090833882,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.9000788978702732,
+          "standard_error": 0.006594095388792092,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9000788978702732,
+          "standard_error": 0.006594095388792092,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8152319547773642,
+          "standard_error": 0.008803351763038118,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8970455450296665,
+          "standard_error": 0.006688678646149212,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.903101689439686,
+          "standard_error": 0.006295226961081612,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8880778458986694,
+          "standard_error": 0.010670322418504314,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8880778458986694,
+          "standard_error": 0.010670322418504314,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "predictive": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.04766666666666667,
+      "mean_request_elapsed_s": 0.05766666666666668,
+      "mean_wall_elapsed_s": 0.6076666666666667,
+      "mean_mean_resource_age_s": 0.17049999999999998,
+      "mean_attempts": 35.1,
+      "mean_refresh_discarded": 0.8066666666666666,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.8533333333333334,
+      "mean_predicted_conditional_fidelity": 0.9078888584046478,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.897723578569174,
+      "mean_actual_objective": 0.9031163200118694,
+      "mean_ghz_fidelity": 0.9031163200118694,
+      "mean_normalized_ghz_coherence": 0.8212898635541886,
+      "mean_reference_entanglement_fidelity": 0.900242132602839,
+      "mean_average_register_fidelity": 0.9061102424497309,
+      "mean_unconditional_destination_ghz_fidelity": 0.8910747690783777,
+      "mean_unconditional_objective": 0.8910747690783777,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.04766666666666667,
+          "standard_error": 0.00918510449957746,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.05766666666666668,
+          "standard_error": 0.00918510449957746,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.6076666666666667,
+          "standard_error": 0.009185104499577459,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.17049999999999998,
+          "standard_error": 0.005877691681930073,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 35.1,
+          "standard_error": 0.7274576488514526,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.8066666666666666,
+          "standard_error": 0.13763638074108475,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.8533333333333334,
+          "standard_error": 0.1642246147400036,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9078888584046478,
+          "standard_error": 0.0021351385672120932,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.897723578569174,
+          "standard_error": 0.0021112322478181508,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.9031163200118694,
+          "standard_error": 0.006672771956264803,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9031163200118694,
+          "standard_error": 0.006672771956264803,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8212898635541886,
+          "standard_error": 0.009005519975356091,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.900242132602839,
+          "standard_error": 0.006783811234242825,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.9061102424497309,
+          "standard_error": 0.006384763514581482,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8910747690783777,
+          "standard_error": 0.010740363766593769,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8910747690783777,
+          "standard_error": 0.010740363766593769,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "predictive_no_refresh": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": false,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0022,
+      "mean_request_elapsed_s": 0.0122,
+      "mean_wall_elapsed_s": 0.5622000000000001,
+      "mean_mean_resource_age_s": 0.20276666666666665,
+      "mean_attempts": 31.793333333333333,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.02666666666666667,
+      "mean_predicted_conditional_fidelity": 0.9045922950476085,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8944639255549699,
+      "mean_actual_objective": 0.9000205839600537,
+      "mean_ghz_fidelity": 0.9000205839600537,
+      "mean_normalized_ghz_coherence": 0.8151156911222838,
+      "mean_reference_entanglement_fidelity": 0.89697965734922,
+      "mean_average_register_fidelity": 0.9030396775051482,
+      "mean_unconditional_destination_ghz_fidelity": 0.888020309507253,
+      "mean_unconditional_objective": 0.888020309507253,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0022,
+          "standard_error": 0.001635375156215232,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.0122,
+          "standard_error": 0.0016353751562152323,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.5622000000000001,
+          "standard_error": 0.0016353751562152318,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.20276666666666665,
+          "standard_error": 0.006036991981519987,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 31.793333333333333,
+          "standard_error": 0.4694989157777474,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.02666666666666667,
+          "standard_error": 0.018792798531863466,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9045922950476085,
+          "standard_error": 0.0019999756296182995,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8944639255549699,
+          "standard_error": 0.0019775826772750775,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.9000205839600537,
+          "standard_error": 0.006594932133646382,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9000205839600537,
+          "standard_error": 0.006594932133646382,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8151156911222838,
+          "standard_error": 0.008806438848162334,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.89697965734922,
+          "standard_error": 0.006689681538040477,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.9030396775051482,
+          "standard_error": 0.006296170859332215,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.888020309507253,
+          "standard_error": 0.010670391508518721,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.888020309507253,
+          "standard_error": 0.010670391508518721,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "predictive_high_latency_cost": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 1.0,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333334,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.20331666666666667,
+      "mean_attempts": 31.686666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.904649415099857,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8945204060561213,
+      "mean_actual_objective": 0.9000788978702732,
+      "mean_ghz_fidelity": 0.9000788978702732,
+      "mean_normalized_ghz_coherence": 0.8152319547773642,
+      "mean_reference_entanglement_fidelity": 0.8970455450296665,
+      "mean_average_register_fidelity": 0.903101689439686,
+      "mean_unconditional_destination_ghz_fidelity": 0.8880778458986694,
+      "mean_unconditional_objective": 0.8880778458986694,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0007333333333333333,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.010733333333333334,
+          "standard_error": 0.0007333333333333334,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.5607333333333335,
+          "standard_error": 0.0007333333333333332,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.20331666666666667,
+          "standard_error": 0.006047352142415499,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 31.686666666666667,
+          "standard_error": 0.4440142959452191,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.904649415099857,
+          "standard_error": 0.00199554222228215,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8945204060561213,
+          "standard_error": 0.0019731989090833882,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.9000788978702732,
+          "standard_error": 0.006594095388792092,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9000788978702732,
+          "standard_error": 0.006594095388792092,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8152319547773642,
+          "standard_error": 0.008803351763038118,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8970455450296665,
+          "standard_error": 0.006688678646149212,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.903101689439686,
+          "standard_error": 0.006295226961081612,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8880778458986694,
+          "standard_error": 0.010670322418504314,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8880778458986694,
+          "standard_error": 0.010670322418504314,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "threshold_0p9": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "threshold",
+        "objective": "ghz",
+        "target_fidelity": 0.9,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.6,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.38666666666666666,
+      "full_delivery_wilson95_low": 0.52004915848891,
+      "full_delivery_wilson95_high": 0.6749567926374747,
+      "below_target_given_delivery": 0.022222222222222223,
+      "mean_wait_s": 0.21523333333333336,
+      "mean_request_elapsed_s": 0.2213666666666667,
+      "mean_wall_elapsed_s": 0.771366666666667,
+      "mean_mean_resource_age_s": 0.15289402173913044,
+      "mean_attempts": 38.49333333333333,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 2.3,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9205711826326456,
+      "mean_predicted_full_probability": 0.9888033873955272,
+      "mean_predicted_score": 0.9102639037258663,
+      "mean_actual_objective": 0.9099964361470637,
+      "mean_ghz_fidelity": 0.9099964361470637,
+      "mean_normalized_ghz_coherence": 0.8392817584490909,
+      "mean_reference_entanglement_fidelity": 0.9080980901229148,
+      "mean_average_register_fidelity": 0.9135040848215666,
+      "mean_unconditional_destination_ghz_fidelity": 0.5459978616882382,
+      "mean_unconditional_objective": 0.5459978616882382,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477534,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.21523333333333336,
+          "standard_error": 0.021795641081911628,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.2213666666666667,
+          "standard_error": 0.02139706103021623,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.771366666666667,
+          "standard_error": 0.02139706103021623,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.15289402173913044,
+          "standard_error": 0.004542409508072746,
+          "defined": 92
+        },
+        "attempts": {
+          "mean": 38.49333333333333,
+          "standard_error": 0.6917051955523134,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 2.3,
+          "standard_error": 0.24572405905630232,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9205711826326456,
+          "standard_error": 0.0016121550752539718,
+          "defined": 92
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955272,
+          "standard_error": 2.327659924188193e-17,
+          "defined": 92
+        },
+        "predicted_score": {
+          "mean": 0.9102639037258663,
+          "standard_error": 0.0015941043994180193,
+          "defined": 92
+        },
+        "actual_objective": {
+          "mean": 0.9099964361470637,
+          "standard_error": 0.010690052560065838,
+          "defined": 90
+        },
+        "ghz_fidelity": {
+          "mean": 0.9099964361470637,
+          "standard_error": 0.010690052560065838,
+          "defined": 90
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8392817584490909,
+          "standard_error": 0.013781139990878152,
+          "defined": 90
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.9080980901229148,
+          "standard_error": 0.010805427197187115,
+          "defined": 90
+        },
+        "average_register_fidelity": {
+          "mean": 0.9135040848215666,
+          "standard_error": 0.010169813832646698,
+          "defined": 90
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.5459978616882382,
+          "standard_error": 0.03707826359570727,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.5459978616882382,
+          "standard_error": 0.03707826359570727,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": 0.9007687667477534,
+          "standard_error": 1.4705263196746408e-17,
+          "defined": 58
+        }
+      }
+    },
+    "predictive_target_0p9": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.9,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.8533333333333334,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.13333333333333333,
+      "full_delivery_wilson95_low": 0.7879153994391072,
+      "full_delivery_wilson95_high": 0.9011056278741189,
+      "below_target_given_delivery": 0.015625,
+      "mean_wait_s": 0.11146666666666666,
+      "mean_request_elapsed_s": 0.1201333333333333,
+      "mean_wall_elapsed_s": 0.6701333333333334,
+      "mean_mean_resource_age_s": 0.1365480769230769,
+      "mean_attempts": 39.24,
+      "mean_refresh_discarded": 1.8,
+      "mean_quality_discarded": 0.07333333333333333,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9193274335508624,
+      "mean_predicted_full_probability": 0.9888033873955272,
+      "mean_predicted_score": 0.9090340804207294,
+      "mean_actual_objective": 0.9133202737632233,
+      "mean_ghz_fidelity": 0.9133202737632233,
+      "mean_normalized_ghz_coherence": 0.8426716657158192,
+      "mean_reference_entanglement_fidelity": 0.9114323787310361,
+      "mean_average_register_fidelity": 0.916642238805681,
+      "mean_unconditional_destination_ghz_fidelity": 0.7793666336112839,
+      "mean_unconditional_objective": 0.7793666336112839,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477532,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.11146666666666666,
+          "standard_error": 0.015292637367162982,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.1201333333333333,
+          "standard_error": 0.015036417140316335,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.6701333333333334,
+          "standard_error": 0.015036417140316335,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.1365480769230769,
+          "standard_error": 0.004505239525863674,
+          "defined": 130
+        },
+        "attempts": {
+          "mean": 39.24,
+          "standard_error": 0.9378293753984138,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 1.8,
+          "standard_error": 0.19524550025321333,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.07333333333333333,
+          "standard_error": 0.026917167939867995,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9193274335508624,
+          "standard_error": 0.0012899757944878794,
+          "defined": 130
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955272,
+          "standard_error": 1.954993736509589e-17,
+          "defined": 130
+        },
+        "predicted_score": {
+          "mean": 0.9090340804207294,
+          "standard_error": 0.0012755324352478523,
+          "defined": 130
+        },
+        "actual_objective": {
+          "mean": 0.9133202737632233,
+          "standard_error": 0.007541113034573241,
+          "defined": 128
+        },
+        "ghz_fidelity": {
+          "mean": 0.9133202737632233,
+          "standard_error": 0.007541113034573241,
+          "defined": 128
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8426716657158192,
+          "standard_error": 0.00975708240128262,
+          "defined": 128
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.9114323787310361,
+          "standard_error": 0.007624171760136109,
+          "defined": 128
+        },
+        "average_register_fidelity": {
+          "mean": 0.916642238805681,
+          "standard_error": 0.007175691068363396,
+          "defined": 128
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.7793666336112839,
+          "standard_error": 0.02724017144537611,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.7793666336112839,
+          "standard_error": 0.02724017144537611,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": 0.9007687667477532,
+          "standard_error": 2.54702629954375e-17,
+          "defined": 20
+        }
+      }
+    },
+    "predictive_target_0p95": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.95,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.06,
+      "postcommit_failure_fraction": 0.006666666666666667,
+      "precommit_timeout_fraction": 0.9333333333333333,
+      "full_delivery_wilson95_low": 0.03188404420920533,
+      "full_delivery_wilson95_high": 0.11008977083470209,
+      "below_target_given_delivery": 0.1111111111111111,
+      "mean_wait_s": 0.5151666666666666,
+      "mean_request_elapsed_s": 0.5158333333333331,
+      "mean_wall_elapsed_s": 1.065833333333333,
+      "mean_mean_resource_age_s": 0.04675,
+      "mean_attempts": 52.50666666666667,
+      "mean_refresh_discarded": 3.3866666666666667,
+      "mean_quality_discarded": 1.4333333333333333,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9539583485214175,
+      "mean_predicted_full_probability": 0.9888033873955274,
+      "mean_predicted_score": 0.9432772464522209,
+      "mean_actual_objective": 0.8802652308794571,
+      "mean_ghz_fidelity": 0.8802652308794571,
+      "mean_normalized_ghz_coherence": 0.8236286668865003,
+      "mean_reference_entanglement_fidelity": 0.8792813847098322,
+      "mean_average_register_fidelity": 0.8863824797269011,
+      "mean_unconditional_destination_ghz_fidelity": 0.052815913852767425,
+      "mean_unconditional_objective": 0.052815913852767425,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477536,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.5151666666666666,
+          "standard_error": 0.010705892987890275,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.5158333333333331,
+          "standard_error": 0.010502094887076171,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 1.065833333333333,
+          "standard_error": 0.010502094887076171,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.04675,
+          "standard_error": 0.006859705209085559,
+          "defined": 10
+        },
+        "attempts": {
+          "mean": 52.50666666666667,
+          "standard_error": 0.643935513512815,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 3.3866666666666667,
+          "standard_error": 0.10735238204112221,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 1.4333333333333333,
+          "standard_error": 0.10380530160503583,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9539583485214175,
+          "standard_error": 0.0011267709257663876,
+          "defined": 10
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955274,
+          "standard_error": 0.0,
+          "defined": 10
+        },
+        "predicted_score": {
+          "mean": 0.9432772464522209,
+          "standard_error": 0.0011141549082165998,
+          "defined": 10
+        },
+        "actual_objective": {
+          "mean": 0.8802652308794571,
+          "standard_error": 0.07898206998384392,
+          "defined": 9
+        },
+        "ghz_fidelity": {
+          "mean": 0.8802652308794571,
+          "standard_error": 0.07898206998384392,
+          "defined": 9
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8236286668865003,
+          "standard_error": 0.10298100594579469,
+          "defined": 9
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8792813847098322,
+          "standard_error": 0.07959233357277792,
+          "defined": 9
+        },
+        "average_register_fidelity": {
+          "mean": 0.8863824797269011,
+          "standard_error": 0.07491043159790862,
+          "defined": 9
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.052815913852767425,
+          "standard_error": 0.017703147292986793,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.052815913852767425,
+          "standard_error": 0.017703147292986793,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": 0.9007687667477536,
+          "standard_error": 2.825036636888615e-17,
+          "defined": 140
+        }
+      }
+    },
+    "process_objective": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "process",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0462,
+      "mean_request_elapsed_s": 0.05620000000000001,
+      "mean_wall_elapsed_s": 0.6062000000000001,
+      "mean_mean_resource_age_s": 0.17086666666666667,
+      "mean_attempts": 34.99333333333333,
+      "mean_refresh_discarded": 0.8,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.8266666666666667,
+      "mean_predicted_conditional_fidelity": 0.9051656302030407,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8950308412987742,
+      "mean_actual_objective": 0.90037181282663,
+      "mean_ghz_fidelity": 0.9032342011130905,
+      "mean_normalized_ghz_coherence": 0.8215248977362714,
+      "mean_reference_entanglement_fidelity": 0.90037181282663,
+      "mean_average_register_fidelity": 0.9062322944250635,
+      "mean_unconditional_destination_ghz_fidelity": 0.8911910784315826,
+      "mean_unconditional_objective": 0.888366855322275,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0462,
+          "standard_error": 0.00899772280412968,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.05620000000000001,
+          "standard_error": 0.00899772280412968,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.6062000000000001,
+          "standard_error": 0.00899772280412968,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.17086666666666667,
+          "standard_error": 0.005869549766959627,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 34.99333333333333,
+          "standard_error": 0.7215752508607367,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.8,
+          "standard_error": 0.13642937876974623,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.8266666666666667,
+          "standard_error": 0.16074398243677618,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9051656302030407,
+          "standard_error": 0.0023081015904960595,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8950308412987742,
+          "standard_error": 0.002282258671135508,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.90037181282663,
+          "standard_error": 0.006781963101197672,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9032342011130905,
+          "standard_error": 0.0066712031601388845,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8215248977362714,
+          "standard_error": 0.008999719136205116,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.90037181282663,
+          "standard_error": 0.006781963101197672,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.9062322944250635,
+          "standard_error": 0.006383024095244869,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8911910784315826,
+          "standard_error": 0.010740290346030646,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.888366855322275,
+          "standard_error": 0.01078649558249694,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "optimistic_memory": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.9,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 0.2,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.36486486486486486,
+      "mean_wait_s": 0.0077,
+      "mean_request_elapsed_s": 0.0177,
+      "mean_wall_elapsed_s": 0.5677000000000002,
+      "mean_mean_resource_age_s": 0.19717500000000002,
+      "mean_attempts": 32.193333333333335,
+      "mean_refresh_discarded": 0.07333333333333333,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.12666666666666668,
+      "mean_predicted_conditional_fidelity": 0.9645559627317406,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.9537562032816993,
+      "mean_actual_objective": 0.9008922689964912,
+      "mean_ghz_fidelity": 0.9008922689964912,
+      "mean_normalized_ghz_coherence": 0.8168534192266697,
+      "mean_reference_entanglement_fidelity": 0.897952119649273,
+      "mean_average_register_fidelity": 0.9039549361404922,
+      "mean_unconditional_destination_ghz_fidelity": 0.888880372076538,
+      "mean_unconditional_objective": 0.888880372076538,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0077,
+          "standard_error": 0.003963375394662441,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.0177,
+          "standard_error": 0.003963375394662441,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.5677000000000002,
+          "standard_error": 0.003963375394662441,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.19717500000000002,
+          "standard_error": 0.0057080518064446415,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 32.193333333333335,
+          "standard_error": 0.5125447907893024,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.07333333333333333,
+          "standard_error": 0.04446718284853127,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.12666666666666668,
+          "standard_error": 0.06840899941233296,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9645559627317406,
+          "standard_error": 0.0004318161044335072,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.9537562032816993,
+          "standard_error": 0.00042698122679579335,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.9008922689964912,
+          "standard_error": 0.006569741911828737,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.9008922689964912,
+          "standard_error": 0.006569741911828737,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8168534192266697,
+          "standard_error": 0.008722302304213137,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.897952119649273,
+          "standard_error": 0.006658730563186879,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.9039549361404922,
+          "standard_error": 0.0062670405300582375,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.888880372076538,
+          "standard_error": 0.010661756481128588,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.888880372076538,
+          "standard_error": 0.010661756481128588,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "pessimistic_memory": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.9,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 2.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.3333333333333333,
+      "postcommit_failure_fraction": 0.0,
+      "precommit_timeout_fraction": 0.6666666666666666,
+      "full_delivery_wilson95_low": 0.262887648323876,
+      "full_delivery_wilson95_high": 0.41210243313214945,
+      "below_target_given_delivery": 0.02,
+      "mean_wait_s": 0.3795,
+      "mean_request_elapsed_s": 0.3828333333333333,
+      "mean_wall_elapsed_s": 0.9328333333333332,
+      "mean_mean_resource_age_s": 0.05720000000000001,
+      "mean_attempts": 57.60666666666667,
+      "mean_refresh_discarded": 1.18,
+      "mean_quality_discarded": 6.013333333333334,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9177870601220445,
+      "mean_predicted_full_probability": 0.9888033873955274,
+      "mean_predicted_score": 0.9075109539564602,
+      "mean_actual_objective": 0.9389924404315919,
+      "mean_ghz_fidelity": 0.9389924404315919,
+      "mean_normalized_ghz_coherence": 0.8960213050733485,
+      "mean_reference_entanglement_fidelity": 0.9383452913005784,
+      "mean_average_register_fidelity": 0.9419720388711325,
+      "mean_unconditional_destination_ghz_fidelity": 0.31299748014386397,
+      "mean_unconditional_objective": 0.31299748014386397,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477535,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.3795,
+          "standard_error": 0.019878250792917617,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.3828333333333333,
+          "standard_error": 0.019494530677183264,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.9328333333333332,
+          "standard_error": 0.019494530677183257,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.05720000000000001,
+          "standard_error": 0.0038161779682968516,
+          "defined": 50
+        },
+        "attempts": {
+          "mean": 57.60666666666667,
+          "standard_error": 1.1699785526119533,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 1.18,
+          "standard_error": 0.12042802114709401,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 6.013333333333334,
+          "standard_error": 0.2342080122248292,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9177870601220445,
+          "standard_error": 0.0018397172163616858,
+          "defined": 50
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955274,
+          "standard_error": 0.0,
+          "defined": 50
+        },
+        "predicted_score": {
+          "mean": 0.9075109539564602,
+          "standard_error": 0.001819118615388305,
+          "defined": 50
+        },
+        "actual_objective": {
+          "mean": 0.9389924404315919,
+          "standard_error": 0.01412568303960916,
+          "defined": 50
+        },
+        "ghz_fidelity": {
+          "mean": 0.9389924404315919,
+          "standard_error": 0.01412568303960916,
+          "defined": 50
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8960213050733485,
+          "standard_error": 0.018389019999318745,
+          "defined": 50
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.9383452913005784,
+          "standard_error": 0.014233605518840823,
+          "defined": 50
+        },
+        "average_register_fidelity": {
+          "mean": 0.9419720388711325,
+          "standard_error": 0.01339633460596783,
+          "defined": 50
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.31299748014386397,
+          "standard_error": 0.03656325910445895,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.31299748014386397,
+          "standard_error": 0.03656325910445895,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": 0.9007687667477535,
+          "standard_error": 2.2316322462394835e-17,
+          "defined": 100
+        }
+      }
+    },
+    "overestimated_supply": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 2.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9666666666666667,
+      "postcommit_failure_fraction": 0.03333333333333333,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9243482038212211,
+      "full_delivery_wilson95_high": 0.9856795681019074,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.2526333333333333,
+      "mean_request_elapsed_s": 0.2626333333333334,
+      "mean_wall_elapsed_s": 0.8126333333333334,
+      "mean_mean_resource_age_s": 0.07791666666666666,
+      "mean_attempts": 50.00666666666667,
+      "mean_refresh_discarded": 4.886666666666667,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 4.58,
+      "mean_predicted_conditional_fidelity": 0.9057181130537242,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8955771382130079,
+      "mean_actual_objective": 0.900709633487091,
+      "mean_ghz_fidelity": 0.900709633487091,
+      "mean_normalized_ghz_coherence": 0.8166342405956528,
+      "mean_reference_entanglement_fidelity": 0.897191869139034,
+      "mean_average_register_fidelity": 0.9032394062485027,
+      "mean_unconditional_destination_ghz_fidelity": 0.8706859790375212,
+      "mean_unconditional_objective": 0.8706859790375212,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.2526333333333333,
+          "standard_error": 0.014258926845313954,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.2626333333333334,
+          "standard_error": 0.014258926845313952,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.8126333333333334,
+          "standard_error": 0.014258926845313952,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.07791666666666666,
+          "standard_error": 0.0054779105257899904,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 50.00666666666667,
+          "standard_error": 0.9774411494287367,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 4.886666666666667,
+          "standard_error": 0.19764534858692281,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 4.58,
+          "standard_error": 0.2577253797449006,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9057181130537242,
+          "standard_error": 0.0031745361809035026,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.8955771382130079,
+          "standard_error": 0.0031389921290870446,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.900709633487091,
+          "standard_error": 0.0071877296589320265,
+          "defined": 145
+        },
+        "ghz_fidelity": {
+          "mean": 0.900709633487091,
+          "standard_error": 0.0071877296589320265,
+          "defined": 145
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.8166342405956528,
+          "standard_error": 0.010290328841466106,
+          "defined": 145
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.897191869139034,
+          "standard_error": 0.007369967009261772,
+          "defined": 145
+        },
+        "average_register_fidelity": {
+          "mean": 0.9032394062485027,
+          "standard_error": 0.0069364395381287264,
+          "defined": 145
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8706859790375212,
+          "standard_error": 0.01495692434054126,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8706859790375212,
+          "standard_error": 0.01495692434054126,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "shared_phase_0p2": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 10,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.2
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0429,
+      "mean_request_elapsed_s": 0.0529,
+      "mean_wall_elapsed_s": 0.6029000000000001,
+      "mean_mean_resource_age_s": 0.17352499999999996,
+      "mean_attempts": 34.75333333333333,
+      "mean_refresh_discarded": 0.7066666666666667,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.7666666666666667,
+      "mean_predicted_conditional_fidelity": 0.7943841262422171,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.7854897149215405,
+      "mean_actual_objective": 0.790490692031242,
+      "mean_ghz_fidelity": 0.790490692031242,
+      "mean_normalized_ghz_coherence": 0.5960398822121015,
+      "mean_reference_entanglement_fidelity": 0.8666201281864632,
+      "mean_average_register_fidelity": 0.8744660029990241,
+      "mean_unconditional_destination_ghz_fidelity": 0.7799508161374922,
+      "mean_unconditional_objective": 0.7799508161374922,
+      "mean_timeout_source_ghz_fidelity": null,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.0429,
+          "standard_error": 0.008934170133434574,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.0529,
+          "standard_error": 0.008934170133434574,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.6029000000000001,
+          "standard_error": 0.008934170133434574,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.17352499999999996,
+          "standard_error": 0.0058700157352040904,
+          "defined": 150
+        },
+        "attempts": {
+          "mean": 34.75333333333333,
+          "standard_error": 0.7155628042115285,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.7066666666666667,
+          "standard_error": 0.13295696320287723,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.7666666666666667,
+          "standard_error": 0.15953418396644783,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.7943841262422171,
+          "standard_error": 0.0015368474653321552,
+          "defined": 150
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.728590422004375e-17,
+          "defined": 150
+        },
+        "predicted_score": {
+          "mean": 0.7854897149215405,
+          "standard_error": 0.0015196399796306658,
+          "defined": 150
+        },
+        "actual_objective": {
+          "mean": 0.790490692031242,
+          "standard_error": 0.005454567233706114,
+          "defined": 148
+        },
+        "ghz_fidelity": {
+          "mean": 0.790490692031242,
+          "standard_error": 0.005454567233706114,
+          "defined": 148
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.5960398822121015,
+          "standard_error": 0.0065211072108298275,
+          "defined": 148
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8666201281864632,
+          "standard_error": 0.006496645772225151,
+          "defined": 148
+        },
+        "average_register_fidelity": {
+          "mean": 0.8744660029990241,
+          "standard_error": 0.006114490138564847,
+          "defined": 148
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.7799508161374922,
+          "standard_error": 0.009172419606780316,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.7799508161374922,
+          "standard_error": 0.009172419606780316,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": null,
+          "standard_error": null,
+          "defined": 0
+        }
+      }
+    },
+    "cold_predictive": {
+      "config": {
+        "register": {
+          "bank": {
+            "protocol": {
+              "link": {
+                "rail0": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "rail1": {
+                  "source": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "receiver": {
+                    "drive_hz": 125.0,
+                    "cavity_g_hz": 1000.0,
+                    "excited_detuning_hz": 0.0,
+                    "cavity_detuning_hz": 0.0,
+                    "drive_phase_rad": 0.0,
+                    "output_offset_hz": 0.0,
+                    "excited_loss_s": 1000.0,
+                    "source_loss_s": 1.6666666666666667,
+                    "kappa_external_s": 22619.46710584651,
+                    "kappa_internal_s": 2513.2741228718346,
+                    "collection_efficiency": 1.0
+                  },
+                  "emission_s": 0.04,
+                  "capture_s": 0.04,
+                  "start_offset_s": 0.0,
+                  "flight_s": 0.0,
+                  "transmission": 1.0,
+                  "phase_rad": 0.0
+                },
+                "residual_ion_overlap": 1.0,
+                "phase_correction_rad": 0.0
+              },
+              "max_attempts": 10,
+              "true_herald_efficiency": 0.95,
+              "false_herald_probability": 0.001,
+              "false_resource_output_fraction": 0.5,
+              "attempt_overhead_s": 0.01,
+              "commit_s": 0.01,
+              "data_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_memory": {
+                "relaxation_s_inv": 0.000495105143003694,
+                "pure_dephasing_s_inv": 0.1
+              },
+              "resource_hold_s": 0.005,
+              "local_depolarizing_probability": 0.002,
+              "x_bit_error": 0.001,
+              "z_bit_error": 0.001,
+              "postcommit_erasure": 0.001
+            },
+            "capacity": 8,
+            "workers": 4,
+            "commit_workers": 4,
+            "requests": 1,
+            "arrival_interval_slots": 3,
+            "deadline_slots": 10,
+            "warmup_slots": 0,
+            "max_age_slots": 20,
+            "minimum_quality": 0.95,
+            "policy": "fifo",
+            "replenish": "proactive"
+          },
+          "qubits": 4,
+          "mode": "atomic",
+          "common_phase_sigma_rad": 0.0
+        },
+        "strategy": "predictive",
+        "objective": "ghz",
+        "target_fidelity": 0.0,
+        "latency_penalty_per_s": 0.03,
+        "allow_refresh": true,
+        "assumed_memory_rate_scale": 1.0,
+        "forecast_herald_scale": 1.0
+      },
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9733333333333334,
+      "postcommit_failure_fraction": 0.02,
+      "precommit_timeout_fraction": 0.006666666666666667,
+      "full_delivery_wilson95_low": 0.9334461094878556,
+      "full_delivery_wilson95_high": 0.989582059177032,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.2709666666666667,
+      "mean_request_elapsed_s": 0.28090000000000004,
+      "mean_wall_elapsed_s": 0.28090000000000004,
+      "mean_mean_resource_age_s": 0.07253355704697988,
+      "mean_attempts": 19.706666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.013333333333333334,
+      "mean_predicted_conditional_fidelity": 0.9036877681562744,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8935695263008284,
+      "mean_actual_objective": 0.8954670968473708,
+      "mean_ghz_fidelity": 0.8954670968473708,
+      "mean_normalized_ghz_coherence": 0.809491753043046,
+      "mean_reference_entanglement_fidelity": 0.8920094479958003,
+      "mean_average_register_fidelity": 0.898361833407812,
+      "mean_unconditional_destination_ghz_fidelity": 0.8715879742647744,
+      "mean_unconditional_objective": 0.8715879742647744,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477533,
+      "statistics": {
+        "wait_s": {
+          "mean": 0.2709666666666667,
+          "standard_error": 0.008566452525635955,
+          "defined": 150
+        },
+        "request_elapsed_s": {
+          "mean": 0.28090000000000004,
+          "standard_error": 0.008552125996522894,
+          "defined": 150
+        },
+        "wall_elapsed_s": {
+          "mean": 0.28090000000000004,
+          "standard_error": 0.008552125996522894,
+          "defined": 150
+        },
+        "mean_resource_age_s": {
+          "mean": 0.07253355704697988,
+          "standard_error": 0.0035497333488758056,
+          "defined": 149
+        },
+        "attempts": {
+          "mean": 19.706666666666667,
+          "standard_error": 0.6230147291371605,
+          "defined": 150
+        },
+        "refresh_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "quality_discarded": {
+          "mean": 0.0,
+          "standard_error": 0.0,
+          "defined": 150
+        },
+        "deferred_feasible_slots": {
+          "mean": 0.013333333333333334,
+          "standard_error": 0.009396399265931735,
+          "defined": 150
+        },
+        "predicted_conditional_fidelity": {
+          "mean": 0.9036877681562744,
+          "standard_error": 0.002185257849532859,
+          "defined": 149
+        },
+        "predicted_full_probability": {
+          "mean": 0.9888033873955271,
+          "standard_error": 2.7377931139719973e-17,
+          "defined": 149
+        },
+        "predicted_score": {
+          "mean": 0.8935695263008284,
+          "standard_error": 0.002160790363950757,
+          "defined": 149
+        },
+        "actual_objective": {
+          "mean": 0.8954670968473708,
+          "standard_error": 0.008090912418627206,
+          "defined": 146
+        },
+        "ghz_fidelity": {
+          "mean": 0.8954670968473708,
+          "standard_error": 0.008090912418627206,
+          "defined": 146
+        },
+        "normalized_ghz_coherence": {
+          "mean": 0.809491753043046,
+          "standard_error": 0.01068777613109116,
+          "defined": 146
+        },
+        "reference_entanglement_fidelity": {
+          "mean": 0.8920094479958003,
+          "standard_error": 0.008340840896524353,
+          "defined": 146
+        },
+        "average_register_fidelity": {
+          "mean": 0.898361833407812,
+          "standard_error": 0.007850203196728803,
+          "defined": 146
+        },
+        "unconditional_destination_ghz_fidelity": {
+          "mean": 0.8715879742647744,
+          "standard_error": 0.014201745863894099,
+          "defined": 150
+        },
+        "unconditional_objective": {
+          "mean": 0.8715879742647744,
+          "standard_error": 0.014201745863894099,
+          "defined": 150
+        },
+        "timeout_source_ghz_fidelity": {
+          "mean": 0.9007687667477533,
+          "standard_error": null,
+          "defined": 1
+        }
+      }
+    }
+  },
+  "size_sweep": [
+    {
+      "strategy": "fifo",
+      "runs": 150,
+      "qubits": 2,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.006233333333333334,
+      "mean_request_elapsed_s": 0.016233333333333336,
+      "mean_wall_elapsed_s": 0.5662333333333336,
+      "mean_mean_resource_age_s": 0.3523666666666667,
+      "mean_attempts": 15.573333333333334,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9233072846753598,
+      "mean_predicted_full_probability": 0.9943859348339189,
+      "mean_predicted_score": 0.9181237774108756,
+      "mean_actual_objective": 0.9259268893377925,
+      "mean_ghz_fidelity": 0.9259268893377925,
+      "mean_normalized_ghz_coherence": 0.8561996983051153,
+      "mean_reference_entanglement_fidelity": 0.9245578238065358,
+      "mean_average_register_fidelity": 0.9396462590452288,
+      "mean_unconditional_destination_ghz_fidelity": 0.9135811974799553,
+      "mean_unconditional_objective": 0.9135811974799553,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "freshest",
+      "runs": 150,
+      "qubits": 2,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.006233333333333334,
+      "mean_request_elapsed_s": 0.016233333333333336,
+      "mean_wall_elapsed_s": 0.5662333333333336,
+      "mean_mean_resource_age_s": 0.21376666666666666,
+      "mean_attempts": 15.573333333333334,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9476735917993081,
+      "mean_predicted_full_probability": 0.9943859348339189,
+      "mean_predicted_score": 0.9423532904987727,
+      "mean_actual_objective": 0.9405651231957248,
+      "mean_ghz_fidelity": 0.9405651231957248,
+      "mean_normalized_ghz_coherence": 0.8920419232771458,
+      "mean_reference_entanglement_fidelity": 0.9399402686414228,
+      "mean_average_register_fidelity": 0.951952214913138,
+      "mean_unconditional_destination_ghz_fidelity": 0.9280242548864487,
+      "mean_unconditional_objective": 0.9280242548864487,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "predictive",
+      "runs": 150,
+      "qubits": 2,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.041800000000000004,
+      "mean_request_elapsed_s": 0.051800000000000006,
+      "mean_wall_elapsed_s": 0.6018000000000002,
+      "mean_mean_resource_age_s": 0.17416666666666666,
+      "mean_attempts": 16.866666666666667,
+      "mean_refresh_discarded": 0.26666666666666666,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.6466666666666666,
+      "mean_predicted_conditional_fidelity": 0.9517735240885281,
+      "mean_predicted_full_probability": 0.9943859348339189,
+      "mean_predicted_score": 0.9464302055009449,
+      "mean_actual_objective": 0.9447355941080076,
+      "mean_ghz_fidelity": 0.9447355941080076,
+      "mean_normalized_ghz_coherence": 0.9003611519700295,
+      "mean_reference_entanglement_fidelity": 0.9441827867408985,
+      "mean_average_register_fidelity": 0.9553462293927187,
+      "mean_unconditional_destination_ghz_fidelity": 0.932139119519901,
+      "mean_unconditional_objective": 0.932139119519901,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "fifo",
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.98,
+      "postcommit_failure_fraction": 0.02,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9428533167296139,
+      "full_delivery_wilson95_high": 0.9931752486770326,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333334,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.3703333333333333,
+      "mean_attempts": 31.686666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.8529980299903215,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8434473414961416,
+      "mean_actual_objective": 0.8444098933583417,
+      "mean_ghz_fidelity": 0.8444098933583417,
+      "mean_normalized_ghz_coherence": 0.7076294219060677,
+      "mean_reference_entanglement_fidelity": 0.8360089653718893,
+      "mean_average_register_fidelity": 0.8456554968206017,
+      "mean_unconditional_destination_ghz_fidelity": 0.8275216954911748,
+      "mean_unconditional_objective": 0.8275216954911748,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "freshest",
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333334,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.20331666666666667,
+      "mean_attempts": 31.686666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.904649415099857,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8945204060561213,
+      "mean_actual_objective": 0.9000788978702732,
+      "mean_ghz_fidelity": 0.9000788978702732,
+      "mean_normalized_ghz_coherence": 0.8152319547773642,
+      "mean_reference_entanglement_fidelity": 0.8970455450296665,
+      "mean_average_register_fidelity": 0.903101689439686,
+      "mean_unconditional_destination_ghz_fidelity": 0.8880778458986694,
+      "mean_unconditional_objective": 0.8880778458986694,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "predictive",
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.04766666666666667,
+      "mean_request_elapsed_s": 0.05766666666666668,
+      "mean_wall_elapsed_s": 0.6076666666666667,
+      "mean_mean_resource_age_s": 0.17049999999999998,
+      "mean_attempts": 35.1,
+      "mean_refresh_discarded": 0.8066666666666666,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.8533333333333334,
+      "mean_predicted_conditional_fidelity": 0.9078888584046478,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.897723578569174,
+      "mean_actual_objective": 0.9031163200118694,
+      "mean_ghz_fidelity": 0.9031163200118694,
+      "mean_normalized_ghz_coherence": 0.8212898635541886,
+      "mean_reference_entanglement_fidelity": 0.900242132602839,
+      "mean_average_register_fidelity": 0.9061102424497309,
+      "mean_unconditional_destination_ghz_fidelity": 0.8910747690783777,
+      "mean_unconditional_objective": 0.8910747690783777,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "fifo",
+      "runs": 150,
+      "qubits": 8,
+      "full_delivery_fraction": 0.9666666666666667,
+      "postcommit_failure_fraction": 0.03333333333333333,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9243482038212211,
+      "full_delivery_wilson95_high": 0.9856795681019074,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.38133333333333336,
+      "mean_attempts": 64.26666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.7411474083738743,
+      "mean_predicted_full_probability": 0.9777321389248692,
+      "mean_predicted_score": 0.7246436408480116,
+      "mean_actual_objective": 0.7375880600631246,
+      "mean_ghz_fidelity": 0.7375880600631246,
+      "mean_normalized_ghz_coherence": 0.5027142264561477,
+      "mean_reference_entanglement_fidelity": 0.7039052589151303,
+      "mean_average_register_fidelity": 0.7050573785302464,
+      "mean_unconditional_destination_ghz_fidelity": 0.7130017913943537,
+      "mean_unconditional_objective": 0.7130017913943537,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "freshest",
+      "runs": 150,
+      "qubits": 8,
+      "full_delivery_fraction": 0.96,
+      "postcommit_failure_fraction": 0.04,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.915486535783444,
+      "full_delivery_wilson95_high": 0.9815408393979256,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.19341666666666668,
+      "mean_attempts": 64.26666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.8307826398562548,
+      "mean_predicted_full_probability": 0.9777321389248692,
+      "mean_predicted_score": 0.8122828874483056,
+      "mean_actual_objective": 0.8315464385909402,
+      "mean_ghz_fidelity": 0.8315464385909402,
+      "mean_normalized_ghz_coherence": 0.6865668024796562,
+      "mean_reference_entanglement_fidelity": 0.820266338331435,
+      "mean_average_register_fidelity": 0.8209656911005734,
+      "mean_unconditional_destination_ghz_fidelity": 0.7982845810473026,
+      "mean_unconditional_objective": 0.7982845810473026,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "predictive",
+      "runs": 150,
+      "qubits": 8,
+      "full_delivery_fraction": 0.96,
+      "postcommit_failure_fraction": 0.04,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.915486535783444,
+      "full_delivery_wilson95_high": 0.9815408393979256,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.006966666666666668,
+      "mean_request_elapsed_s": 0.016966666666666665,
+      "mean_wall_elapsed_s": 0.5669666666666667,
+      "mean_mean_resource_age_s": 0.1892,
+      "mean_attempts": 65.26666666666667,
+      "mean_refresh_discarded": 0.29333333333333333,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.12666666666666668,
+      "mean_predicted_conditional_fidelity": 0.8312128244671774,
+      "mean_predicted_full_probability": 0.9777321389248692,
+      "mean_predicted_score": 0.8127034927680753,
+      "mean_actual_objective": 0.8320011020317113,
+      "mean_ghz_fidelity": 0.8320011020317113,
+      "mean_normalized_ghz_coherence": 0.6874731589378155,
+      "mean_reference_entanglement_fidelity": 0.8207930420112033,
+      "mean_average_register_fidelity": 0.821490345349681,
+      "mean_unconditional_destination_ghz_fidelity": 0.7987210579504428,
+      "mean_unconditional_objective": 0.7987210579504428,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "fifo",
+      "runs": 150,
+      "qubits": 16,
+      "full_delivery_fraction": 0.9466666666666667,
+      "postcommit_failure_fraction": 0.05333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8982961216180454,
+      "full_delivery_wilson95_high": 0.9727304600798061,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.386925,
+      "mean_attempts": 130.12666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.6018007287382464,
+      "mean_predicted_full_probability": 0.9559601354866004,
+      "mean_predicted_score": 0.5752975061805488,
+      "mean_actual_objective": 0.6019241094107273,
+      "mean_ghz_fidelity": 0.6019241094107273,
+      "mean_normalized_ghz_coherence": 0.2519454113882385,
+      "mean_reference_entanglement_fidelity": 0.4962974626937112,
+      "mean_average_register_fidelity": 0.49630514846720253,
+      "mean_unconditional_destination_ghz_fidelity": 0.5698214902421551,
+      "mean_unconditional_objective": 0.5698214902421551,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "freshest",
+      "runs": 150,
+      "qubits": 16,
+      "full_delivery_fraction": 0.9466666666666667,
+      "postcommit_failure_fraction": 0.05333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8982961216180454,
+      "full_delivery_wilson95_high": 0.9727304600798061,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.19364583333333332,
+      "mean_attempts": 130.12666666666667,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.7112786973572276,
+      "mean_predicted_full_probability": 0.9559601354866004,
+      "mean_predicted_score": 0.6799540798943478,
+      "mean_actual_objective": 0.7153072018287275,
+      "mean_ghz_fidelity": 0.7153072018287275,
+      "mean_normalized_ghz_coherence": 0.4738562383943675,
+      "mean_reference_entanglement_fidelity": 0.6753682890224444,
+      "mean_average_register_fidelity": 0.6753732424336621,
+      "mean_unconditional_destination_ghz_fidelity": 0.677157484397862,
+      "mean_unconditional_objective": 0.677157484397862,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "predictive",
+      "runs": 150,
+      "qubits": 16,
+      "full_delivery_fraction": 0.9466666666666667,
+      "postcommit_failure_fraction": 0.05333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8982961216180454,
+      "full_delivery_wilson95_high": 0.9727304600798061,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0055,
+      "mean_request_elapsed_s": 0.015500000000000002,
+      "mean_wall_elapsed_s": 0.5655000000000001,
+      "mean_mean_resource_age_s": 0.19167499999999998,
+      "mean_attempts": 131.65333333333334,
+      "mean_refresh_discarded": 0.47333333333333333,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.1,
+      "mean_predicted_conditional_fidelity": 0.710874304720908,
+      "mean_predicted_full_probability": 0.9559601354866004,
+      "mean_predicted_score": 0.6795674966549418,
+      "mean_actual_objective": 0.7148674633943647,
+      "mean_ghz_fidelity": 0.7148674633943647,
+      "mean_normalized_ghz_coherence": 0.4729830409129191,
+      "mean_reference_entanglement_fidelity": 0.6746594801117651,
+      "mean_average_register_fidelity": 0.6746644443383835,
+      "mean_unconditional_destination_ghz_fidelity": 0.6767411986799986,
+      "mean_unconditional_objective": 0.6767411986799986,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "fifo",
+      "runs": 150,
+      "qubits": 32,
+      "full_delivery_fraction": 0.9066666666666666,
+      "postcommit_failure_fraction": 0.09333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8494360687243842,
+      "full_delivery_wilson95_high": 0.9435881325229135,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.3872229166666667,
+      "mean_attempts": 259.94666666666666,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.4844314641017803,
+      "mean_predicted_full_probability": 0.9138597806395587,
+      "mean_predicted_score": 0.4427024315189535,
+      "mean_actual_objective": 0.4899911665365881,
+      "mean_ghz_fidelity": 0.4899911665365881,
+      "mean_normalized_ghz_coherence": 0.06493668491474434,
+      "mean_reference_entanglement_fidelity": 0.25031360351798393,
+      "mean_average_register_fidelity": 0.2503136036925339,
+      "mean_unconditional_destination_ghz_fidelity": 0.44425865765983985,
+      "mean_unconditional_objective": 0.44425865765983985,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "freshest",
+      "runs": 150,
+      "qubits": 32,
+      "full_delivery_fraction": 0.94,
+      "postcommit_failure_fraction": 0.06,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8899102291652979,
+      "full_delivery_wilson95_high": 0.9681159557907947,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0,
+      "mean_request_elapsed_s": 0.01,
+      "mean_wall_elapsed_s": 0.5600000000000002,
+      "mean_mean_resource_age_s": 0.18911979166666668,
+      "mean_attempts": 259.94666666666666,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.5678373819103092,
+      "mean_predicted_full_probability": 0.9138597806395587,
+      "mean_predicted_score": 0.5189237452714967,
+      "mean_actual_objective": 0.5721121868966893,
+      "mean_ghz_fidelity": 0.5721121868966893,
+      "mean_normalized_ghz_coherence": 0.22903505250040884,
+      "mean_reference_entanglement_fidelity": 0.46049164572161144,
+      "mean_average_register_fidelity": 0.46049164584722563,
+      "mean_unconditional_destination_ghz_fidelity": 0.5377854556828878,
+      "mean_unconditional_objective": 0.5377854556828878,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "strategy": "predictive",
+      "runs": 150,
+      "qubits": 32,
+      "full_delivery_fraction": 0.94,
+      "postcommit_failure_fraction": 0.06,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.8899102291652979,
+      "full_delivery_wilson95_high": 0.9681159557907947,
+      "below_target_given_delivery": 0.0,
+      "mean_wait_s": 0.0007333333333333333,
+      "mean_request_elapsed_s": 0.010733333333333333,
+      "mean_wall_elapsed_s": 0.5607333333333335,
+      "mean_mean_resource_age_s": 0.18878750000000002,
+      "mean_attempts": 260.3666666666667,
+      "mean_refresh_discarded": 0.21333333333333335,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.013333333333333334,
+      "mean_predicted_conditional_fidelity": 0.567818060837172,
+      "mean_predicted_full_probability": 0.9138597806395587,
+      "mean_predicted_score": 0.518906088519838,
+      "mean_actual_objective": 0.5720904092293468,
+      "mean_ghz_fidelity": 0.5720904092293468,
+      "mean_normalized_ghz_coherence": 0.22899203602929624,
+      "mean_reference_entanglement_fidelity": 0.46044616596338983,
+      "mean_average_register_fidelity": 0.4604461660890145,
+      "mean_unconditional_destination_ghz_fidelity": 0.537764984675586,
+      "mean_unconditional_objective": 0.537764984675586,
+      "mean_timeout_source_ghz_fidelity": null
+    }
+  ],
+  "target_sweep": [
+    {
+      "target": 0.8,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.013513513513513514,
+      "mean_wait_s": 0.04033333333333334,
+      "mean_request_elapsed_s": 0.05033333333333334,
+      "mean_wall_elapsed_s": 0.6003333333333334,
+      "mean_mean_resource_age_s": 0.1789333333333333,
+      "mean_attempts": 34.56666666666667,
+      "mean_refresh_discarded": 0.7466666666666667,
+      "mean_quality_discarded": 0.0,
+      "mean_deferred_feasible_slots": 0.72,
+      "mean_predicted_conditional_fidelity": 0.9065180330755815,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8963681018402656,
+      "mean_actual_objective": 0.9017168442484401,
+      "mean_ghz_fidelity": 0.9017168442484401,
+      "mean_normalized_ghz_coherence": 0.8185003750888031,
+      "mean_reference_entanglement_fidelity": 0.8986605540094889,
+      "mean_average_register_fidelity": 0.9046216978912835,
+      "mean_unconditional_destination_ghz_fidelity": 0.8896939529917942,
+      "mean_unconditional_objective": 0.8896939529917942,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "target": 0.85,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.9866666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.0,
+      "full_delivery_wilson95_low": 0.9526930912996325,
+      "full_delivery_wilson95_high": 0.9963358708487731,
+      "below_target_given_delivery": 0.013513513513513514,
+      "mean_wait_s": 0.013566666666666668,
+      "mean_request_elapsed_s": 0.023566666666666666,
+      "mean_wall_elapsed_s": 0.5735666666666668,
+      "mean_mean_resource_age_s": 0.19616666666666668,
+      "mean_attempts": 32.62,
+      "mean_refresh_discarded": 0.36,
+      "mean_quality_discarded": 0.013333333333333334,
+      "mean_deferred_feasible_slots": 0.18,
+      "mean_predicted_conditional_fidelity": 0.9049684593879276,
+      "mean_predicted_full_probability": 0.9888033873955271,
+      "mean_predicted_score": 0.8948358781288949,
+      "mean_actual_objective": 0.900404611247105,
+      "mean_ghz_fidelity": 0.900404611247105,
+      "mean_normalized_ghz_coherence": 0.8158819238514164,
+      "mean_reference_entanglement_fidelity": 0.8973655904456016,
+      "mean_average_register_fidelity": 0.903402908654684,
+      "mean_unconditional_destination_ghz_fidelity": 0.8883992164304771,
+      "mean_unconditional_objective": 0.8883992164304771,
+      "mean_timeout_source_ghz_fidelity": null
+    },
+    {
+      "target": 0.9,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.8533333333333334,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.13333333333333333,
+      "full_delivery_wilson95_low": 0.7879153994391072,
+      "full_delivery_wilson95_high": 0.9011056278741189,
+      "below_target_given_delivery": 0.015625,
+      "mean_wait_s": 0.11146666666666666,
+      "mean_request_elapsed_s": 0.1201333333333333,
+      "mean_wall_elapsed_s": 0.6701333333333334,
+      "mean_mean_resource_age_s": 0.1365480769230769,
+      "mean_attempts": 39.24,
+      "mean_refresh_discarded": 1.8,
+      "mean_quality_discarded": 0.07333333333333333,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9193274335508624,
+      "mean_predicted_full_probability": 0.9888033873955272,
+      "mean_predicted_score": 0.9090340804207294,
+      "mean_actual_objective": 0.9133202737632233,
+      "mean_ghz_fidelity": 0.9133202737632233,
+      "mean_normalized_ghz_coherence": 0.8426716657158192,
+      "mean_reference_entanglement_fidelity": 0.9114323787310361,
+      "mean_average_register_fidelity": 0.916642238805681,
+      "mean_unconditional_destination_ghz_fidelity": 0.7793666336112839,
+      "mean_unconditional_objective": 0.7793666336112839,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477532
+    },
+    {
+      "target": 0.925,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.4666666666666667,
+      "postcommit_failure_fraction": 0.013333333333333334,
+      "precommit_timeout_fraction": 0.52,
+      "full_delivery_wilson95_low": 0.38866050759928206,
+      "full_delivery_wilson95_high": 0.5463375086919231,
+      "below_target_given_delivery": 0.02857142857142857,
+      "mean_wait_s": 0.3175333333333334,
+      "mean_request_elapsed_s": 0.3223333333333334,
+      "mean_wall_elapsed_s": 0.8723333333333335,
+      "mean_mean_resource_age_s": 0.07390625,
+      "mean_attempts": 50.193333333333335,
+      "mean_refresh_discarded": 3.7733333333333334,
+      "mean_quality_discarded": 0.3333333333333333,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9372383486236937,
+      "mean_predicted_full_probability": 0.9888033873955274,
+      "mean_predicted_score": 0.9267444539160989,
+      "mean_actual_objective": 0.9222970397137573,
+      "mean_ghz_fidelity": 0.9222970397137573,
+      "mean_normalized_ghz_coherence": 0.8669309359869765,
+      "mean_reference_entanglement_fidelity": 0.9211623996054671,
+      "mean_average_register_fidelity": 0.925799905511028,
+      "mean_unconditional_destination_ghz_fidelity": 0.4304052851997534,
+      "mean_unconditional_objective": 0.4304052851997534,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477539
+    },
+    {
+      "target": 0.95,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.06,
+      "postcommit_failure_fraction": 0.006666666666666667,
+      "precommit_timeout_fraction": 0.9333333333333333,
+      "full_delivery_wilson95_low": 0.03188404420920533,
+      "full_delivery_wilson95_high": 0.11008977083470209,
+      "below_target_given_delivery": 0.1111111111111111,
+      "mean_wait_s": 0.5151666666666666,
+      "mean_request_elapsed_s": 0.5158333333333331,
+      "mean_wall_elapsed_s": 1.065833333333333,
+      "mean_mean_resource_age_s": 0.04675,
+      "mean_attempts": 52.50666666666667,
+      "mean_refresh_discarded": 3.3866666666666667,
+      "mean_quality_discarded": 1.4333333333333333,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": 0.9539583485214175,
+      "mean_predicted_full_probability": 0.9888033873955274,
+      "mean_predicted_score": 0.9432772464522209,
+      "mean_actual_objective": 0.8802652308794571,
+      "mean_ghz_fidelity": 0.8802652308794571,
+      "mean_normalized_ghz_coherence": 0.8236286668865003,
+      "mean_reference_entanglement_fidelity": 0.8792813847098322,
+      "mean_average_register_fidelity": 0.8863824797269011,
+      "mean_unconditional_destination_ghz_fidelity": 0.052815913852767425,
+      "mean_unconditional_objective": 0.052815913852767425,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477536
+    },
+    {
+      "target": 0.975,
+      "runs": 150,
+      "qubits": 4,
+      "full_delivery_fraction": 0.0,
+      "postcommit_failure_fraction": 0.0,
+      "precommit_timeout_fraction": 1.0,
+      "full_delivery_wilson95_low": 0.0,
+      "full_delivery_wilson95_high": 0.0249702443680766,
+      "below_target_given_delivery": null,
+      "mean_wait_s": 0.5499999999999998,
+      "mean_request_elapsed_s": 0.5499999999999998,
+      "mean_wall_elapsed_s": 1.0999999999999996,
+      "mean_mean_resource_age_s": null,
+      "mean_attempts": 46.193333333333335,
+      "mean_refresh_discarded": 0.0,
+      "mean_quality_discarded": 4.846666666666667,
+      "mean_deferred_feasible_slots": 0.0,
+      "mean_predicted_conditional_fidelity": null,
+      "mean_predicted_full_probability": null,
+      "mean_predicted_score": null,
+      "mean_actual_objective": null,
+      "mean_ghz_fidelity": null,
+      "mean_normalized_ghz_coherence": null,
+      "mean_reference_entanglement_fidelity": null,
+      "mean_average_register_fidelity": null,
+      "mean_unconditional_destination_ghz_fidelity": 0.0,
+      "mean_unconditional_objective": 0.0,
+      "mean_timeout_source_ghz_fidelity": 0.9007687667477536
+    }
+  ]
+}

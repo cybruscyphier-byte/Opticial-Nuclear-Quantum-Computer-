@@ -1,0 +1,749 @@
+{
+  "status": "hypothetical reset and detection model, not device measurements",
+  "scenarios": {
+    "baseline": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.9833812604431258,
+          "reported_wrong": 0.01661873955687405,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9833376124948344,
+          "leakage_mislabeled_as_correct": 6.728924954094474e-09,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.9833812604431258,
+            0.01661873955687405,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9636570947746863,
+          "logical_survival": 0.9782455693721575,
+          "reported_correct": 0.9806642931498626,
+          "reported_wrong": 0.019335704936763662,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9588367257046854,
+          "leakage_mislabeled_as_correct": 0.021754379274931082,
+          "populations": [
+            0.01458847459747113,
+            5.961782831177108e-09,
+            0.9636570947746863,
+            0.02175442275268605
+          ],
+          "reports": [
+            0.019335704936763662,
+            0.9806642931498626,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9820227767964942,
+      "balanced_true_and_reported_correct": 0.9710871690997599,
+      "detector": {
+        "balanced_correct_unconditional": 0.9949904945474308,
+        "balanced_wrong": 0.005009505452569098,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9949904945474309,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 5,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9949831512707422,
+            0.0050168487292576525,
+            0.0
+          ],
+          [
+            0.052653017343711125,
+            0.9473469826562889,
+            0.0
+          ],
+          [
+            0.005002162175880543,
+            0.9949978378241193,
+            0.0
+          ],
+          [
+            2.2581905529578234e-06,
+            0.999997741809447,
+            0.0
+          ]
+        ]
+      }
+    },
+    "reset_1ms": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.001,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.6289599560344149,
+          "logical_survival": 0.9981036383235143,
+          "reported_correct": 0.6276510799255874,
+          "reported_wrong": 0.37234892007441245,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.6258045590782296,
+          "leakage_mislabeled_as_correct": 4.2823460228312075e-09,
+          "populations": [
+            0.6289599560344149,
+            0.0,
+            0.36914368228909944,
+            0.001896361676485673
+          ],
+          "reports": [
+            0.6276510799255874,
+            0.37234892007441245,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.6155281549868519,
+          "logical_survival": 0.9793085921607382,
+          "reported_correct": 0.6349655736607084,
+          "reported_wrong": 0.3650344244443573,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.612449183331787,
+          "leakage_mislabeled_as_correct": 0.02069135890495673,
+          "populations": [
+            0.3637804371738863,
+            5.968261276991351e-09,
+            0.6155281549868519,
+            0.020691399976066373
+          ],
+          "reports": [
+            0.3650344244443573,
+            0.6349655736607084,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.6313083267931479,
+      "balanced_true_and_reported_correct": 0.6191268712050083,
+      "detector": {
+        "balanced_correct_unconditional": 0.9949904945474308,
+        "balanced_wrong": 0.005009505452569098,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9949904945474309,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 5,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9949831512707422,
+            0.0050168487292576525,
+            0.0
+          ],
+          [
+            0.052653017343711125,
+            0.9473469826562889,
+            0.0
+          ],
+          [
+            0.005002162175880543,
+            0.9949978378241193,
+            0.0
+          ],
+          [
+            2.2581905529578234e-06,
+            0.999997741809447,
+            0.0
+          ]
+        ]
+      }
+    },
+    "reset_10ms": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.01,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9949548270698864,
+          "logical_survival": 0.9970001361997893,
+          "reported_correct": 0.9899735269522635,
+          "reported_wrong": 0.010026473047736321,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9899632892100318,
+          "leakage_mislabeled_as_correct": 6.774264093795986e-09,
+          "populations": [
+            0.9949548270698864,
+            0.0,
+            0.00204530912990296,
+            0.0029998638002107125
+          ],
+          "reports": [
+            0.9899735269522635,
+            0.010026473047736321,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9701084977658133,
+          "logical_survival": 0.9782258698079613,
+          "reported_correct": 0.9870706601537098,
+          "reported_wrong": 0.012929337932574796,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9652558577317888,
+          "leakage_mislabeled_as_correct": 0.021774078794306463,
+          "populations": [
+            0.008117372042148067,
+            5.9616627748993134e-09,
+            0.9701084977658133,
+            0.021774122316660538
+          ],
+          "reports": [
+            0.012929337932574796,
+            0.9870706601537098,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9885220935529866,
+      "balanced_true_and_reported_correct": 0.9776095734709103,
+      "detector": {
+        "balanced_correct_unconditional": 0.9949904945474308,
+        "balanced_wrong": 0.005009505452569098,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9949904945474309,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 5,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9949831512707422,
+            0.0050168487292576525,
+            0.0
+          ],
+          [
+            0.052653017343711125,
+            0.9473469826562889,
+            0.0
+          ],
+          [
+            0.005002162175880543,
+            0.9949978378241193,
+            0.0
+          ],
+          [
+            2.2581905529578234e-06,
+            0.999997741809447,
+            0.0
+          ]
+        ]
+      }
+    },
+    "readout_0p5ms": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.0005,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.9436614630397421,
+          "reported_wrong": 0.05633853696025784,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9436055053114253,
+          "leakage_mislabeled_as_correct": 3.6028721812020746e-06,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.9436614630397421,
+            0.05633853696025784,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9636570947746863,
+          "logical_survival": 0.9782455693721575,
+          "reported_correct": 0.9802620736210297,
+          "reported_wrong": 0.019737924465596607,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9578742653110668,
+          "leakage_mislabeled_as_correct": 0.02172812481115804,
+          "populations": [
+            0.01458847459747113,
+            5.961782831177108e-09,
+            0.9636570947746863,
+            0.02175442275268605
+          ],
+          "reports": [
+            0.019737924465596607,
+            0.9802620736210297,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9619617683303858,
+      "balanced_true_and_reported_correct": 0.9507398853112461,
+      "detector": {
+        "balanced_correct_unconditional": 0.9743897907969623,
+        "balanced_wrong": 0.025610209203037724,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9743897907969623,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 2,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9547805019368311,
+            0.045219498063168974,
+            0.0
+          ],
+          [
+            0.09020401043104986,
+            0.9097959895689501,
+            0.0
+          ],
+          [
+            0.006000920342906476,
+            0.9939990796570936,
+            0.0
+          ],
+          [
+            0.001209104274250291,
+            0.9987908957257497,
+            0.0
+          ]
+        ]
+      }
+    },
+    "readout_5ms": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.005,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.9833978863715412,
+          "reported_wrong": 0.016602113628458703,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9833542640159258,
+          "leakage_mislabeled_as_correct": 2.3066050093796948e-14,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.9833978863715412,
+            0.016602113628458703,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9636570947746863,
+          "logical_survival": 0.9782455693721575,
+          "reported_correct": 0.9806661802991544,
+          "reported_wrong": 0.019333817787471896,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9588388092934218,
+          "leakage_mislabeled_as_correct": 0.02175442863265227,
+          "populations": [
+            0.01458847459747113,
+            5.961782831177108e-09,
+            0.9636570947746863,
+            0.02175442275268605
+          ],
+          "reports": [
+            0.019333817787471896,
+            0.9806661802991544,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9820320333353478,
+      "balanced_true_and_reported_correct": 0.9710965366546738,
+      "detector": {
+        "balanced_correct_unconditional": 0.9949999999929755,
+        "balanced_wrong": 0.005000000007024542,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9949999999929755,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 11,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9949999999936208,
+            0.005000000006379198,
+            0.0
+          ],
+          [
+            0.013695268598382914,
+            0.9863047314016171,
+            0.0
+          ],
+          [
+            0.005000000007669886,
+            0.9949999999923301,
+            0.0
+          ],
+          [
+            7.740840739228265e-12,
+            0.9999999999922592,
+            0.0
+          ]
+        ]
+      }
+    },
+    "mapping_error_2pct": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.02,
+        "map_m_to_bright": 0.02
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.9686879735283077,
+          "reported_wrong": 0.031312026471692136,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9685134610264717,
+          "leakage_mislabeled_as_correct": 6.728924954094474e-09,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.9686879735283077,
+            0.031312026471692136,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9636570947746863,
+          "logical_survival": 0.9782455693721575,
+          "reported_correct": 0.9664285372207424,
+          "reported_wrong": 0.0335714608658839,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9443821468587259,
+          "leakage_mislabeled_as_correct": 0.021754379274931082,
+          "populations": [
+            0.01458847459747113,
+            5.961782831177108e-09,
+            0.9636570947746863,
+            0.02175442275268605
+          ],
+          "reports": [
+            0.0335714608658839,
+            0.9664285372207424,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.967558255374525,
+      "balanced_true_and_reported_correct": 0.9564478039425988,
+      "detector": {
+        "balanced_correct_unconditional": 0.979990782591448,
+        "balanced_wrong": 0.020009217408551855,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9799907825914481,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 5,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9799834393147595,
+            0.02001656068524041,
+            0.0
+          ],
+          [
+            0.052653017343711125,
+            0.9473469826562889,
+            0.0
+          ],
+          [
+            0.020001874131863297,
+            0.9799981258681366,
+            0.0
+          ],
+          [
+            2.2581905529578234e-06,
+            0.999997741809447,
+            0.0
+          ]
+        ]
+      }
+    },
+    "reject_ambiguous": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.982632222537146,
+          "reported_wrong": 0.01661873955687405,
+          "reported_reject": 0.0007490379059799275,
+          "true_and_reported_correct": 0.982588634144934,
+          "leakage_mislabeled_as_correct": 1.5841023357353935e-13,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.982632222537146,
+            0.01661873955687405,
+            0.0007490379059799275
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9636570947746863,
+          "logical_survival": 0.9782455693721575,
+          "reported_correct": 0.9806642931498626,
+          "reported_wrong": 0.019318764638312454,
+          "reported_reject": 1.6940298451212654e-05,
+          "true_and_reported_correct": 0.9588367257046854,
+          "leakage_mislabeled_as_correct": 0.021754379274931082,
+          "populations": [
+            0.01458847459747113,
+            5.961782831177108e-09,
+            0.9636570947746863,
+            0.02175442275268605
+          ],
+          "reports": [
+            0.019318764638312454,
+            0.9806642931498626,
+            1.6940298451212654e-05
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9816482578435043,
+      "balanced_true_and_reported_correct": 0.9707126799248097,
+      "detector": {
+        "balanced_correct_unconditional": 0.9946115703461451,
+        "balanced_wrong": 0.00500647791587046,
+        "balanced_reject": 0.0003819517379843206,
+        "balanced_correct_given_accepted": 0.9949916091205285,
+        "intermediate_false_accept": 0.9484437016241476,
+        "outside_false_accept": 0.9999977418626086,
+        "threshold": 5,
+        "reject_gap": 3,
+        "assignment_matrix": [
+          [
+            0.994225302868171,
+            0.0050168487292576525,
+            0.0007578484025713649
+          ],
+          [
+            0.0010967189678587025,
+            0.9473469826562889,
+            0.051556298375852426
+          ],
+          [
+            0.004996107102483266,
+            0.9949978378241193,
+            6.055073397276254e-06
+          ],
+          [
+            5.316161131057643e-11,
+            0.999997741809447,
+            2.258137391346513e-06
+          ]
+        ]
+      }
+    },
+    "combined_gate_noise": {
+      "reset": {
+        "rate_s": 1000.0,
+        "duration_s": 0.005,
+        "residual_isomer": 0.002,
+        "residual_outside": 0.003
+      },
+      "readout": {
+        "duration_s": 0.002,
+        "bright_rate_s": 10000.0,
+        "dark_rate_s": 100.0,
+        "intermediate_rate_s": 1000.0,
+        "outside_rate_s": 100.0,
+        "map_g_to_dark": 0.005,
+        "map_m_to_bright": 0.005
+      },
+      "states": {
+        "0": {
+          "preparation_fidelity": 0.9882957427359099,
+          "logical_survival": 0.9970202138409973,
+          "reported_correct": 0.9833812604431258,
+          "reported_wrong": 0.01661873955687405,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9833376124948344,
+          "leakage_mislabeled_as_correct": 6.728924954094474e-09,
+          "populations": [
+            0.9882957427359099,
+            0.0,
+            0.008724471105087296,
+            0.0029797861590027436
+          ],
+          "reports": [
+            0.9833812604431258,
+            0.01661873955687405,
+            0.0
+          ]
+        },
+        "1": {
+          "preparation_fidelity": 0.9529861871837557,
+          "logical_survival": 0.9781602417253038,
+          "reported_correct": 0.9701851972378045,
+          "reported_wrong": 0.02981480121427111,
+          "reported_reject": 0.0,
+          "true_and_reported_correct": 0.9482191957240884,
+          "leakage_mislabeled_as_correct": 0.02183970709017911,
+          "populations": [
+            0.02517405454154813,
+            6.044746530438215e-09,
+            0.9529861871837557,
+            0.021839750682025393
+          ],
+          "reports": [
+            0.02981480121427111,
+            0.9701851972378045,
+            0.0
+          ]
+        }
+      },
+      "balanced_reported_correct": 0.9767832288404652,
+      "balanced_true_and_reported_correct": 0.9657784041094615,
+      "detector": {
+        "balanced_correct_unconditional": 0.9949904945474308,
+        "balanced_wrong": 0.005009505452569098,
+        "balanced_reject": 0.0,
+        "balanced_correct_given_accepted": 0.9949904945474309,
+        "intermediate_false_accept": 1.0,
+        "outside_false_accept": 1.0,
+        "threshold": 5,
+        "reject_gap": 0,
+        "assignment_matrix": [
+          [
+            0.9949831512707422,
+            0.0050168487292576525,
+            0.0
+          ],
+          [
+            0.052653017343711125,
+            0.9473469826562889,
+            0.0
+          ],
+          [
+            0.005002162175880543,
+            0.9949978378241193,
+            0.0
+          ],
+          [
+            2.2581905529578234e-06,
+            0.999997741809447,
+            0.0
+          ]
+        ]
+      }
+    }
+  }
+}

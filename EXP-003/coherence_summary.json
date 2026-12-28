@@ -1,0 +1,69 @@
+{
+  "experiment": "EXP-003",
+  "model": "effective_two_level_nuclear_clock_transition",
+  "initial_state": "|+> = (|0> + |1>)/sqrt(2)",
+  "basis_convention": {
+    "ket_0": "selected 229gTh3+ nuclear-ground-state component",
+    "ket_1": "selected 229mTh3+ nuclear-isomer component",
+    "hyperfine_pair": "not yet selected; unresolved effective model"
+  },
+  "measured_input": {
+    "isomer_half_life_central_s": 1400.0,
+    "isomer_half_life_lower_s": 1100.0,
+    "isomer_half_life_upper_s": 2000.0,
+    "source": "Yamaguchi et al., Nature 629 (2024), DOI 10.1038/s41586-024-07296-1"
+  },
+  "derived_T1_s": {
+    "central": 2019.773057244549,
+    "lower": 1586.9645449778598,
+    "upper": 2885.3900817779268,
+    "equation": "T1 = t_half / ln(2)"
+  },
+  "equations": {
+    "population": "P_1(t) = 0.5*exp(-t/T1) for initial |+>",
+    "coherence": "C(t) = exp(-t/T2), normalized to C(0)=1",
+    "relation": "1/T2 = 1/(2*T1) + 1/Tphi",
+    "ideal_no_pure_dephasing_limit": "T2 = 2*T1"
+  },
+  "pure_dephasing_scenarios": [
+    {
+      "Tphi_s": 100.0,
+      "T1_s": 2019.773057244549,
+      "T2_s": 97.58427621690254,
+      "coherence_at_1000s": 3.5444142034796246e-05,
+      "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+      "Tphi_status": "illustrative_assumption_not_measured"
+    },
+    {
+      "Tphi_s": 1000.0,
+      "T1_s": 2019.773057244549,
+      "T2_s": 801.5694315952542,
+      "coherence_at_1000s": 0.28720685764885645,
+      "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+      "Tphi_status": "illustrative_assumption_not_measured"
+    },
+    {
+      "Tphi_s": 10000.0,
+      "T1_s": 2019.773057244549,
+      "T2_s": 2877.2626134403336,
+      "coherence_at_1000s": 0.7064148806187384,
+      "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+      "Tphi_status": "illustrative_assumption_not_measured"
+    },
+    {
+      "Tphi_s": null,
+      "T1_s": 2019.773057244549,
+      "T2_s": 4039.546114489098,
+      "coherence_at_1000s": 0.7807091821557101,
+      "isomer_population_at_1000s_from_initial_plus": 0.30475341355111885,
+      "Tphi_status": "ideal_no_pure_dephasing_limit"
+    }
+  ],
+  "limitations": [
+    "Finite Tphi values are illustrative assumptions, not measured Th-229 values.",
+    "No specific hyperfine (F,mF) pair has been selected.",
+    "No Zeeman, magnetic-field, electric-field, laser, motional or transport noise is included.",
+    "This is not a gate-fidelity or QCCD-performance result.",
+    "The measured isomer half-life is a population-decay input, not a direct measurement of T2."
+  ]
+}

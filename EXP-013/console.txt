@@ -1,0 +1,38 @@
+EXP-013: Three-level electron-bridge dynamics
+Coherent states: |g, 7S1/2> <-> |e, 7P1/2> <-> |m, 7S1/2>
+Rotating-frame three-state Hamiltonian with first-event loss channels.
+Reduced theoretical model; not an experimental result.
+
+One-photon detuning: 10.000 GHz
+Two-photon detuning: 0.000 Hz
+Benchmark pi-pulse duration: 4.000 ms
+Effective two-photon Omega: 785.398163 rad/s
+269-nm single-photon Omega: 9.934588e+06 rad/s
+330-nm EB single-photon Omega: 9.934588e+06 rad/s
+Adiabatic virtual intermediate population estimate: 6.250000e-09
+7S electronic lifetime: 0.600 s
+Published spontaneous-emission benchmark: 2.00% per pi pulse
+
+Nominal 1 ns intermediate lifetime scale
+  Intermediate decay rate: 1.000e+09 s^-1
+  Average intermediate no-jump population: 6.075841e-09
+  Spontaneous-event probability: 2.4303%
+  7S electronic leakage probability: 0.6563%
+  Final isomer no-jump population: 0.968982
+  Total no-jump survival: 96.9134%
+
+Lower-rate sensitivity case
+  Intermediate decay rate: 3.000e+08 s^-1
+  Average intermediate no-jump population: 6.182748e-09
+  Spontaneous-event probability: 0.7419%
+  7S electronic leakage probability: 0.6620%
+  Final isomer no-jump population: 0.985947
+  Total no-jump survival: 98.5961%
+
+Two-photon detuning comparison (nominal intermediate decay):
+  Resonant final isomer no-jump population: 0.968982
+  +50 Hz final isomer no-jump population: 0.823167
+
+The no-jump g/e/m populations are unnormalized conditional populations.
+Their sum plus the cumulative first-event probabilities equals one.
+Decay branching and dynamics after a spontaneous photon are omitted.

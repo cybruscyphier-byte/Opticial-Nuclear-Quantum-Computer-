@@ -1,0 +1,27 @@
+EXP-008: Two-colour electron-bridge motional model
+Pathway assumption: two absorbed photons; k_eff = k1 + k2
+Theoretical geometry/kinematics model; not an experimental result.
+
+Laser 1 wavelength: 269.660 nm
+Laser 1 photon energy: 4.597797168 eV
+Laser 2 wavelength: 329.910 nm
+Laser 2 photon energy: 3.758121865 eV
+Combined photon energy: 8.355919033 eV
+Difference from EXP-001 nuclear reference: +0.000185479 eV
+
+Thorium-ion mass approximation: 3.803135075e-25 kg
+Trap frequency: 1.000 MHz
+Zero-point position: 4.697451e-09 m
+
+Beam angle | k_eff (rad/m) | eta (mode axis aligned)
+      0.0 |  4.234555e+07 | 0.198916
+     45.0 |  3.915606e+07 | 0.183934
+     90.0 |  3.009363e+07 | 0.141363
+    135.0 |  1.667500e+07 | 0.078330
+    180.0 |  4.255248e+06 | 0.019989
+
+Thermal RMS eta for co-propagating beams, mode-axis aligned:
+nbar=  0.0: eta_RMS=0.198916
+nbar=  0.5: eta_RMS=0.281310
+nbar=  5.0: eta_RMS=0.659730
+nbar= 20.0: eta_RMS=1.273685

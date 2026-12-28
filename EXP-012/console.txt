@@ -1,0 +1,25 @@
+EXP-012: Polarization selection rules and hyperfine angular factors
+Path: |g, 7S1/2, F=3> -> |g, 7P1/2, F=3> -> |m, 7S1/2, F=2>
+Rank-1 angular model; EB leg treated as an effective E1-like operator.
+The values below are 3-j angular factors only, not full matrix elements.
+
+269-nm first-leg options from |g, F=3, MF=+2> to F'=3:
+q | polarization | final MF | |3j|^2
+-1 | sigma-       |  +1 | 0.05952381
++0 | pi           |  +2 | 0.04761905
++1 | sigma+       |  +3 | 0.03571429
+
+Recommended two-laser pathway, positive-M branch:
+269 nm: F=3, MF=+2 -> F'=3, MF=+3; q=+1 (sigma+), |3j|^2=0.03571429
+330 nm EB: F'=3, MF=+3 -> Fm=2, MF=+2; q=-1 (sigma-), |3j|^2=0.14285714
+Net absorbed-photon angular projection q_total: +0
+
+Negative-M branch:
+269 nm: MF=-2 -> -3; q=-1 (sigma-)
+330 nm EB: MF=-3 -> -2; q=+1 (sigma+)
+Net absorbed-photon angular projection q_total: +0
+
+The two legs require opposite spherical polarization components
+for a fixed +MF or -MF branch. Both branches have net q_total=0.
+Actual laboratory polarization depends on the magnetic-field axis
+and beam geometry; those vector projections are not modelled here.

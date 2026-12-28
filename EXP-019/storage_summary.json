@@ -1,0 +1,1563 @@
+{
+  "status": "hypothetical effective transfer and storage model, not experimental calibration",
+  "candidate_storage": "5F5/2; specific hyperfine path and coherent implementation unverified",
+  "basis": [
+    "control_g",
+    "control_m",
+    "storage_g",
+    "storage_m",
+    "outside"
+  ],
+  "cases": {
+    "ideal_coherent": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 0.0,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9999999999999999,
+        "entanglement_fidelity": 1.0,
+        "target_manifold_survival": 1.0,
+        "wrong_manifold_population": 0.0,
+        "outside_population": 0.0,
+        "survival_weighted_conditional_fidelity": 0.9999999999999999,
+        "logical_zero_transfer": 1.0,
+        "logical_one_transfer": 1.0,
+        "plus_state_coherence": 0.9999999999999998,
+        "six_input_fidelities": [
+          1.0,
+          1.0,
+          0.9999999999999997,
+          0.9999999999999997,
+          0.9999999999999997,
+          0.9999999999999997
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9999999999999999,
+        "entanglement_fidelity": 1.0,
+        "target_manifold_survival": 1.0,
+        "wrong_manifold_population": 2.2204460492503114e-16,
+        "outside_population": 0.0,
+        "survival_weighted_conditional_fidelity": 0.9999999999999999,
+        "logical_zero_transfer": 1.0,
+        "logical_one_transfer": 1.0,
+        "plus_state_coherence": 0.9999999999999998,
+        "six_input_fidelities": [
+          1.0,
+          1.0,
+          0.9999999999999997,
+          0.9999999999999997,
+          0.9999999999999997,
+          0.9999999999999997
+        ]
+      }
+    },
+    "nominal_no_noise": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991668985860386,
+        "entanglement_fidelity": 0.9991668367494548,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.9999998762237292,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9981698227275971,
+        "entanglement_fidelity": 0.9980873343829484,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.180354072198028e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.999834748133197,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993431,
+        "plus_state_coherence": 0.9980873190304572,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993431,
+          0.998211059223676,
+          0.998211059223676,
+          0.9982110592236759,
+          0.9982110592236759
+        ]
+      }
+    },
+    "five_pct_m_amplitude": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 0.95,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 0.95,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9960899647777611,
+        "entanglement_fidelity": 0.9960891121827803,
+        "target_manifold_survival": 0.9960916699677232,
+        "wrong_manifold_population": 0.003053669916854657,
+        "outside_population": 0.000854660115421986,
+        "survival_weighted_conditional_fidelity": 0.9999982881194437,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.9930158884904579,
+        "plus_state_coherence": 0.9960867380724399,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.9930158884904579,
+          0.9960892040200814,
+          0.9960892040200814,
+          0.9960892040200815,
+          0.9960892040200815
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9946811637823861,
+        "entanglement_fidelity": 0.9945980211847122,
+        "target_manifold_survival": 0.9948474489777345,
+        "wrong_manifold_population": 0.0009938566158610683,
+        "outside_population": 0.004158694406404226,
+        "survival_weighted_conditional_fidelity": 0.9998328535741644,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9908681263808782,
+        "plus_state_coherence": 0.9945945176932172,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9908681263808782,
+          0.9947209833354757,
+          0.9947209833354757,
+          0.9947209833354758,
+          0.9947209833354758
+        ]
+      }
+    },
+    "m_detuning_100hz": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 100.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 100.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9634395280828446,
+        "entanglement_fidelity": 0.9554155041520221,
+        "target_manifold_survival": 0.9794875759444902,
+        "wrong_manifold_population": 0.01967133608214089,
+        "outside_population": 0.000841087973368706,
+        "survival_weighted_conditional_fidelity": 0.983615873998023,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.959807700442653,
+        "plus_state_coherence": 0.9792896718254327,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.959807700442653,
+          0.955415595989658,
+          0.955415595989658,
+          0.955415595989658,
+          0.955415595989658
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.8826047345038495,
+        "entanglement_fidelity": 0.8517294209984859,
+        "target_manifold_survival": 0.9443553615145773,
+        "wrong_manifold_population": 0.03805710156785764,
+        "outside_population": 0.017587536917564737,
+        "survival_weighted_conditional_fidelity": 0.9346108154543742,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.8899003911607876,
+        "plus_state_coherence": 0.9425596206404366,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.8899003911607876,
+          0.8518482732226934,
+          0.8518482732226934,
+          0.8518482732226935,
+          0.8518482732226935
+        ]
+      }
+    },
+    "phase_matched_0p3rad": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.3,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.3,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9842914656265412,
+        "entanglement_fidelity": 0.9768536873102087,
+        "target_manifold_survival": 0.999167022259207,
+        "wrong_manifold_population": 1.320688530769514e-07,
+        "outside_population": 0.000832845671940002,
+        "survival_weighted_conditional_fidelity": 0.9851120420297392,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.9991665894031576,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.9991665894031576,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9981698227275971,
+        "entanglement_fidelity": 0.9980873343829484,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.1803540727527372e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.999834748133197,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993432,
+        "plus_state_coherence": 0.9980873190304573,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993432,
+          0.9982110592236761,
+          0.9982110592236761,
+          0.9982110592236761,
+          0.9982110592236761
+        ]
+      }
+    },
+    "phase_mismatch_0p3rad": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.3,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9842914656265412,
+        "entanglement_fidelity": 0.9768536873102087,
+        "target_manifold_survival": 0.999167022259207,
+        "wrong_manifold_population": 1.320688530769514e-07,
+        "outside_population": 0.000832845671940002,
+        "survival_weighted_conditional_fidelity": 0.9851120420297392,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.9991665894031576,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.9991665894031576,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.983310460997921,
+        "entanglement_fidelity": 0.9757982924695617,
+        "target_manifold_survival": 0.9983347980546401,
+        "wrong_manifold_population": 2.166725841365906e-07,
+        "outside_population": 0.0016649852727757264,
+        "survival_weighted_conditional_fidelity": 0.9849506026575497,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.997839773774834,
+        "plus_state_coherence": 0.9980873176678644,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.997839773774834,
+          0.9759220173102892,
+          0.9759220173102892,
+          0.9759220173102892,
+          0.9759220173102892
+        ]
+      }
+    },
+    "phase_mismatch_corrected": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.3,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": -0.3,
+      "write_metrics": {
+        "average_fidelity": 0.9842914656265412,
+        "entanglement_fidelity": 0.9768536873102087,
+        "target_manifold_survival": 0.999167022259207,
+        "wrong_manifold_population": 1.320688530769514e-07,
+        "outside_population": 0.000832845671940002,
+        "survival_weighted_conditional_fidelity": 0.9851120420297392,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.9991665894031576,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.9991665894031576,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767,
+          0.9768537800650767
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9981698213652296,
+        "entanglement_fidelity": 0.9980873330205247,
+        "target_manifold_survival": 0.9983347980546401,
+        "wrong_manifold_population": 2.166725841365906e-07,
+        "outside_population": 0.0016649852727757264,
+        "survival_weighted_conditional_fidelity": 0.9998347481328589,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.997839773774834,
+        "plus_state_coherence": 0.9980873176678644,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.997839773774834,
+          0.998211057861252,
+          0.998211057861252,
+          0.998211057861252,
+          0.998211057861252
+        ]
+      }
+    },
+    "visibility_0p99_each": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 0.99,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 0.99,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9958363424635405,
+        "entanglement_fidelity": 0.9941710025657076,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.9966665435092773,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.9891751683819449,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.9941710953205755,
+          0.9941710953205755,
+          0.9941710953205756,
+          0.9941710953205756
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9915491768446952,
+        "entanglement_fidelity": 0.9881563655585953,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.180354072198028e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.9932030591579465,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993431,
+        "plus_state_coherence": 0.9782253813817512,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993431,
+          0.9882800903993231,
+          0.9882800903993231,
+          0.988280090399323,
+          0.988280090399323
+        ]
+      }
+    },
+    "fully_distinguishable": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 0.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 0.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.6661112863362253,
+        "entanglement_fidelity": 0.49958341837473497,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.6666666047785362,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.0,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.49958351112960314,
+          0.49958351112960314,
+          0.4995835111296032,
+          0.4995835111296032
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.6654740497174448,
+        "entanglement_fidelity": 0.4990436748677196,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.180354072198028e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.6665840458592981,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993431,
+        "plus_state_coherence": 0.0,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993431,
+          0.4991673997084475,
+          0.4991673997084475,
+          0.4991673997084475,
+          0.4991673997084475
+        ]
+      }
+    },
+    "extra_transfer_loss_10_per_s": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 10.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 10.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9892250218327794,
+        "entanglement_fidelity": 0.9892249606114797,
+        "target_manifold_survival": 0.9892251442753791,
+        "wrong_manifold_population": 1.3075474615796883e-07,
+        "outside_population": 0.01077472496987486,
+        "survival_weighted_conditional_fidelity": 0.9999998762237288,
+        "logical_zero_transfer": 0.989225205496671,
+        "logical_one_transfer": 0.9892247157263192,
+        "plus_state_coherence": 0.9892249606114641,
+        "six_input_fidelities": [
+          0.989225205496671,
+          0.9892247157263192,
+          0.9892250524434213,
+          0.9892250524434213,
+          0.9892250524434214,
+          0.9892250524434214
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9784047359724298,
+        "entanglement_fidelity": 0.9783238810064417,
+        "target_manifold_survival": 0.9785664459044066,
+        "wrong_manifold_population": 2.1371801672927315e-07,
+        "outside_population": 0.021433340377576576,
+        "survival_weighted_conditional_fidelity": 0.9998347481331967,
+        "logical_zero_transfer": 0.9785665670125012,
+        "logical_one_transfer": 0.9780812250973653,
+        "plus_state_coherence": 0.9783238659579502,
+        "six_input_fidelities": [
+          0.9785665670125012,
+          0.9780812250973653,
+          0.9784451559311782,
+          0.9784451559311782,
+          0.9784451559311782,
+          0.9784451559311782
+        ]
+      }
+    },
+    "storage_noise_0p01hz_ou": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": [
+          {
+            "name": "common nuclear phase",
+            "sigma_hz": 0.01,
+            "tau_s": 1.0
+          }
+        ]
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991668985860386,
+        "entanglement_fidelity": 0.9991668367494548,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.9999998762237292,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.997686989436708,
+        "entanglement_fidelity": 0.9973630844466146,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.180354072198028e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.999351109486952,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993431,
+        "plus_state_coherence": 0.9966388191577898,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993431,
+          0.9974868092873423,
+          0.9974868092873423,
+          0.9974868092873423,
+          0.9974868092873423
+        ]
+      }
+    },
+    "storage_noise_0p1hz_static": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": [
+          {
+            "name": "common nuclear phase",
+            "sigma_hz": 0.1,
+            "tau_s": null
+          }
+        ]
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991668985860386,
+        "entanglement_fidelity": 0.9991668367494548,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.9999998762237292,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9385736021978602,
+        "entanglement_fidelity": 0.9086930035883428,
+        "target_manifold_survival": 0.9983347994168952,
+        "wrong_manifold_population": 2.180354072198028e-07,
+        "outside_population": 0.0016649825476972842,
+        "survival_weighted_conditional_fidelity": 0.9401391224127015,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397764993431,
+        "plus_state_coherence": 0.8192986574412462,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397764993431,
+          0.9088167284290705,
+          0.9088167284290705,
+          0.9088167284290705,
+          0.9088167284290705
+        ]
+      }
+    },
+    "storage_dephasing_0p01_per_s": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.01
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991650248713458,
+        "entanglement_fidelity": 0.9991643384168845,
+        "target_manifold_survival": 0.9991663977802689,
+        "wrong_manifold_population": 7.561260590026776e-07,
+        "outside_population": 0.0008328460936718438,
+        "survival_weighted_conditional_fidelity": 0.9999986259456621,
+        "logical_zero_transfer": 0.9991664596167676,
+        "logical_one_transfer": 0.9991659649244513,
+        "plus_state_coherence": 0.9991624645631594,
+        "six_input_fidelities": [
+          0.9991664596167676,
+          0.9991659649244513,
+          0.9991644311717139,
+          0.9991644311717139,
+          0.9991644311717138,
+          0.9991644311717138
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9948557297768691,
+        "entanglement_fidelity": 0.9931168189915824,
+        "target_manifold_survival": 0.9983335513474426,
+        "wrong_manifold_population": 9.600336721157319e-07,
+        "outside_population": 0.0016654886188850811,
+        "survival_weighted_conditional_fidelity": 0.9965163731441465,
+        "logical_zero_transfer": 0.9983336749017991,
+        "logical_one_transfer": 0.9978385290486145,
+        "plus_state_coherence": 0.9881475360079579,
+        "six_input_fidelities": [
+          0.9983336749017991,
+          0.9978385290486145,
+          0.9932405436777001,
+          0.9932405436777001,
+          0.9932405436777001,
+          0.9932405436777001
+        ]
+      }
+    },
+    "storage_loss_0p01_per_s": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.0,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.01,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991619019229306,
+        "entanglement_fidelity": 0.999161840086656,
+        "target_manifold_survival": 0.9991620255954802,
+        "wrong_manifold_population": 1.3122786272067402e-07,
+        "outside_population": 0.0008378431766571763,
+        "survival_weighted_conditional_fidelity": 0.9999998762237291,
+        "logical_zero_transfer": 0.9991620874317471,
+        "logical_one_transfer": 0.9991615927415954,
+        "plus_state_coherence": 0.9991618400866407,
+        "six_input_fidelities": [
+          0.9991620874317471,
+          0.9991615927415954,
+          0.9991619328410601,
+          0.9991619328410601,
+          0.9991619328410601,
+          0.9991619328410601
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9882279826284354,
+        "entanglement_fidelity": 0.9881463158733388,
+        "target_manifold_survival": 0.9883913161386292,
+        "wrong_manifold_population": 2.1469663826691685e-07,
+        "outside_population": 0.011608469164732474,
+        "survival_weighted_conditional_fidelity": 0.9998347481331261,
+        "logical_zero_transfer": 0.9883914384625521,
+        "logical_one_transfer": 0.987901223683284,
+        "plus_state_coherence": 0.9881463006737595,
+        "six_input_fidelities": [
+          0.9883914384625521,
+          0.987901223683284,
+          0.9882688084061941,
+          0.9882688084061941,
+          0.9882688084061941,
+          0.9882688084061941
+        ]
+      }
+    },
+    "storage_detuning_0p01hz": {
+      "forward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "backward": {
+        "pi_time_s": 0.001,
+        "g_amplitude": 1.0,
+        "m_amplitude": 1.0,
+        "g_detuning_hz": 0.0,
+        "m_detuning_hz": 0.0,
+        "m_relative_phase_rad": 0.0,
+        "which_path_visibility": 1.0,
+        "extra_loss_s": 0.0
+      },
+      "storage": {
+        "control_detuning_hz": 0.0,
+        "storage_detuning_hz": 0.01,
+        "noises": []
+      },
+      "rates": {
+        "control_loss_s": 1.6666666666666667,
+        "storage_loss_s": 0.0,
+        "nuclear_decay_s": 0.0004951051289713895,
+        "control_dephasing_s": 0.0,
+        "storage_dephasing_s": 0.0
+      },
+      "correction_rad": 0.0,
+      "write_metrics": {
+        "average_fidelity": 0.9991668985860386,
+        "entanglement_fidelity": 0.9991668367494548,
+        "target_manifold_survival": 0.9991670222592065,
+        "wrong_manifold_population": 1.3206885307695134e-07,
+        "outside_population": 0.0008328456719400018,
+        "survival_weighted_conditional_fidelity": 0.9999998762237292,
+        "logical_zero_transfer": 0.9991670840957829,
+        "logical_one_transfer": 0.999166589403157,
+        "plus_state_coherence": 0.9991668367494393,
+        "six_input_fidelities": [
+          0.9991670840957829,
+          0.999166589403157,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227,
+          0.9991669295043227
+        ]
+      },
+      "roundtrip_1s": {
+        "average_fidelity": 0.9975133235966251,
+        "entanglement_fidelity": 0.9971025857165832,
+        "target_manifold_survival": 0.9983347993567097,
+        "wrong_manifold_population": 2.1797519654682363e-07,
+        "outside_population": 0.001664982668093548,
+        "survival_weighted_conditional_fidelity": 0.9991771540362874,
+        "logical_zero_transfer": 0.9983349229715355,
+        "logical_one_transfer": 0.9978397763789719,
+        "plus_state_coherence": 0.9980873189702567,
+        "six_input_fidelities": [
+          0.9983349229715355,
+          0.9978397763789719,
+          0.9972263105573107,
+          0.9972263105573107,
+          0.9972263105573107,
+          0.9972263105573107
+        ]
+      }
+    }
+  },
+  "repeated_cycles": [
+    {
+      "case": "nominal",
+      "count": 1,
+      "average_fidelity": 0.9983329828973219,
+      "entanglement_fidelity": 0.9983320355280187,
+      "target_manifold_survival": 0.9983348776359283,
+      "wrong_manifold_population": 4.012015660275618e-07,
+      "outside_population": 0.0016647211625051186,
+      "survival_weighted_conditional_fidelity": 0.9999981021011597,
+      "logical_zero_transfer": 0.9983350012060883,
+      "logical_one_transfer": 0.9983290698543539,
+      "plus_state_coherence": 0.9983320355258162,
+      "six_input_fidelities": [
+        0.9983350012060883,
+        0.9983290698543539,
+        0.9983334565808721,
+        0.9983334565808721,
+        0.9983334565808721,
+        0.9983334565808721
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 2,
+      "average_fidelity": 0.9966693011203938,
+      "entanglement_fidelity": 0.9966674095400567,
+      "target_manifold_survival": 0.9966730842810687,
+      "wrong_manifold_population": 1.346204755163203e-06,
+      "outside_population": 0.0033255695141756456,
+      "survival_weighted_conditional_fidelity": 0.9999962042110552,
+      "logical_zero_transfer": 0.9966733310106078,
+      "logical_one_transfer": 0.9966614880870958,
+      "plus_state_coherence": 0.9966674095312615,
+      "six_input_fidelities": [
+        0.9966733310106078,
+        0.9966614880870958,
+        0.9966702469061648,
+        0.9966702469061648,
+        0.9966702469061649,
+        0.9966702469061649
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 4,
+      "average_fidelity": 0.9933518955323303,
+      "entanglement_fidelity": 0.9933481249686248,
+      "target_manifold_survival": 0.9933594366597421,
+      "wrong_manifold_population": 4.80282885104633e-06,
+      "outside_population": 0.006635760511406001,
+      "survival_weighted_conditional_fidelity": 0.9999924084604892,
+      "logical_zero_transfer": 0.9933599284857246,
+      "logical_one_transfer": 0.9933363215216519,
+      "plus_state_coherence": 0.9933481249335612,
+      "six_input_fidelities": [
+        0.9933599284857246,
+        0.9933363215216519,
+        0.9933537807966514,
+        0.9933537807966514,
+        0.9933537807966513,
+        0.9933537807966513
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 8,
+      "average_fidelity": 0.9867565849393688,
+      "entanglement_fidelity": 0.986749093912952,
+      "target_manifold_survival": 0.986771566992204,
+      "wrong_manifold_population": 1.754889673411189e-05,
+      "outside_population": 0.013210884111060315,
+      "survival_weighted_conditional_fidelity": 0.9999848171012052,
+      "logical_zero_transfer": 0.9867725441900687,
+      "logical_one_transfer": 0.9867256439144805,
+      "plus_state_coherence": 0.986749093773629,
+      "six_input_fidelities": [
+        0.9867725441900687,
+        0.9867256439144805,
+        0.9867603303829162,
+        0.9867603303829162,
+        0.9867603303829162,
+        0.9867603303829162
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 16,
+      "average_fidelity": 0.9737213856995091,
+      "entanglement_fidelity": 0.9737066017866746,
+      "target_manifold_survival": 0.9737509535251787,
+      "wrong_manifold_population": 6.318247749293448e-05,
+      "outside_population": 0.026185863997325445,
+      "survival_weighted_conditional_fidelity": 0.9999696351253238,
+      "logical_zero_transfer": 0.9737528827013268,
+      "logical_one_transfer": 0.9736603219718747,
+      "plus_state_coherence": 0.9737066012367482,
+      "six_input_fidelities": [
+        0.9737528827013268,
+        0.9736603219718747,
+        0.9737287773809632,
+        0.9737287773809632,
+        0.9737287773809631,
+        0.9737287773809631
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 32,
+      "average_fidelity": 0.9482530864176161,
+      "entanglement_fidelity": 0.9482242935166751,
+      "target_manifold_survival": 0.9483106722194989,
+      "wrong_manifold_population": 0.0002134481243693661,
+      "outside_population": 0.051475879656125746,
+      "survival_weighted_conditional_fidelity": 0.9999392753835111,
+      "logical_zero_transfer": 0.9483144340352844,
+      "logical_one_transfer": 0.9481341572823458,
+      "plus_state_coherence": 0.9482242913745349,
+      "six_input_fidelities": [
+        0.9483144340352844,
+        0.9481341572823458,
+        0.9482674817970166,
+        0.9482674817970166,
+        0.9482674817970167,
+        0.9482674817970167
+      ]
+    },
+    {
+      "case": "nominal",
+      "count": 100,
+      "average_fidelity": 0.8481499731087987,
+      "entanglement_fidelity": 0.8480695316974263,
+      "target_manifold_survival": 0.848310855931544,
+      "wrong_manifold_population": 0.0011027431546994833,
+      "outside_population": 0.15058640091373854,
+      "survival_weighted_conditional_fidelity": 0.9998103492114708,
+      "logical_zero_transfer": 0.8483214805502698,
+      "logical_one_transfer": 0.8478176202641388,
+      "plus_state_coherence": 0.848069512987648,
+      "six_input_fidelities": [
+        0.8483214805502698,
+        0.8478176202641388,
+        0.8481901844595958,
+        0.8481901844595958,
+        0.8481901844595958,
+        0.8481901844595958
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 1,
+      "average_fidelity": 0.9917107137283337,
+      "entanglement_fidelity": 0.9883986317745368,
+      "target_manifold_survival": 0.9983348776359283,
+      "wrong_manifold_population": 4.012015660275618e-07,
+      "outside_population": 0.0016647211625051186,
+      "survival_weighted_conditional_fidelity": 0.9933647876519343,
+      "logical_zero_transfer": 0.9983350012060883,
+      "logical_one_transfer": 0.9983290698543539,
+      "plus_state_coherence": 0.9784652280188523,
+      "six_input_fidelities": [
+        0.9983350012060883,
+        0.9983290698543539,
+        0.9884000528273902,
+        0.9884000528273902,
+        0.9884000528273902,
+        0.9884000528273902
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 2,
+      "average_fidelity": 0.9835784102408954,
+      "entanglement_fidelity": 0.9770310732208088,
+      "target_manifold_survival": 0.9966730842810687,
+      "wrong_manifold_population": 1.346204755163203e-06,
+      "outside_population": 0.0033255695141756456,
+      "survival_weighted_conditional_fidelity": 0.9868616156624528,
+      "logical_zero_transfer": 0.9966733310106078,
+      "logical_one_transfer": 0.9966614880870958,
+      "plus_state_coherence": 0.9573947368927657,
+      "six_input_fidelities": [
+        0.9966733310106078,
+        0.9966614880870958,
+        0.977033910586917,
+        0.977033910586917,
+        0.977033910586917,
+        0.977033910586917
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 4,
+      "average_fidelity": 0.9677714245552652,
+      "entanglement_fidelity": 0.9549774185030272,
+      "target_manifold_survival": 0.9933594366597421,
+      "wrong_manifold_population": 4.80282885104633e-06,
+      "outside_population": 0.006635760511406001,
+      "survival_weighted_conditional_fidelity": 0.9742409331807237,
+      "logical_zero_transfer": 0.9933599284857246,
+      "logical_one_transfer": 0.9933363215216519,
+      "plus_state_coherence": 0.916606712002366,
+      "six_input_fidelities": [
+        0.9933599284857246,
+        0.9933363215216519,
+        0.9549830743310538,
+        0.9549830743310538,
+        0.9549830743310539,
+        0.9549830743310539
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 8,
+      "average_fidelity": 0.9378986150196201,
+      "entanglement_fidelity": 0.9134621390333284,
+      "target_manifold_survival": 0.986771566992204,
+      "wrong_manifold_population": 1.754889673411189e-05,
+      "outside_population": 0.013210884111060315,
+      "survival_weighted_conditional_fidelity": 0.9504718684573022,
+      "logical_zero_transfer": 0.9867725441900687,
+      "logical_one_transfer": 0.9867256439144805,
+      "plus_state_coherence": 0.840175184014382,
+      "six_input_fidelities": [
+        0.9867725441900687,
+        0.9867256439144805,
+        0.9134733755032928,
+        0.9134733755032928,
+        0.9134733755032928,
+        0.9134733755032928
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 16,
+      "average_fidelity": 0.8844585649169252,
+      "entanglement_fidelity": 0.8398123706127988,
+      "target_manifold_survival": 0.9737509535251787,
+      "wrong_manifold_population": 6.318247749293448e-05,
+      "outside_population": 0.026185863997325445,
+      "survival_weighted_conditional_fidelity": 0.9083005892985299,
+      "logical_zero_transfer": 0.9737528827013268,
+      "logical_one_transfer": 0.9736603219718747,
+      "plus_state_coherence": 0.7059181388889967,
+      "six_input_fidelities": [
+        0.9737528827013268,
+        0.9736603219718747,
+        0.8398345462070874,
+        0.8398345462070874,
+        0.8398345462070875,
+        0.8398345462070875
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 32,
+      "average_fidelity": 0.7983061082703945,
+      "entanglement_fidelity": 0.7233038262958424,
+      "target_manifold_survival": 0.9483106722194989,
+      "wrong_manifold_population": 0.0002134481243693661,
+      "outside_population": 0.051475879656125746,
+      "survival_weighted_conditional_fidelity": 0.8418191755682531,
+      "logical_zero_transfer": 0.9483144340352844,
+      "logical_one_transfer": 0.9481341572823458,
+      "plus_state_coherence": 0.49838335693286956,
+      "six_input_fidelities": [
+        0.9483144340352844,
+        0.9481341572823458,
+        0.7233470145761841,
+        0.7233470145761841,
+        0.7233470145761841,
+        0.7233470145761841
+      ]
+    },
+    {
+      "case": "visibility_0p99",
+      "count": 100,
+      "average_fidelity": 0.6033348279819274,
+      "entanglement_fidelity": 0.48084681400711926,
+      "target_manifold_survival": 0.848310855931544,
+      "wrong_manifold_population": 0.0011027431546994833,
+      "outside_population": 0.15058640091373854,
+      "survival_weighted_conditional_fidelity": 0.7112190345830192,
+      "logical_zero_transfer": 0.8483214805502698,
+      "logical_one_transfer": 0.8478176202641388,
+      "plus_state_coherence": 0.11362407760703423,
+      "six_input_fidelities": [
+        0.8483214805502698,
+        0.8478176202641388,
+        0.4809674667692889,
+        0.4809674667692889,
+        0.480967466769289,
+        0.480967466769289
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 1,
+      "average_fidelity": 0.9981832443124475,
+      "entanglement_fidelity": 0.9981074276663733,
+      "target_manifold_survival": 0.9983348776045965,
+      "wrong_manifold_population": 4.0117022073098233e-07,
+      "outside_population": 0.0016647212251826547,
+      "survival_weighted_conditional_fidelity": 0.9998481137987357,
+      "logical_zero_transfer": 0.9983350012060883,
+      "logical_one_transfer": 0.9983290697916899,
+      "plus_state_coherence": 0.998332035494484,
+      "six_input_fidelities": [
+        0.9983350012060883,
+        0.9983290697916899,
+        0.9981088487192268,
+        0.9981088487192268,
+        0.9981088487192266,
+        0.9981088487192266
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 2,
+      "average_fidelity": 0.996071479846203,
+      "entanglement_fidelity": 0.9957706779404858,
+      "target_manifold_survival": 0.996673083657638,
+      "wrong_manifold_population": 1.3455843012629622e-06,
+      "outside_population": 0.003325570758060599,
+      "survival_weighted_conditional_fidelity": 0.999396388022011,
+      "logical_zero_transfer": 0.9966733310106078,
+      "logical_one_transfer": 0.9966614868402373,
+      "plus_state_coherence": 0.9966674089078283,
+      "six_input_fidelities": [
+        0.9966733310106078,
+        0.9966614868402373,
+        0.9957735153065932,
+        0.9957735153065932,
+        0.9957735153065932,
+        0.9957735153065932
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 4,
+      "average_fidelity": 0.99097071608398,
+      "entanglement_fidelity": 0.9897763609610524,
+      "target_manifold_survival": 0.9933594263298359,
+      "wrong_manifold_population": 4.792626105181258e-06,
+      "outside_population": 0.006635781044059097,
+      "survival_weighted_conditional_fidelity": 0.9975953213081378,
+      "logical_zero_transfer": 0.9933599284857246,
+      "logical_one_transfer": 0.9933363008619414,
+      "plus_state_coherence": 0.9933481146035827,
+      "six_input_fidelities": [
+        0.9933599284857246,
+        0.9933363008619414,
+        0.9897820167890534,
+        0.9897820167890534,
+        0.9897820167890534,
+        0.9897820167890534
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 8,
+      "average_fidelity": 0.9773291226547142,
+      "entanglement_fidelity": 0.9726079814874615,
+      "target_manifold_survival": 0.9867714049892201,
+      "wrong_manifold_population": 1.7391082412612365e-05,
+      "outside_population": 0.013211203928367362,
+      "survival_weighted_conditional_fidelity": 0.9904311350260407,
+      "logical_zero_transfer": 0.9867725441900687,
+      "logical_one_transfer": 0.9867253199118384,
+      "plus_state_coherence": 0.9867489317684437,
+      "six_input_fidelities": [
+        0.9867725441900687,
+        0.9867253199118384,
+        0.9726192179565945,
+        0.9726192179565945,
+        0.9726192179565946,
+        0.9726192179565946
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 16,
+      "average_fidelity": 0.9370426798353075,
+      "entanglement_fidelity": 0.9186897483635146,
+      "target_manifold_survival": 0.9737485427788943,
+      "wrong_manifold_population": 6.0896917224191735e-05,
+      "outside_population": 0.026190560303882282,
+      "survival_weighted_conditional_fidelity": 0.9623045772794327,
+      "logical_zero_transfer": 0.9737528827013268,
+      "logical_one_transfer": 0.9736555005802268,
+      "plus_state_coherence": 0.9737041904233548,
+      "six_input_fidelities": [
+        0.9737528827013268,
+        0.9736555005802268,
+        0.9187119239325728,
+        0.9187119239325728,
+        0.918711923932573,
+        0.918711923932573
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 32,
+      "average_fidelity": 0.8134437767167638,
+      "entanglement_fidelity": 0.74602622960915,
+      "target_manifold_survival": 0.9482788709319926,
+      "wrong_manifold_population": 0.00018493926496413992,
+      "outside_population": 0.05153618980304462,
+      "survival_weighted_conditional_fidelity": 0.8578107154462807,
+      "logical_zero_transfer": 0.9483144340352844,
+      "logical_one_transfer": 0.9480705574713546,
+      "plus_state_coherence": 0.948192487912643,
+      "six_input_fidelities": [
+        0.9483144340352844,
+        0.9480705574713546,
+        0.7460694171984863,
+        0.7460694171984863,
+        0.7460694171984863,
+        0.7460694171984863
+      ]
+    },
+    {
+      "case": "phase_mismatch",
+      "count": 100,
+      "average_fidelity": 0.2853394071028844,
+      "entanglement_fidelity": 0.004267096789192348,
+      "target_manifold_survival": 0.8474840277302684,
+      "wrong_manifold_population": 0.0005656249366799405,
+      "outside_population": 0.15195034733305554,
+      "survival_weighted_conditional_fidelity": 0.33669001157116835,
+      "logical_zero_transfer": 0.8483214805502698,
+      "logical_one_transfer": 0.8461642638248367,
+      "plus_state_coherence": 0.8472421856096546,
+      "six_input_fidelities": [
+        0.8483214805502698,
+        0.8461642638248367,
+        0.004387674560549988,
+        0.004387674560549988,
+        0.004387674560549998,
+        0.004387674560549998
+      ]
+    }
+  ]
+}

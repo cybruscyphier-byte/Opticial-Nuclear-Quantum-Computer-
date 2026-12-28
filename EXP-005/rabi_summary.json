@@ -1,0 +1,84 @@
+{
+  "experiment": "EXP-005",
+  "model": "driven_effective_two_level_nuclear_transition",
+  "basis": {
+    "ket_0": "selected 229gTh3+ nuclear-ground component",
+    "ket_1": "selected 229mTh3+ nuclear-isomer component"
+  },
+  "literature_anchor": {
+    "matrix_element_assumption_mu_N": 0.2,
+    "reference_intensity_mW_cm2": 10.0,
+    "reference_rabi_frequency_Hz": 1.0,
+    "source": "Campbell et al., PRL 108, 120802 (2012), arXiv:1110.2490",
+    "status": "theoretical_estimate_not_measurement",
+    "frequency_convention": "interpreted as cyclic frequency f_R=Omega/(2*pi); angular drive is Omega=2*pi*f_R"
+  },
+  "decay_input": {
+    "isomer_half_life_s": 1400.0,
+    "derived_T1_s": 2019.773057244549,
+    "status": "measured half-life converted to exponential population lifetime"
+  },
+  "hamiltonian": "H_rot/hbar = (Omega/2)*sigma_x + (Delta/2)*sigma_z",
+  "equations": {
+    "angular_rabi": "Omega = 2*pi*f_R",
+    "angular_detuning": "Delta = 2*pi*delta",
+    "ideal_population": "P1(t)=f_R^2/(f_R^2+delta^2)*sin^2(pi*t*sqrt(f_R^2+delta^2))",
+    "resonant_pi_pulse": "t_pi = 1/(2*f_R)",
+    "intensity_scaling": "f_R(I)=f_ref*sqrt(I/I_ref), assuming unchanged matrix element and polarization factor"
+  },
+  "intensity_sensitivity": [
+    {
+      "intensity_mW_cm2": 1.0,
+      "rabi_cyclic_frequency_Hz": 0.31622776601683794,
+      "angular_Rabi_frequency_rad_s": 1.9869176531592203,
+      "pi_pulse_duration_s": 1.5811388300841895,
+      "two_pi_period_s": 3.162277660168379,
+      "status": "scaled_from_literature_theoretical_estimate"
+    },
+    {
+      "intensity_mW_cm2": 10.0,
+      "rabi_cyclic_frequency_Hz": 1.0,
+      "angular_Rabi_frequency_rad_s": 6.283185307179586,
+      "pi_pulse_duration_s": 0.5,
+      "two_pi_period_s": 1.0,
+      "status": "scaled_from_literature_theoretical_estimate"
+    },
+    {
+      "intensity_mW_cm2": 100.0,
+      "rabi_cyclic_frequency_Hz": 3.1622776601683795,
+      "angular_Rabi_frequency_rad_s": 19.869176531592203,
+      "pi_pulse_duration_s": 0.15811388300841897,
+      "two_pi_period_s": 0.31622776601683794,
+      "status": "scaled_from_literature_theoretical_estimate"
+    }
+  ],
+  "detuning_sensitivity": [
+    {
+      "detuning_Hz": 0.0,
+      "ideal_max_isomer_probability": 1.0,
+      "status": "ideal_two_level_analytic_result"
+    },
+    {
+      "detuning_Hz": 0.1,
+      "ideal_max_isomer_probability": 0.9900990099009903,
+      "status": "ideal_two_level_analytic_result"
+    },
+    {
+      "detuning_Hz": 0.5,
+      "ideal_max_isomer_probability": 0.7999999999999999,
+      "status": "ideal_two_level_analytic_result"
+    },
+    {
+      "detuning_Hz": 1.0,
+      "ideal_max_isomer_probability": 0.4999999999999999,
+      "status": "ideal_two_level_analytic_result"
+    }
+  ],
+  "limitations": [
+    "The 0.2 mu_N matrix element is an assumed lower estimate in the 2012 proposal, not a direct measured matrix element for this selected transition.",
+    "The approximately 1 Hz Rabi frequency at 10 mW/cm^2 is a theoretical estimate, not a measured Th-2293+ Rabi oscillation.",
+    "The source's frequency convention is not explicitly encoded in the quoted one-line estimate; this project explicitly interprets it as cyclic frequency f_R=Omega/(2*pi).",
+    "The intensity scaling assumes constant polarization and transition matrix element; no polarization-specific angular matrix element is evaluated.",
+    "No hyperfine-resolved drive matrix elements, laser linewidth, motional sidebands, QCCD transport, or readout model is included."
+  ]
+}

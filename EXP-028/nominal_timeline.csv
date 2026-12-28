@@ -1,0 +1,14 @@
+slot,action,ready_next_slot,launches,refresh,immediate_score,forecast_score
+0,warmup,3,4,0,,
+1,warmup,4,4,0,,
+2,warmup,4,4,0,,
+3,warmup,5,4,0,,
+4,warmup,5,3,0,,
+5,warmup,5,3,0,,
+6,warmup,6,3,0,,
+7,warmup,6,2,0,,
+8,warmup,7,2,0,,
+9,warmup,7,1,0,,
+10,wait,4,4,3,0.8797677132450609,0.8855978465846007
+11,wait,6,4,0,0.8546344559707397,0.8638797435914602
+12,commit,2,0,0,0.9066146869261504,0.9003642088360061

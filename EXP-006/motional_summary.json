@@ -1,0 +1,584 @@
+{
+  "experiment": "EXP-006",
+  "system": "single 229Th3+ ion, one harmonic motional mode",
+  "ion_mass": {
+    "neutral_atomic_mass_u": 229.031793027,
+    "charge_state": 3,
+    "approx_ion_mass_kg": 3.8031350753101853e-25,
+    "approx_ion_mass_u": 229.03014728727285,
+    "method": "neutral atomic mass minus three electron masses",
+    "limitation": "small ionization binding-energy/c^2 correction neglected"
+  },
+  "nuclear_transition_reference": {
+    "energy_eV": 8.355733554021,
+    "single_photon_equivalent_wavelength_nm": 148.38218279180083,
+    "single_photon_wavevector_m_inv": 42344607.61367622,
+    "important_scope": "single-photon-equivalent baseline only; not the geometry-dependent effective wavevector of a two-photon drive"
+  },
+  "equations": {
+    "harmonic_oscillator": "H = hbar*omega*(a\u2020a + 1/2)",
+    "zero_point_length": "x_zpf = sqrt(hbar/(2*m*omega))",
+    "lamb_dicke": "eta = |Delta_k dot e_mode|*sqrt(hbar/(2*m*omega))*mode_participation",
+    "ld_condition": "eta*sqrt(2*nbar+1) << 1",
+    "mean_energy": "E = hbar*omega*(nbar+1/2)",
+    "red_sideband_ratio": "Omega_red/Omega_carrier ~ eta*sqrt(n)",
+    "blue_sideband_ratio": "Omega_blue/Omega_carrier ~ eta*sqrt(n+1)",
+    "thermal_bath_heating": "nbar(t)=n_bath+(nbar0-n_bath)*exp(-gamma*t)"
+  },
+  "sweep_assumptions": {
+    "trap_frequencies_Hz": [
+      100000.0,
+      500000.0,
+      1000000.0,
+      3000000.0
+    ],
+    "mode_angles_deg": [
+      0.0,
+      45.0,
+      90.0
+    ],
+    "initial_phonon_occupations": [
+      0.0,
+      0.5,
+      5.0,
+      20.0
+    ],
+    "initial_heating_rates_phonons_per_s": [
+      0.0,
+      1.0,
+      10.0
+    ],
+    "reference_trap_frequency_Hz": 1000000.0,
+    "reference_mode_angle_deg": 0.0,
+    "thermal_bath_nbar": 1000.0,
+    "status": "analyst-selected sensitivity parameters, not measured Th-229 trap data"
+  },
+  "eta_sweep": [
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.6290141076563844,
+      "ld_rms_parameter": 0.6290141076563844,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.6290141076563844,
+      "ld_rms_parameter": 0.889560281971669,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.6290141076563844,
+      "ld_rms_parameter": 2.086203782936445,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.6290141076563844,
+      "ld_rms_parameter": 4.02765547842179,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.4447801409858345,
+      "ld_rms_parameter": 0.4447801409858345,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.4447801409858345,
+      "ld_rms_parameter": 0.6290141076563845,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.4447801409858345,
+      "ld_rms_parameter": 1.4751688418513886,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 0.4447801409858345,
+      "ld_rms_parameter": 2.8479825010751965,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 3.8516005677995996e-17,
+      "ld_rms_parameter": 3.8516005677995996e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 3.8516005677995996e-17,
+      "ld_rms_parameter": 5.4469857598261077e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 3.8516005677995996e-17,
+      "ld_rms_parameter": 1.2774313925711086e-16,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 100000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 1.4854644855729612e-08,
+      "lamb_dicke_eta": 3.8516005677995996e-17,
+      "ld_rms_parameter": 2.4662276948587735e-16,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.2813036607052093,
+      "ld_rms_parameter": 0.2813036607052093,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.2813036607052093,
+      "ld_rms_parameter": 0.3978234521145065,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.2813036607052093,
+      "ld_rms_parameter": 0.9329786947126213,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.2813036607052093,
+      "ld_rms_parameter": 1.801222287940112,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.19891172605725324,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.28130366070520935,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.6597155617338682,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 1.2736564942268014,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 1.7224881383553383e-17,
+      "ld_rms_parameter": 1.7224881383553383e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 1.7224881383553383e-17,
+      "ld_rms_parameter": 2.4359660862889036e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 1.7224881383553383e-17,
+      "ld_rms_parameter": 5.712846860762437e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 500000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 6.643199135805793e-09,
+      "lamb_dicke_eta": 1.7224881383553383e-17,
+      "ld_rms_parameter": 1.1029305547393652e-16,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.19891172605725324,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.28130366070520935,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 0.6597155617338682,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.19891172605725324,
+      "ld_rms_parameter": 1.2736564942268014,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.14065183035260467,
+      "ld_rms_parameter": 0.14065183035260467,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.14065183035260467,
+      "ld_rms_parameter": 0.1989117260572533,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.14065183035260467,
+      "ld_rms_parameter": 0.46648934735631076,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 0.14065183035260467,
+      "ld_rms_parameter": 0.9006111439700561,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 1.2179830431444518e-17,
+      "ld_rms_parameter": 1.2179830431444518e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 1.2179830431444518e-17,
+      "ld_rms_parameter": 1.7224881383553383e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 1.2179830431444518e-17,
+      "ld_rms_parameter": 4.0395927551253995e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 1000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 4.697451157700889e-09,
+      "lamb_dicke_eta": 1.2179830431444518e-17,
+      "ld_rms_parameter": 7.798896744340458e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.11484173858412824,
+      "ld_rms_parameter": 0.11484173858412824,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.11484173858412824,
+      "ld_rms_parameter": 0.16241074423217974,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.11484173858412824,
+      "ld_rms_parameter": 0.380886957155634,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 0.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.11484173858412824,
+      "ld_rms_parameter": 0.7353459197969587,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.08120537211608987,
+      "ld_rms_parameter": 0.08120537211608987,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.08120537211608987,
+      "ld_rms_parameter": 0.11484173858412826,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.08120537211608987,
+      "ld_rms_parameter": 0.2693277502702588,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 45.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 0.08120537211608987,
+      "ld_rms_parameter": 0.5199680864062887,
+      "small_excursion_indicator_below_0p1": false,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 7.032028378278488e-18,
+      "ld_rms_parameter": 7.032028378278488e-18,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 0.5,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 7.032028378278488e-18,
+      "ld_rms_parameter": 9.94478990355392e-18,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 5.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 7.032028378278488e-18,
+      "ld_rms_parameter": 2.3322599645881113e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    },
+    {
+      "trap_frequency_Hz": 3000000.0,
+      "mode_angle_deg": 90.0,
+      "initial_mean_phonon_number": 20.0,
+      "zero_point_length_m": 2.712074690403727e-09,
+      "lamb_dicke_eta": 7.032028378278488e-18,
+      "ld_rms_parameter": 4.5026951347270594e-17,
+      "small_excursion_indicator_below_0p1": true,
+      "status": "sensitivity_scenario_not_device_measurement"
+    }
+  ],
+  "sideband_examples": [
+    {
+      "Fock_n": 0,
+      "eta": 0.19891172605725324,
+      "red_sideband_ratio": 0.0,
+      "blue_sideband_ratio": 0.19891172605725324,
+      "status": "first_order_Lamb_Dicke_approximation"
+    },
+    {
+      "Fock_n": 1,
+      "eta": 0.19891172605725324,
+      "red_sideband_ratio": 0.19891172605725324,
+      "blue_sideband_ratio": 0.28130366070520935,
+      "status": "first_order_Lamb_Dicke_approximation"
+    },
+    {
+      "Fock_n": 5,
+      "eta": 0.19891172605725324,
+      "red_sideband_ratio": 0.4447801409858345,
+      "blue_sideband_ratio": 0.4872322326965392,
+      "status": "first_order_Lamb_Dicke_approximation"
+    },
+    {
+      "Fock_n": 20,
+      "eta": 0.19891172605725324,
+      "red_sideband_ratio": 0.889560281971669,
+      "blue_sideband_ratio": 0.9115280412716829,
+      "status": "first_order_Lamb_Dicke_approximation"
+    }
+  ],
+  "heating_model": {
+    "description": "QuTiP thermal-reservoir Lindblad model, initialized from a thermal motional state",
+    "collapse_operators": [
+      "sqrt(gamma*(n_bath+1))*a",
+      "sqrt(gamma*n_bath)*a\u2020"
+    ],
+    "gamma_choice": "initial_heating_rate/(n_bath-nbar_initial)",
+    "warning": "phenomenological thermal-bath approximation; not a measured anomalous-heating spectrum"
+  },
+  "limitations": [
+    "Trap frequencies, phonon occupations, mode angles, and heating rates are sensitivity assumptions.",
+    "The 148.382 nm wavevector is a single-photon-equivalent baseline. A two-photon excitation scheme requires its own vector geometry and effective wavevector.",
+    "Only one ion and one motional mode are modelled; QCCD chains require coupled normal modes and mode participation factors.",
+    "No electrode geometry, rf micromotion, excess micromotion, anomalous electric-field noise spectrum, or time-dependent transport waveform is included.",
+    "This is not a QCCD shuttling-fidelity or gate-fidelity result."
+  ]
+}

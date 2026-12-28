@@ -1,0 +1,17 @@
+{
+  "experiment": "EXP-001",
+  "transition_energy_eV": 8.355733554021,
+  "transition_energy_uncertainty_eV": 8e-12,
+  "frequency_Hz": 2020407384335076.0,
+  "angular_frequency_rad_s": 1.2694593991771288e+16,
+  "wavelength_m": 1.4838218288271742e-07,
+  "wavelength_nm": 148.38218288271742,
+  "isomer_half_life_s_central": 1400.0,
+  "isomer_half_life_uncertainty_s": {
+    "lower": 300.0,
+    "upper": 600.0
+  },
+  "population_decay_rate_s_inv_central": 0.0004951051289713895,
+  "mean_population_lifetime_s_central": 2019.773057244549,
+  "interpretation_warning": "Isomer population half-life is not automatically qubit T1 or T2. Hyperfine-state selection and a full decoherence model are required."
+}

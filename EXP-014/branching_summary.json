@@ -1,0 +1,263 @@
+{
+  "model_status": "theoretical sensitivity model, not measured device data",
+  "branching_status": "hypothetical independent decay channels",
+  "scenarios": {
+    "absorbing_reference": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 0,
+          "to_loss": 1
+        }
+      },
+      "ground": 0.00015137857571922354,
+      "intermediate": 5.905325611304633e-09,
+      "isomer": 0.9689823511406357,
+      "outside": 0.03086626269515361,
+      "logical_survival": 0.9691337297163549,
+      "logical_coherence_abs": 0.012111270936533452,
+      "full_purity": 0.9401729231237702,
+      "conditional_logical_purity": 0.9999999993941471,
+      "average_x_fidelity": 0.9690328104703466,
+      "average_logical_survival": 0.9691337297168646,
+      "average_gate_infidelity": 0.030967189529653383,
+      "six_input_fidelities": [
+        0.9689823511406257,
+        0.9689823511406261,
+        0.9449119542774892,
+        0.9933555039820138,
+        0.968982348522061,
+        0.9689823537592646
+      ],
+      "plus_input_final_coherence_abs": 0.47245597684519114,
+      "expected_p_events": 0.02430336297941187,
+      "expected_s_events": 0.006562899715741782
+    },
+    "half_ground_return": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 0.5,
+          "to_loss": 0.5
+        }
+      },
+      "ground": 0.006154275196115287,
+      "intermediate": 5.979600762767652e-09,
+      "isomer": 0.9750149687084897,
+      "outside": 0.018830748196225166,
+      "logical_survival": 0.981169243904605,
+      "logical_coherence_abs": 0.012803439861645225,
+      "full_purity": 0.9513745291188221,
+      "conditional_logical_purity": 0.9878744691211716,
+      "average_x_fidelity": 0.9750254442141036,
+      "average_logical_survival": 0.9811692439160176,
+      "average_gate_infidelity": 0.024974555785896357,
+      "six_input_fidelities": [
+        0.9750149687084735,
+        0.9749852477097231,
+        0.9567967285380182,
+        0.9933555039210402,
+        0.9788309608004361,
+        0.9711692556069305
+      ],
+      "plus_input_final_coherence_abs": 0.4723673766282159,
+      "expected_p_events": 0.024454440978607713,
+      "expected_s_events": 0.006603527706921323
+    },
+    "all_ground_return": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 1,
+          "to_loss": 0
+        }
+      },
+      "ground": 0.012263026065912699,
+      "intermediate": 6.054810106583982e-09,
+      "isomer": 0.9810924695282079,
+      "outside": 0.0066444936790394865,
+      "logical_survival": 0.9933554955941206,
+      "logical_coherence_abs": 0.014536093973635844,
+      "full_purity": 0.9631595726608799,
+      "conditional_logical_purity": 0.9760429634234592,
+      "average_x_fidelity": 0.9810932368393418,
+      "average_logical_survival": 0.9933554956301576,
+      "average_gate_infidelity": 0.018906763160658202,
+      "six_input_fidelities": [
+        0.9810924695281977,
+        0.9810939974703876,
+        0.9688309843318512,
+        0.9933555027423309,
+        0.9888029407917548,
+        0.9733835261715291
+      ],
+      "plus_input_final_coherence_abs": 0.4724049535773558,
+      "expected_p_events": 0.0246067784143913,
+      "expected_s_events": 0.006644493679039488
+    },
+    "ninety_percent_ground_return": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 0.9,
+          "to_loss": 0.1
+        }
+      },
+      "ground": 0.011032734884672237,
+      "intermediate": 6.039692940885181e-09,
+      "isomer": 0.9798733609515387,
+      "outside": 0.009093894255173783,
+      "logical_survival": 0.9909060958362109,
+      "logical_coherence_abs": 0.014119498994323788,
+      "full_purity": 0.9607549558623053,
+      "conditional_logical_purity": 0.9783860312140852,
+      "average_x_fidelity": 0.9798736204490095,
+      "average_logical_survival": 0.990906095865161,
+      "average_gate_infidelity": 0.020126379550990503,
+      "six_input_fidelities": [
+        0.9798733609515506,
+        0.9798637065479734,
+        0.9664120847011402,
+        0.9933555030220896,
+        0.9867986044730837,
+        0.9729384629982195
+      ],
+      "plus_input_final_coherence_abs": 0.47238711675103356,
+      "expected_p_events": 0.024576209606595505,
+      "expected_s_events": 0.006636273294514236
+    },
+    "lower_decay": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 300000000.0,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 0.5,
+          "to_loss": 0.5
+        }
+      },
+      "ground": 0.0018576417693059455,
+      "intermediate": 6.1389831435501154e-09,
+      "isomer": 0.9877936665803272,
+      "outside": 0.010348683544036851,
+      "logical_survival": 0.9896513083496331,
+      "logical_coherence_abs": 0.0038886686343287393,
+      "full_purity": 0.9758771294131073,
+      "conditional_logical_purity": 0.9962837921489814,
+      "average_x_fidelity": 0.9877945874751616,
+      "average_logical_survival": 0.989651308353622,
+      "average_gate_infidelity": 0.012205412524838422,
+      "six_input_fidelities": [
+        0.9877936665803322,
+        0.9877908803035425,
+        0.9822429246507075,
+        0.9933555064364586,
+        0.988966937069301,
+        0.986617609810628
+      ],
+      "plus_input_final_coherence_abs": 0.4892750088354765,
+      "expected_p_events": 0.007433175752553461,
+      "expected_s_events": 0.006632095667760123
+    },
+    "detuned_50_hz": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 50,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 0.0,
+        "branching": {
+          "to_ground": 0.5,
+          "to_loss": 0.5
+        }
+      },
+      "ground": 0.1467921224779896,
+      "intermediate": 1.0122596312173287e-08,
+      "isomer": 0.8298553287532512,
+      "outside": 0.023352537535263396,
+      "logical_survival": 0.9766474512312407,
+      "logical_coherence_abs": 0.33686172522645874,
+      "full_purity": 0.9377047981214311,
+      "conditional_logical_purity": 0.9825119494031707,
+      "average_x_fidelity": 0.8778087112870198,
+      "average_logical_survival": 0.9811383587817879,
+      "average_gate_infidelity": 0.12219128871298024,
+      "six_input_fidelities": [
+        0.8298553287532497,
+        0.8262886582506375,
+        0.8320302829441416,
+        0.8587599622661706,
+        0.9671782924326557,
+        0.952739743075264
+      ],
+      "plus_input_final_coherence_abs": 0.35049570545013237,
+      "expected_p_events": 0.033516551038146866,
+      "expected_s_events": 0.006594262016189929
+    },
+    "dephasing_10_per_s": {
+      "parameters": {
+        "pulse_s": 0.004,
+        "one_photon_detuning_hz": 10000000000.0,
+        "two_photon_detuning_hz": 0.0,
+        "gamma_p": 999999999.9999999,
+        "gamma_s": 1.6666666666666667,
+        "gamma_phi": 10,
+        "branching": {
+          "to_ground": 0.5,
+          "to_loss": 0.5
+        }
+      },
+      "ground": 0.015795307582633995,
+      "intermediate": 5.982588151385915e-09,
+      "isomer": 0.9653719235052296,
+      "outside": 0.01883275898243006,
+      "logical_survival": 0.9811672310878636,
+      "logical_coherence_abs": 0.012572379751517006,
+      "full_purity": 0.9328632560758234,
+      "conditional_logical_purity": 0.9686497308947067,
+      "average_x_fidelity": 0.9622976538322664,
+      "average_logical_survival": 0.9811672311410601,
+      "average_gate_infidelity": 0.0377023461677336,
+      "six_input_fidelities": [
+        0.9653719235052312,
+        0.9654405382976986,
+        0.9381595393106414,
+        0.9739982842070248,
+        0.9692012596683524,
+        0.9616143780046497
+      ],
+      "plus_input_final_coherence_abs": 0.45361123809251297,
+      "expected_p_events": 0.02445846931659804,
+      "expected_s_events": 0.006603524324131027
+    }
+  },
+  "exp013_comparison": {
+    "exp013_isomer_no_jump": 0.9689823530634296,
+    "exp014_absorbing_isomer": 0.9689823511406357,
+    "difference": -1.922793924080679e-09
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "experiment": "EXP-004",
+  "candidate": "stretched-state 5f 2F5/2 nuclear clock pair",
+  "ground_state": {
+    "I": 2.5,
+    "J": 2.5,
+    "F": 5,
+    "mF_branches": [
+      5,
+      -5
+    ],
+    "description": "229gTh3+ |5f 2F5/2, I=5/2; F=5, mF=+/-5>",
+    "hyperfine_shift_MHz": 1080.075,
+    "hyperfine_shift_uncertainty_MHz": 1.3285330255586423,
+    "constants_status": "measured_in_5f_2F5/2"
+  },
+  "isomer_state": {
+    "I": 1.5,
+    "J": 2.5,
+    "F": 4,
+    "mF_branches": [
+      4,
+      -4
+    ],
+    "description": "229mTh3+ |5f 2F5/2, I=3/2; F=4, mF=+/-4>",
+    "hyperfine_shift_MHz": -205.91702500000008,
+    "hyperfine_shift_uncertainty_MHz": 7.850249442692888,
+    "constants_status": "derived_by_ratio_transfer_not_direct_5f_measurement"
+  },
+  "hyperfine_transition_offset": {
+    "value_MHz": -1285.992025,
+    "uncertainty_MHz": 7.961872663670276,
+    "meaning": "isomer F=4 shift minus ground F=5 shift, relative to nuclear hyperfine centres"
+  },
+  "first_order_zeeman_model": {
+    "slope_kHz_per_mT": 4.0,
+    "status": "theoretical_estimate_from_Campbell_2012",
+    "plus_branch": "+slope * B",
+    "minus_branch": "-slope * B",
+    "averaging": "common static first-order shift cancels when both branches experience the same field"
+  },
+  "candidate_pair_status": "literature_proposed_clock_transition_candidate_not_validated_computational_qubit",
+  "mismatch_sensitivity": [
+    {
+      "field_difference_between_branches_pT": 0.0,
+      "averaged_residual_shift_Hz": 0.0,
+      "status": "illustrative_sensitivity_calculation"
+    },
+    {
+      "field_difference_between_branches_pT": 1.0,
+      "averaged_residual_shift_Hz": 2.0000000000000003e-06,
+      "status": "illustrative_sensitivity_calculation"
+    },
+    {
+      "field_difference_between_branches_pT": 10.0,
+      "averaged_residual_shift_Hz": 2e-05,
+      "status": "illustrative_sensitivity_calculation"
+    },
+    {
+      "field_difference_between_branches_pT": 100.0,
+      "averaged_residual_shift_Hz": 0.0002,
+      "status": "illustrative_sensitivity_calculation"
+    }
+  ],
+  "limitations": [
+    "The isomer 5f hyperfine constants are ratio-transferred estimates, not direct measurements in this level.",
+    "The approximately 4 kHz/mT first-order differential Zeeman slope is a theoretical estimate from the 2012 proposal.",
+    "The virtual clock transition averages two opposite stretched-state branches; neither branch alone is first-order field-insensitive.",
+    "This does not calculate the nuclear M1 matrix element, Rabi frequency, gate fidelity, or QCCD operation.",
+    "A computational-qubit control protocol must establish state preparation, branch selection, polarization coupling, and readout."
+  ]
+}

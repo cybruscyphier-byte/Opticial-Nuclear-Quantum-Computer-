@@ -1,0 +1,54 @@
+{
+  "experiment": "EXP-007",
+  "model": "single harmonic mode coupled to a phenomenological thermal cooling reservoir",
+  "trap_frequency_hz": 1000000.0,
+  "eta_reference": 0.198912,
+  "initial_nbar": 20.0,
+  "target_nbar": 0.05,
+  "cooling_rates_per_s": [
+    0.5,
+    2.0,
+    5.0
+  ],
+  "duration_s": 5.0,
+  "fock_cutoff": 120,
+  "cases": [
+    {
+      "cooling_rate_per_s": 0.5,
+      "initial_nbar": 20.0,
+      "target_nbar": 0.05,
+      "final_nbar_qutip": 1.6592723043645907,
+      "final_nbar_analytic": 1.687595722546781,
+      "max_abs_error": 0.3449148202522352,
+      "final_ld_rms": 0.41336118079316264,
+      "effective_temperature_uK": 101.74928827776334
+    },
+    {
+      "cooling_rate_per_s": 2.0,
+      "initial_nbar": 20.0,
+      "target_nbar": 0.05,
+      "final_nbar_qutip": 0.050896596034845476,
+      "final_nbar_analytic": 0.05090572859876157,
+      "max_abs_error": 0.3449148202522352,
+      "final_ld_rms": 0.20879064041924691,
+      "effective_temperature_uK": 15.851626445066117
+    },
+    {
+      "cooling_rate_per_s": 5.0,
+      "initial_nbar": 20.0,
+      "target_nbar": 0.05,
+      "final_nbar_qutip": 0.05000000028568386,
+      "final_nbar_analytic": 0.050000000277064485,
+      "max_abs_error": 0.3449148202522352,
+      "final_ld_rms": 0.2086206656614026,
+      "effective_temperature_uK": 15.763533296646651
+    }
+  ],
+  "limitations": [
+    "Cooling rates and target occupation are illustrative sensitivity assumptions.",
+    "This is not a measured 229Th3+ cooling rate or a validated laser-cooling transition scheme.",
+    "The reference eta inherits EXP-006's single-photon-equivalent wavelength simplification.",
+    "Real two-photon clock-transition geometry requires its own effective wave-vector calculation.",
+    "The model omits recoil details, laser detuning, saturation, spontaneous-emission branching, and multi-mode coupling."
+  ]
+}

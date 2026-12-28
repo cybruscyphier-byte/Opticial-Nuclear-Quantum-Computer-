@@ -1,0 +1,629 @@
+{
+  "status": "theoretical sensitivity model; no measured environmental parameters",
+  "nuclear_T1_s": 2019.773057244549,
+  "assumed_field_coefficients": {
+    "magnetic_Hz_per_T": 1000000.0,
+    "magnetic_rms_T": 1e-06,
+    "electric_Hz_per_V_per_m": 0.2,
+    "electric_rms_V_per_m": 1.0
+  },
+  "coherence_time_definition": "first 1/e crossing of ideal-pulse coherence magnitude; not fitted data",
+  "cases": {
+    "control_noise_free": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 1.6666666666666667,
+        "pure_dephasing_s": 0.0,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [],
+      "ramsey_T2star_s": 0.5999108943117901,
+      "echo_T2_s": 0.5999108943117901,
+      "conditional_ramsey_1e_s": 4039.546114489098,
+      "conditional_echo_1e_s": 4039.546114489098
+    },
+    "control_static_magnetic": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 1.6666666666666667,
+        "pure_dephasing_s": 0.0,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [
+        {
+          "name": "magnetic proxy",
+          "sigma_hz": 1.0,
+          "tau_s": null
+        }
+      ],
+      "ramsey_T2star_s": 0.18678183129599113,
+      "echo_T2_s": 0.5999108943117901,
+      "conditional_ramsey_1e_s": 0.22507280854691214,
+      "conditional_echo_1e_s": 4039.546114489098
+    },
+    "control_mixed_noise": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 1.6666666666666667,
+        "pure_dephasing_s": 0.0,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [
+        {
+          "name": "magnetic proxy",
+          "sigma_hz": 1.0,
+          "tau_s": null
+        },
+        {
+          "name": "laser reference OU",
+          "sigma_hz": 0.6,
+          "tau_s": 0.2
+        },
+        {
+          "name": "electric proxy",
+          "sigma_hz": 0.2,
+          "tau_s": 0.05
+        }
+      ],
+      "ramsey_T2star_s": 0.16789191869776338,
+      "echo_T2_s": 0.44143270317176697,
+      "conditional_ramsey_1e_s": 0.1989052433399987,
+      "conditional_echo_1e_s": 0.8369923990105376
+    },
+    "control_mixed_plus_markov": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 1.6666666666666667,
+        "pure_dephasing_s": 0.5,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [
+        {
+          "name": "magnetic proxy",
+          "sigma_hz": 1.0,
+          "tau_s": null
+        },
+        {
+          "name": "laser reference OU",
+          "sigma_hz": 0.6,
+          "tau_s": 0.2
+        },
+        {
+          "name": "electric proxy",
+          "sigma_hz": 0.2,
+          "tau_s": 0.05
+        }
+      ],
+      "ramsey_T2star_s": 0.1597413629942431,
+      "echo_T2_s": 0.37667094604259255,
+      "conditional_ramsey_1e_s": 0.1889581196582767,
+      "conditional_echo_1e_s": 0.6776282118328013
+    },
+    "hypothetical_storage_mixed": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 0.0,
+        "pure_dephasing_s": 0.0,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [
+        {
+          "name": "magnetic proxy",
+          "sigma_hz": 1.0,
+          "tau_s": null
+        },
+        {
+          "name": "laser reference OU",
+          "sigma_hz": 0.6,
+          "tau_s": 0.2
+        },
+        {
+          "name": "electric proxy",
+          "sigma_hz": 0.2,
+          "tau_s": 0.05
+        }
+      ],
+      "ramsey_T2star_s": 0.1989052433399987,
+      "echo_T2_s": 0.8369923990105376,
+      "conditional_ramsey_1e_s": 0.1989052433399987,
+      "conditional_echo_1e_s": 0.8369923990105376
+    },
+    "hypothetical_nuclear_limit": {
+      "idle": {
+        "nuclear_decay_s": 0.0004951051289713895,
+        "electronic_loss_s": 0.0,
+        "pure_dephasing_s": 0.0,
+        "intermediate_decay_s": 999999999.9999999,
+        "intermediate_to_ground": 0.5,
+        "detuning_hz": 5.0,
+        "intermediate_detuning_hz": 10000000000.0
+      },
+      "noises": [],
+      "ramsey_T2star_s": 4039.546114489098,
+      "echo_T2_s": 4039.546114489098,
+      "conditional_ramsey_1e_s": 4039.546114489098,
+      "conditional_echo_1e_s": 4039.546114489098
+    }
+  },
+  "finite_pulse_cases": {
+    "control_noise_free": {
+      "ramsey": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": false,
+          "pre_analysis_coherence": 0.9882762905845772,
+          "pre_analysis_conditional_coherence": 0.997753523701689,
+          "pre_analysis_plus_fidelity": 0.9893503277722739,
+          "pre_analysis_survival": 0.9905014285672968,
+          "pre_analysis_full_purity": 0.9789897830931196,
+          "pre_analysis_bloch": [
+            0.9881992269772513,
+            -0.012341569313243548,
+            0.003998749958925574
+          ],
+          "true_ground_after_analyzer": 0.9788029727439925,
+          "true_isomer_after_analyzer": 0.002213953001537076,
+          "outside_after_analyzer": 0.018983068542814372,
+          "reported_zero_after_analyzer": 0.9739035840361265
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": false,
+          "pre_analysis_coherence": 0.36351253241743076,
+          "pre_analysis_conditional_coherence": 0.9976053337625848,
+          "pre_analysis_plus_fidelity": 0.36393464982825163,
+          "pre_analysis_survival": 0.36438511314529654,
+          "pre_analysis_full_purity": 0.5364664669976486,
+          "pre_analysis_bloch": [
+            0.36348418651120673,
+            -0.004539535307893472,
+            0.0015788513791035463
+          ],
+          "true_ground_after_analyzer": 0.3600549243405467,
+          "true_isomer_after_analyzer": 0.0008410382698638964,
+          "outside_after_analyzer": 0.6391040354212881,
+          "reported_zero_after_analyzer": 0.3582542335981701
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": false,
+          "pre_analysis_coherence": 0.13370892581706117,
+          "pre_analysis_conditional_coherence": 0.9974571689112028,
+          "pre_analysis_plus_fidelity": 0.13387414564237896,
+          "pre_analysis_survival": 0.1340497917950845,
+          "pre_analysis_full_purity": 0.7677936677073661,
+          "pre_analysis_bloch": [
+            0.13369849948967347,
+            -0.0016697536827426007,
+            0.0006204697759659705
+          ],
+          "true_ground_after_analyzer": 0.13244703259915205,
+          "true_isomer_after_analyzer": 0.0003191739775303822,
+          "outside_after_analyzer": 0.8672337928321214,
+          "reported_zero_after_analyzer": 0.13178612085480368
+        },
+        "pulse_duration_s": 0.004
+      },
+      "echo": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": true,
+          "pre_analysis_coherence": 0.9334127402381129,
+          "pre_analysis_conditional_coherence": 0.972500356183127,
+          "pre_analysis_plus_fidelity": 0.9466071671654807,
+          "pre_analysis_survival": 0.9598070934406386,
+          "pre_analysis_full_purity": 0.897867734470041,
+          "pre_analysis_bloch": [
+            0.9334072408903231,
+            -0.0032041056336895146,
+            -0.003935297897737666
+          ],
+          "true_ground_after_analyzer": 0.9365860472072124,
+          "true_isomer_after_analyzer": 0.014084489694382165,
+          "outside_after_analyzer": 0.0493294557898666,
+          "reported_zero_after_analyzer": 0.9319579012933352
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": true,
+          "pre_analysis_coherence": 0.3611171834505688,
+          "pre_analysis_conditional_coherence": 0.9976899660281693,
+          "pre_analysis_plus_fidelity": 0.3615218116526839,
+          "pre_analysis_survival": 0.3619533078880066,
+          "pre_analysis_full_purity": 0.537812500641286,
+          "pre_analysis_bloch": [
+            0.36109031541736125,
+            0.0044050306461902375,
+            -0.0014226017507011912
+          ],
+          "true_ground_after_analyzer": 0.3576776987463858,
+          "true_isomer_after_analyzer": 0.0008647523006788001,
+          "outside_after_analyzer": 0.6414575458965766,
+          "reported_zero_after_analyzer": 0.35588905811765176
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": true,
+          "pre_analysis_coherence": 0.12628567087001444,
+          "pre_analysis_conditional_coherence": 0.9722059505198275,
+          "pre_analysis_plus_fidelity": 0.12809046659797665,
+          "pre_analysis_survival": 0.12989600691344352,
+          "pre_analysis_full_purity": 0.7734916212596465,
+          "pre_analysis_bloch": [
+            0.1262849262825098,
+            -0.00043365991420589087,
+            -0.0005322514370814935
+          ],
+          "true_ground_after_analyzer": 0.12673455173464787,
+          "true_isomer_after_analyzer": 0.0019249526556163387,
+          "outside_after_analyzer": 0.8713404943749721,
+          "reported_zero_after_analyzer": 0.12611034028001164
+        },
+        "pulse_duration_s": 0.008
+      }
+    },
+    "control_static_magnetic": {
+      "ramsey": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": false,
+          "pre_analysis_coherence": 0.9882762905845772,
+          "pre_analysis_conditional_coherence": 0.997753523701689,
+          "pre_analysis_plus_fidelity": 0.9893503277722739,
+          "pre_analysis_survival": 0.9905014285672968,
+          "pre_analysis_full_purity": 0.9789897830931196,
+          "pre_analysis_bloch": [
+            0.9881992269772513,
+            -0.012341569313243548,
+            0.003998749958925574
+          ],
+          "true_ground_after_analyzer": 0.9788029727439925,
+          "true_isomer_after_analyzer": 0.002213953001537076,
+          "outside_after_analyzer": 0.018983068542814372,
+          "reported_zero_after_analyzer": 0.9739035840361265
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": false,
+          "pre_analysis_coherence": 0.0002981074177056038,
+          "pre_analysis_conditional_coherence": 0.0008181108584058294,
+          "pre_analysis_plus_fidelity": 0.18234159865862132,
+          "pre_analysis_survival": 0.36438511314529654,
+          "pre_analysis_full_purity": 0.47039583081940206,
+          "pre_analysis_bloch": [
+            0.00029808417194609517,
+            -3.722757890133874e-06,
+            0.0015788513791035463
+          ],
+          "true_ground_after_analyzer": 0.18131946339452634,
+          "true_isomer_after_analyzer": 0.179604488800044,
+          "outside_after_analyzer": 0.6390760459128791,
+          "reported_zero_after_analyzer": 0.18130966512827645
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": false,
+          "pre_analysis_coherence": 6.047473549577981e-14,
+          "pre_analysis_conditional_coherence": 4.5113636273471165e-13,
+          "pre_analysis_plus_fidelity": 0.06702489589757248,
+          "pre_analysis_survival": 0.1340497917950845,
+          "pre_analysis_full_purity": 0.7588546292857906,
+          "pre_analysis_bloch": [
+            6.047001980917093e-14,
+            -7.552069668491667e-16,
+            0.0006204697759659705
+          ],
+          "true_ground_after_analyzer": 0.06664973809875614,
+          "true_isomer_after_analyzer": 0.06612677219103477,
+          "outside_after_analyzer": 0.8672234891468988,
+          "reported_zero_after_analyzer": 0.06664810168257469
+        },
+        "pulse_duration_s": 0.004
+      },
+      "echo": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": true,
+          "pre_analysis_coherence": 0.9334127402381129,
+          "pre_analysis_conditional_coherence": 0.972500356183127,
+          "pre_analysis_plus_fidelity": 0.9466071671654807,
+          "pre_analysis_survival": 0.9598070934406386,
+          "pre_analysis_full_purity": 0.897867734470041,
+          "pre_analysis_bloch": [
+            0.9334072408903231,
+            -0.0032041056336895146,
+            -0.003935297897737666
+          ],
+          "true_ground_after_analyzer": 0.9365860472072124,
+          "true_isomer_after_analyzer": 0.014084489694382165,
+          "outside_after_analyzer": 0.0493294557898666,
+          "reported_zero_after_analyzer": 0.9319579012933352
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": true,
+          "pre_analysis_coherence": 0.3537196247476538,
+          "pre_analysis_conditional_coherence": 0.987290477491473,
+          "pre_analysis_plus_fidelity": 0.35598781879821234,
+          "pre_analysis_survival": 0.3582731048377895,
+          "pre_analysis_full_purity": 0.5385530286000023,
+          "pre_analysis_bloch": [
+            0.35370253275863534,
+            0.003477247725246808,
+            -0.0014328486672672558
+          ],
+          "true_ground_after_analyzer": 0.35221097599972145,
+          "true_isomer_after_analyzer": 0.0026805035177338045,
+          "outside_after_analyzer": 0.6451085174604182,
+          "reported_zero_after_analyzer": 0.35045885201781457
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": true,
+          "pre_analysis_coherence": 0.12954983820127328,
+          "pre_analysis_conditional_coherence": 0.9849886273781266,
+          "pre_analysis_plus_fidelity": 0.1305346620310925,
+          "pre_analysis_survival": 0.13152419693018494,
+          "pre_analysis_full_purity": 0.7712912462799383,
+          "pre_analysis_bloch": [
+            0.12954512713200017,
+            0.0011048141613255265,
+            -0.0005274768650339323
+          ],
+          "true_ground_after_analyzer": 0.12915033101896475,
+          "true_isomer_after_analyzer": 0.0011313915055537035,
+          "outside_after_analyzer": 0.8697182762273935,
+          "reported_zero_after_analyzer": 0.12851002678027793
+        },
+        "pulse_duration_s": 0.008
+      }
+    },
+    "control_mixed_noise": {
+      "ramsey": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": false,
+          "pre_analysis_coherence": 0.9882762905845772,
+          "pre_analysis_conditional_coherence": 0.997753523701689,
+          "pre_analysis_plus_fidelity": 0.9893503277722739,
+          "pre_analysis_survival": 0.9905014285672968,
+          "pre_analysis_full_purity": 0.9789897830931196,
+          "pre_analysis_bloch": [
+            0.9881992269772513,
+            -0.012341569313243548,
+            0.003998749958925574
+          ],
+          "true_ground_after_analyzer": 0.9788029727439925,
+          "true_isomer_after_analyzer": 0.002213953001537076,
+          "outside_after_analyzer": 0.018983068542814372,
+          "reported_zero_after_analyzer": 0.9739035840361265
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": false,
+          "pre_analysis_coherence": 8.900973641661992e-05,
+          "pre_analysis_conditional_coherence": 0.0002442738004533346,
+          "pre_analysis_plus_fidelity": 0.18223705797046502,
+          "pre_analysis_survival": 0.36438511314529654,
+          "pre_analysis_full_purity": 0.4703957903467524,
+          "pre_analysis_bloch": [
+            8.900279563352034e-05,
+            -1.1115513364076862e-06,
+            0.0015788513791035463
+          ],
+          "true_ground_after_analyzer": 0.18121656778280068,
+          "true_isomer_after_analyzer": 0.17970740052499853,
+          "outside_after_analyzer": 0.6390760297996939,
+          "reported_zero_after_analyzer": 0.18120780050937052
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": false,
+          "pre_analysis_coherence": 3.2141730577129425e-15,
+          "pre_analysis_conditional_coherence": 2.397745654559684e-14,
+          "pre_analysis_plus_fidelity": 0.06702489589754385,
+          "pre_analysis_survival": 0.1340497917950845,
+          "pre_analysis_full_purity": 0.7588546292857906,
+          "pre_analysis_bloch": [
+            3.2139224235808104e-15,
+            -4.0138511825539026e-17,
+            0.0006204697759659705
+          ],
+          "true_ground_after_analyzer": 0.06664973809872797,
+          "true_isomer_after_analyzer": 0.06612677219106294,
+          "outside_after_analyzer": 0.8672234891468988,
+          "reported_zero_after_analyzer": 0.06664810168254681
+        },
+        "pulse_duration_s": 0.004
+      },
+      "echo": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": true,
+          "pre_analysis_coherence": 0.9334127402381129,
+          "pre_analysis_conditional_coherence": 0.972500356183127,
+          "pre_analysis_plus_fidelity": 0.9466071671654807,
+          "pre_analysis_survival": 0.9598070934406386,
+          "pre_analysis_full_purity": 0.897867734470041,
+          "pre_analysis_bloch": [
+            0.9334072408903231,
+            -0.0032041056336895146,
+            -0.003935297897737666
+          ],
+          "true_ground_after_analyzer": 0.9365860472072124,
+          "true_isomer_after_analyzer": 0.014084489694382165,
+          "outside_after_analyzer": 0.0493294557898666,
+          "reported_zero_after_analyzer": 0.9319579012933352
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": true,
+          "pre_analysis_coherence": 0.21149945873583118,
+          "pre_analysis_conditional_coherence": 0.5907629484014335,
+          "pre_analysis_plus_fidelity": 0.2847498512697038,
+          "pre_analysis_survival": 0.35801070346089764,
+          "pre_analysis_full_purity": 0.4986031256726941,
+          "pre_analysis_bloch": [
+            0.2114889990785101,
+            0.0021034054096667077,
+            -0.0014335792804913705
+          ],
+          "true_ground_after_analyzer": 0.28208912026229344,
+          "true_isomer_after_analyzer": 0.07253397264592595,
+          "outside_after_analyzer": 0.6453769040828304,
+          "reported_zero_after_analyzer": 0.2810382060107891
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": true,
+          "pre_analysis_coherence": 0.01937276237551912,
+          "pre_analysis_conditional_coherence": 0.14729323398833558,
+          "pre_analysis_plus_fidelity": 0.07544859659250534,
+          "pre_analysis_survival": 0.13152513425737727,
+          "pre_analysis_full_purity": 0.7630858131410693,
+          "pre_analysis_bloch": [
+            0.019372058927633447,
+            0.00016509077094260132,
+            -0.0005274741163767138
+          ],
+          "true_ground_after_analyzer": 0.07492848915150611,
+          "true_isomer_after_analyzer": 0.05534836297790804,
+          "outside_after_analyzer": 0.8697231466313046,
+          "reported_zero_after_analyzer": 0.07483140978658094
+        },
+        "pulse_duration_s": 0.008
+      }
+    },
+    "control_mixed_plus_markov": {
+      "ramsey": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": false,
+          "pre_analysis_coherence": 0.9882762905845772,
+          "pre_analysis_conditional_coherence": 0.997753523701689,
+          "pre_analysis_plus_fidelity": 0.9893503277722739,
+          "pre_analysis_survival": 0.9905014285672968,
+          "pre_analysis_full_purity": 0.9789897830931196,
+          "pre_analysis_bloch": [
+            0.9881992269772513,
+            -0.012341569313243548,
+            0.003998749958925574
+          ],
+          "true_ground_after_analyzer": 0.9788029727439925,
+          "true_isomer_after_analyzer": 0.002213953001537076,
+          "outside_after_analyzer": 0.018983068542814372,
+          "reported_zero_after_analyzer": 0.9739035840361265
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": false,
+          "pre_analysis_coherence": 6.594003455550907e-05,
+          "pre_analysis_conditional_coherence": 0.00018096248221100033,
+          "pre_analysis_plus_fidelity": 0.18222552401899672,
+          "pre_analysis_survival": 0.36438511314529654,
+          "pre_analysis_full_purity": 0.4703957885594299,
+          "pre_analysis_bloch": [
+            6.59348926969231e-05,
+            -8.234574832339277e-07,
+            0.0015788513791035463
+          ],
+          "true_ground_after_analyzer": 0.18120521533225845,
+          "true_isomer_after_analyzer": 0.17971875475330978,
+          "outside_after_analyzer": 0.6390760280219296,
+          "reported_zero_after_analyzer": 0.18119656180804267
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": false,
+          "pre_analysis_coherence": 1.7639755744927795e-15,
+          "pre_analysis_conditional_coherence": 1.3159107156162424e-14,
+          "pre_analysis_plus_fidelity": 0.06702489589754312,
+          "pre_analysis_survival": 0.1340497917950845,
+          "pre_analysis_full_purity": 0.7588546292857906,
+          "pre_analysis_bloch": [
+            1.763838023564663e-15,
+            -2.20284823453535e-17,
+            0.0006204697759659705
+          ],
+          "true_ground_after_analyzer": 0.06664973809872726,
+          "true_isomer_after_analyzer": 0.06612677219106365,
+          "outside_after_analyzer": 0.8672234891468988,
+          "reported_zero_after_analyzer": 0.06664810168254612
+        },
+        "pulse_duration_s": 0.004
+      },
+      "echo": {
+        "zero_idle": {
+          "time_s": 0.0,
+          "echo": true,
+          "pre_analysis_coherence": 0.9334127402381129,
+          "pre_analysis_conditional_coherence": 0.972500356183127,
+          "pre_analysis_plus_fidelity": 0.9466071671654807,
+          "pre_analysis_survival": 0.9598070934406386,
+          "pre_analysis_full_purity": 0.897867734470041,
+          "pre_analysis_bloch": [
+            0.9334072408903231,
+            -0.0032041056336895146,
+            -0.003935297897737666
+          ],
+          "true_ground_after_analyzer": 0.9365860472072124,
+          "true_isomer_after_analyzer": 0.014084489694382165,
+          "outside_after_analyzer": 0.0493294557898666,
+          "reported_zero_after_analyzer": 0.9319579012933352
+        },
+        "at_0p6_s": {
+          "time_s": 0.6,
+          "echo": true,
+          "pre_analysis_coherence": 0.15680011858332127,
+          "pre_analysis_conditional_coherence": 0.43805910640818324,
+          "pre_analysis_plus_fidelity": 0.2573674203962001,
+          "pre_analysis_survival": 0.35794283531504767,
+          "pre_analysis_full_purity": 0.48859310464791517,
+          "pre_analysis_bloch": [
+            0.15679200547735261,
+            0.0015950567801366346,
+            -0.0014337682481158909
+          ],
+          "true_ground_after_analyzer": 0.2551358893210483,
+          "true_isomer_after_analyzer": 0.09941684318747736,
+          "outside_after_analyzer": 0.6454472644873651,
+          "reported_zero_after_analyzer": 0.2543546679891719
+        },
+        "at_1p2_s": {
+          "time_s": 1.2,
+          "echo": true,
+          "pre_analysis_coherence": 0.010631843428623416,
+          "pre_analysis_conditional_coherence": 0.08083500639700977,
+          "pre_analysis_plus_fidelity": 0.07107834772325648,
+          "pre_analysis_survival": 0.13152523767248328,
+          "pre_analysis_full_purity": 0.7629545132020852,
+          "pre_analysis_bloch": [
+            0.010631457774029705,
+            9.05554514844038e-05,
+            -0.0005274738131179624
+          ],
+          "true_ground_after_analyzer": 0.07062680356124422,
+          "true_isomer_after_analyzer": 0.059649691060498916,
+          "outside_after_analyzer": 0.8697235041396739,
+          "reported_zero_after_analyzer": 0.07057282104367835
+        },
+        "pulse_duration_s": 0.008
+      }
+    }
+  }
+}

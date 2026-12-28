@@ -1,0 +1,34 @@
+EXP-010: Hyperfine-resolved two-photon resonance and laser calibration
+Source: Yu, Li & She, Chinese Physics B 35, 023701 (2026)
+Predicted spectroscopy values; not experimentally calibrated setpoints.
+
+Nuclear 7s center frequency: 2,020,408.351 GHz
+Nuclear-center uncertainty: +/-0.120 GHz
+7s hyperfine A constants (predicted): Ag=6111+/-878 MHz, Am=-10349+/-1308 MHz
+Each tabulated optical line uncertainty: +/-12.0 GHz
+Two-line sum uncertainty if independent: +/-16.971 GHz
+
+Matched hyperfine pathways (same intermediate F):
+Fi -> Fp -> Ff | laser 1 (GHz) | laser 2 (GHz) | sum (GHz) | target (GHz) | residual (GHz)
+ 2 ->  2 ->  1 |   1,112,510.0 |     907,922.1 | 2,020,432.1 | 2,020,431.9815 | +0.1185
+ 2 ->  2 ->  2 |   1,112,510.0 |     907,901.4 | 2,020,411.4 | 2,020,411.2835 | +0.1165
+ 2 ->  3 ->  2 |   1,112,514.0 |     907,897.1 | 2,020,411.1 | 2,020,411.2835 | -0.1835
+ 3 ->  2 ->  1 |   1,112,492.0 |     907,922.1 | 2,020,414.1 | 2,020,413.6485 | +0.4515
+ 3 ->  2 ->  2 |   1,112,492.0 |     907,901.4 | 2,020,393.4 | 2,020,392.9505 | +0.4495
+ 3 ->  3 ->  2 |   1,112,496.0 |     907,897.1 | 2,020,393.1 | 2,020,392.9505 | +0.1495
+
+Published recommended sublevel path:
+|g, 7S1/2, F=3, MF=+/-2> -> |g, 7P1/2, F=3, MF=+/-3>
+-> |m, 7S1/2, F=2, MF=+/-2>
+Base tabulated optical frequency pair:
+Laser 1: 1,112,496.0 GHz (269.477336 nm)
+Laser 2: 907,897.1 GHz (330.205326 nm)
+
+Illustrative 10 GHz one-photon offset, calibrated to the hyperfine target:
+Laser 1: 1,112,506.0000 GHz (269.474913 nm)
+Laser 2: 907,886.9505 GHz (330.209018 nm)
+Laser 2 offset from its tabulated line: -10.1495 GHz
+Calibrated two-photon sum: 2,020,392.9505 GHz
+Hyperfine target: 2,020,392.9505 GHz
+
+Calibration caution: +/-12 GHz predicted line uncertainties are comparable to a 10 GHz one-photon offset. Experimental spectroscopy is required to locate the actual line centers.
