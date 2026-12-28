@@ -1,0 +1,9 @@
+parameter,value,unit,status
+trap_frequency,1.0,MHz,illustrative assumption
+initial_mean_occupation,20,phonons,illustrative assumption
+target_mean_occupation,0.05,phonons,illustrative assumption
+cooling_rate_case_1,0.5,s^-1,illustrative assumption
+cooling_rate_case_2,2.0,s^-1,illustrative assumption
+cooling_rate_case_3,5.0,s^-1,illustrative assumption
+fock_cutoff,120,levels,numerical setting
+reference_eta,0.198912,dimensionless,carried forward from EXP-006 reference case

@@ -1,0 +1,4 @@
+parameter,value,unit,status,source,notes
+ground_F,5,dimensionless,hyperfine_level,Zitzer et al PRA 2025,Ig=5/2 and J=5/2
+isomer_F,4,dimensionless,ratio-transferred hyperfine level,EXP-002,Im=3/2 and J=5/2
+zeeman_slope_magnitude,4,kHz/mT,theoretical_estimate,Campbell et al PRL 2012,Opposite signs for two virtual-clock branches

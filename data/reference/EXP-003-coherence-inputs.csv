@@ -1,0 +1,8 @@
+parameter,value,unit,uncertainty,status,source,notes
+isomer_half_life_central,1400,s,+600/-300 s,measured,Yamaguchi et al Nature 629 (2024),Nuclear population half-life of isolated 229mTh3+
+isomer_population_decay_rate,5.1e-4,s^-1,1.5e-4 s^-1,measured,Yamaguchi et al Nature 629 (2024),Equivalent rate reported by authors
+T1_central,2019.773,s,,derived,EXP-003,t_half / ln(2)
+Tphi_case_100,100,s,,assumed,EXP-003 sensitivity sweep,Illustrative only not measured
+Tphi_case_1000,1000,s,,assumed,EXP-003 sensitivity sweep,Illustrative only not measured
+Tphi_case_10000,10000,s,,assumed,EXP-003 sensitivity sweep,Illustrative only not measured
+Tphi_no_dephasing,infinity,s,,ideal_limit,EXP-003,Theoretical upper limit under this simplified model

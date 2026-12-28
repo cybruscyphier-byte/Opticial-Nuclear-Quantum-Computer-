@@ -1,0 +1,5 @@
+parameter,value,unit,uncertainty,uncertainty_unit,status,source,notes
+nuclear_transition_energy,8.355733554021,eV,0.000000000008,eV,literature_value,Zhang et al. 2024 as quoted in DPG 2025,Reported precision energy value
+isomer_half_life,1400,s,lower 300; upper 600,s,literature_value,Yamaguchi et al. Nature 2024,Asymmetric uncertainty; do not treat as qubit T1/T2
+ground_nuclear_spin,5/2,dimensionless,, ,literature_fact,Nuclear-state literature,229gTh
+isomer_nuclear_spin,3/2,dimensionless,,,literature_fact,Nuclear-state literature,229mTh

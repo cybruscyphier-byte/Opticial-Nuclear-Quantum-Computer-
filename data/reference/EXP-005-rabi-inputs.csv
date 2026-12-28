@@ -1,0 +1,5 @@
+parameter,value,unit,status,source,notes
+clock_transition_matrix_element,0.2,mu_N,assumed_lower_estimate,Campbell et al PRL 2012,Not direct measurement
+reference_intensity,10,mW/cm^2,theoretical_reference_point,Campbell et al PRL 2012,Continuous-wave intensity quoted with approx 1 Hz Rabi frequency
+reference_Rabi_frequency,1,Hz,theoretical_estimate,Campbell et al PRL 2012,Code interprets as cyclic frequency f_R=Omega/(2pi)
+isomer_half_life,1400,s,measured,Yamaguchi et al Nature 2024,Central value used to derive T1

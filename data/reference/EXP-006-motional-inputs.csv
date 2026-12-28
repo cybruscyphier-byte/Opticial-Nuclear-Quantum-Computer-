@@ -1,0 +1,8 @@
+parameter,value,unit,status,source,notes
+Th229_neutral_atomic_mass,229.031793027,u,evaluated_nuclide_listing,PubChem Thorium isotope data,Approximate ion mass subtracts 3 electron masses
+electron_relative_atomic_mass,5.485799090441e-4,u,CODATA_2022,NIST CODATA,Used for charge-state mass correction
+nuclear_transition_energy,8.355733554021,eV,project_reference,EXP-001,Used to derive single-photon-equivalent wavelength
+trap_frequency_cases,0.1;0.5;1;3,MHz,assumed_sensitivity_sweep,EXP-006,Not measured Th229 trap frequencies
+initial_nbar_cases,0;0.5;5;20,phonons,assumed_sensitivity_sweep,EXP-006,Not measured motional occupations
+initial_heating_rate_cases,0;1;10,phonons/s,assumed_sensitivity_sweep,EXP-006,Not measured Th229 heating rates
+single_photon_equivalent_wavelength,148.38218,nm,derived_from_transition_energy,EXP-001,Not the effective wavevector for a two-photon geometry

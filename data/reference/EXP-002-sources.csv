@@ -1,0 +1,12 @@
+parameter,value,uncertainty,unit,level,status,source
+I_ground,5/2,,dimensionless,nuclear ground,reported,Campbell 2011 and nuclear-state literature
+I_isomer,3/2,,dimensionless,nuclear isomer,reported,Yamaguchi Nature 2024
+J,5/2,,dimensionless,5f 2F5/2,term assignment,Yamaguchi Nature 2024
+A_g_5f,82.0,0.2,MHz,229gTh3+ 5f 2F5/2,measured,Zitzer et al PRA 111 L050802 (2025)
+B_g_5f,2270.3,1.8,MHz,229gTh3+ 5f 2F5/2,measured,Zitzer et al PRA 111 L050802 (2025)
+A_g_6d,155.3,1.2,MHz,229gTh3+ 6d 2D3/2,measured,Campbell et al 2011
+B_g_6d,2265,9,MHz,229gTh3+ 6d 2D3/2,measured,Campbell et al 2011
+A_m_6d,-267,3,MHz,229mTh3+ 6d 2D3/2,measured,Yamaguchi et al Nature 629 (2024)
+B_m_6d,1288,10,MHz,229mTh3+ 6d 2D3/2,measured,Yamaguchi et al Nature 629 (2024)
+A_m_5f,-140.9788,1.953,MHz,229mTh3+ 5f 2F5/2,derived ratio-transfer,EXP-002 propagation
+B_m_5f,1291.0139,11.306,MHz,229mTh3+ 5f 2F5/2,derived ratio-transfer,EXP-002 propagation
