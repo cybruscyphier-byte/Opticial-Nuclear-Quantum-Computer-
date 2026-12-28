@@ -1,0 +1,204 @@
+1
+00:00:01,850 --> 00:00:05,600
+Can a quantum calculation change hands
+without losing its place?
+
+2
+00:00:06,700 --> 00:00:09,500
+In this simulation, the first thing to
+follow
+
+3
+00:00:09,500 --> 00:00:12,650
+is a single atom of thorium-229.
+
+4
+00:00:13,400 --> 00:00:15,260
+Take away three electrons,
+
+5
+00:00:15,260 --> 00:00:17,930
+and you have a positively charged ion.
+
+6
+00:00:19,900 --> 00:00:24,100
+Look inside the nucleus. Its ground state
+represents zero.
+
+7
+00:00:24,400 --> 00:00:28,800
+A long-lived excited state, the isomer,
+represents one.
+
+8
+00:00:29,200 --> 00:00:33,800
+A qubit can hold a superposition of both
+states.
+
+9
+00:00:34,200 --> 00:00:38,300
+The challenge is keeping their relative
+phase intact.
+
+10
+00:00:39,400 --> 00:00:43,500
+In a quantum charge-coupled device, or
+QCCD,
+
+11
+00:00:43,500 --> 00:00:45,950
+electric fields guide the ions.
+
+12
+00:00:46,000 --> 00:00:50,320
+Watch this pair travel from storage to a
+region where they can interact.
+
+13
+00:00:50,950 --> 00:00:53,640
+Moving them can excite their motion.
+
+14
+00:00:53,800 --> 00:00:55,770
+Cooling reduces that vibration
+
+15
+00:00:55,770 --> 00:00:58,280
+while we try to preserve the qubits.
+
+16
+00:00:59,200 --> 00:01:01,760
+The model uses two colours of laser light
+
+17
+00:01:01,760 --> 00:01:05,040
+to drive a nuclear transition through an
+electronic bridge.
+
+18
+00:01:05,500 --> 00:01:11,300
+With two ions, a shared vibration can
+mediate a gate that entangles their qubits.
+
+19
+00:01:11,600 --> 00:01:14,840
+At readout, the simulation maps each
+nuclear state
+
+20
+00:01:14,840 --> 00:01:18,100
+to a different pattern of detected light.
+
+21
+00:01:18,800 --> 00:01:24,400
+Now, leave the ions in place. Can the
+information itself move?
+
+22
+00:01:24,850 --> 00:01:30,010
+That’s the idea behind the Entangled
+Processor Chip, or EPC.
+
+23
+00:01:30,300 --> 00:01:33,770
+For one qubit, we first prepare an
+entangled pair.
+
+24
+00:01:33,770 --> 00:01:37,840
+One half is here, and the other is at the
+destination.
+
+25
+00:01:38,620 --> 00:01:41,380
+A joint measurement consumes the source
+qubit’s state
+
+26
+00:01:41,380 --> 00:01:43,620
+and the nearby half of the pair.
+
+27
+00:01:44,000 --> 00:01:49,100
+Two classical bits tell the receiver which
+correction to apply.
+
+28
+00:01:49,500 --> 00:01:53,900
+The computation can continue there. No
+spare copy remains.
+
+29
+00:01:54,300 --> 00:01:57,900
+Now it's safe to reset the old carrier for
+reuse.
+
+30
+00:01:59,070 --> 00:02:01,860
+Digital circuits use a sequence of gates.
+
+31
+00:02:02,100 --> 00:02:06,350
+In analogue mode, the spins evolve together
+under a chosen interaction.
+
+32
+00:02:07,790 --> 00:02:12,440
+That interaction changes gradually to
+favour a low-energy answer.
+
+33
+00:02:12,860 --> 00:02:15,830
+A separate network model explores remote
+transfers,
+
+34
+00:02:15,830 --> 00:02:18,500
+assuming a working interface.
+
+35
+00:02:19,200 --> 00:02:21,500
+So, does switching carriers actually help?
+
+36
+00:02:21,620 --> 00:02:23,930
+In our baseline simulation, no.
+
+37
+00:02:24,160 --> 00:02:29,170
+About 83% of the rolling jobs reached
+readout.
+
+38
+00:02:29,340 --> 00:02:32,320
+But their average fidelity, counting every
+attempt,
+
+39
+00:02:32,320 --> 00:02:34,500
+was only one and a half percent.
+
+40
+00:02:34,620 --> 00:02:38,470
+Keeping the qubits in place gave about
+3.3%.
+
+41
+00:02:39,280 --> 00:02:41,930
+One clue comes from the two-ion gate.
+
+42
+00:02:42,030 --> 00:02:45,620
+Only about half the population stayed in
+the qubit states.
+
+43
+00:02:50,240 --> 00:02:54,230
+The next test is to reduce that loss and
+repeat the comparison.
+
+44
+00:02:54,630 --> 00:02:57,930
+All 50 simulations are available to
+explore.
+
